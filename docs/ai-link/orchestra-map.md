@@ -228,3 +228,17 @@ Each redemption records reward_id, cost_in_stars, task_id, owner_approval, evide
 - Knowledge celebration simulation: docs/journal/knowledge-celebration-simulation-2026-11-30.jsonl
 
 The celebration model is symbolic and simulation-only unless Creator separately approves a real-world invitation or spend. Safe knowledge exchange may use public schemas, lessons and repository links; secrets and privileged access are always rejected.
+
+
+## Corrected memory model and self-use
+
+**CORRECTED / FROM_USER:** c_HUMAN_MEMORY состоит из двух самостоятельных слоёв:
+
+- **Semantic Memory** связывает смысл и время: прошлое, настоящее, возможные будущие состояния и сейчас. Она ищет по фразе/ключу, intent, периоду до/после, manifestations, status/source и relations.
+- **Human Memory** возвращает точные карточки для быстрого доступа. Карточка не заменяет semantic graph и не превращает план в факт.
+
+Self-use dot: Semantic Memory → Human Memory cards → Code Mode/Organon → Guardian/Verifier → Archivist → Journal. Guardian проверяет policy/correctness, значки лишь сокращают коммуникацию, Archivist хранит revision/diff/rollback/evidence. Полный алгоритм: [startup-self-loading](../memory/startup-self-loading.md), расширения: [self-use-extensions](../memory/self-use-extensions.md), DRAFT интерфейса: [Memory MCP](../memory/memory-mcp-draft.md).
+
+## Task timeline and three conceptual layers
+
+Task Manager records `created_at`, `planned_at`, `started_at`, `finished_at`, status, evidence, next_action and ownership. It distinguishes PLANNED, RUNNING, COMPLETED, BLOCKED, UNKNOWN and CANCELLED. The user’s conceptual mapping of Явь/Навь(Нафь)/Правь is retained as FROM_USER/UNVERIFIED: manifestation/evidence, unmanifested possibilities/plans, and governing rules/constraints. Do not mix plan with fact.
