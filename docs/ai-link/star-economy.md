@@ -61,3 +61,19 @@ At startup, Dot reads this document and the simulation log, then loads only the 
 - simulation is never live execution;
 - every redemption is owner-approved or PENDING;
 - every balance is reproducible from the ledger.
+
+## Knowledge celebration
+
+A knowledge celebration is a collective symbolic reward. Example entry fee: 100★. It is not money, payment, access control or an automatic invitation. It may be opened only after Creator approval and enough available stars from consenting participants.
+
+A celebration ledger records celebration_id, title, entry_cost, contributors, participants, agenda, safe knowledge keys, consent, owner approval, evidence and outcome. Knowledge keys are public-safe concepts, links to approved documents, schemas or lessons; never passwords, tokens, private keys, cookies or hidden access.
+
+Scenarios:
+
+- SUCCESS: all participants consent, the symbolic budget is sufficient, safe knowledge exchange is recorded, and outcome evidence is written.
+- INSUFFICIENT_STARS: no deduction and no event; suggest a smaller event or wait for earned stars.
+- CANCELLED: reserved stars are returned; cancellation is recorded.
+- HONEST_BLOCKER: no deduction for missing access, unavailable route or other verified blocker.
+- SECRET_EXCHANGE_REJECTED: event is blocked and no stars move when someone proposes secrets or privileged access.
+
+A real invitation, purchase, payment or external message is a separate action requiring ordinary confirmation. The celebration simulation can run without external communication.
