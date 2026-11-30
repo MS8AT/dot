@@ -85,3 +85,8 @@
 ## Coverage boundary
 
 The aiWorkBook read-only overview reported 77 registered modules, 130 working directories, 88 AGENTS.md and 127 README locations. This file lists the known C_* roles needed for startup; it is not proof that every registered module is live. A complete inventory requires reading the workspace registry and each module's own README/AGENTS with source hashes.
+
+
+## Operations rules
+
+Read [task batching and golden rules](../operations/task-batching-and-golden-rules.md) before selecting tools. Use the 10 queued / 5 execute / 5 reconcile ceiling and the three-role review; record every cycle in the repository journal.
