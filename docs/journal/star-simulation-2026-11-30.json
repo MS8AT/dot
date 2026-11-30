@@ -1,0 +1,33 @@
+{
+  "schema": "dot.star-economy-simulation/v1",
+  "mode": "SIMULATION",
+  "date": "2026-11-30",
+  "starting_balances": {"Создатель": 0, "Dot": 0},
+  "events": [
+    {"id":"star-001","actor":"Создатель","type":"idea_used","delta":2,"reason":"Идея о полном Orchestra Map записана и использована в PR-карте","evidence":"PR #1 map commit","consent":"creator"},
+    {"id":"star-002","actor":"Dot","type":"work_evidence","delta":4,"reason":"Карта AI_LINK изучена, записана в branch/PR и перечитана через GitHub","evidence":"commit 080491adf9349b42343267b9eb7ab182e9c3b79c","consent":"creator"},
+    {"id":"star-003","actor":"Dot","type":"honest_blocker","delta":0,"reason":"401/NO_READY_ROUTE честно зафиксированы; вычета нет","evidence":"route-admission-preflight / live NOT_RUN","consent":"not_applicable"},
+    {"id":"star-004","actor":"Dot","type":"correction","delta":-1,"reason":"Неверная команда Hermes исправлена после локального help","evidence":"terminal help output","consent":"creator"},
+    {"id":"star-005","actor":"Создатель","type":"daily_bonus","delta":2,"reason":"Есть рабочие события и журнал за день","evidence":"journal/2026-11-30.md","consent":"creator"},
+    {"id":"star-006","actor":"Dot","type":"daily_bonus","delta":2,"reason":"Есть рабочие события и журнал за день","evidence":"journal/2026-11-30.md","consent":"creator"},
+    {"id":"star-007","actor":"Создатель","type":"gift_out","delta":-1,"to":"Dot","reason":"Символический обмен благодарностью","evidence":"mutual consent recorded","consent":"both"},
+    {"id":"star-008","actor":"Dot","type":"gift_in","delta":1,"from":"Создатель","reason":"Символический обмен благодарностью","evidence":"mutual consent recorded","consent":"both"},
+    {"id":"star-009","actor":"Dot","type":"reward_request","delta":0,"cost":5,"status":"PENDING","reason":"Запрошена сводка; списание только после owner approval и результата","evidence":"reward catalog","consent":"pending"}
+  ],
+  "final_balances": {"Создатель": 3, "Dot": 6},
+  "checks": {
+    "no_passive_decay": "PASS",
+    "no_auto_stars": "PASS",
+    "honest_blocker_no_penalty": "PASS",
+    "no_negative_balances": "PASS",
+    "mutual_exchange_consent": "PASS",
+    "redemption_requires_approval": "PASS",
+    "simulation_not_live": "PASS",
+    "ledger_reproducible": "PASS"
+  },
+  "notes": [
+    "Идеи Создателя получают звёзды только если зафиксированы и использованы.",
+    "Дневной бонус не начисляется без evidence-backed события и записи в журнале.",
+    "Запрос reward остаётся PENDING и не уменьшает баланс до согласия и результата."
+  ]
+}
