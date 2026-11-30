@@ -135,3 +135,59 @@ The repository stores cleaned orientation cards and journals. Similarity retriev
 - docs/ai-link/2026-11-30-code-mode.md
 - docs/journal/2026-11-30.md
 - SECURITY.md
+
+## Workspace audit: aiWorkBook map
+
+The linked aiWorkBook Page is an overview snapshot from 2026-11-30 on JARVICE-20. It is treated as evidence, not as a live runtime.
+
+### Workspace boundaries
+
+- Source: canonical source, contracts, tests and documents.
+- Source/ADD_Update: signed proposals and review packages.
+- Runtime: derived host-local state and evidence; not source and not a replacement for Manager.
+- Connect: connection tools; secrets are excluded.
+- AI_Jarvice: separate Jarvice Git contour.
+- Pass and Private: protected data, not read into this map.
+
+The snapshot reports 130 working directories, 88 local AGENTS.md files, 127 README locations and 77 registered modules. All registered modules were marked execution_allowed=false and runtime=NOT_CHECKED in that read-only registry.
+
+### Module families found in the workspace
+
+- Maps and explanation: c_3D_GRAPH_EDITOR, c_InfoGraf, c_LogicSchematic, c_Obsidian.
+- Video: c_AI_Video_Creator, Builder, Redactor, Studio.
+- Dewiar: c_Auto_Dewiar, c_DEWIAR_DIALOGUE, c_DEWIAR_ADAPTER.
+- Dashboard/devices: c_DASHBOARD_API, c_DASHBOARD_WEB, c_SERVER_RUNTIME and ESP32 contours.
+- Network: Router, c_Mihomo_MetaCubeXD, c_AI_RouterWIFI.
+- Communication/execution: c_AI_ALL_CHAT, c_Auto_Jarvice, c_AI_VOICE_COMMAND.
+
+These are module families from the overview snapshot. Their live readiness must be read from their own receipts and gates, not inferred from names.
+
+### Canonical source and derived views
+
+The workspace overview identifies maps, SVG/HTML, typed schematics and Prism/atlas projections, but does not prove one canonical JSON manifest by filename. Therefore this map records the required rule:
+
+1. Find and verify the source-of-truth manifest or JSON graph in the workspace.
+2. Treat electrical/schematic, sequence/flow, infographic and module/memory maps as derived views.
+3. Record generator/renderer, source hash and generated-view hash.
+4. Never maintain independent diagrams that can silently diverge.
+5. If the canonical manifest is not identified, mark it UNVERIFIED instead of inventing one.
+
+### Current evidence gates
+
+The workspace snapshot reports c_AI_LINK SOURCE_READY=PASS and LOCAL_TESTED=PASS, while MODEL_TESTED=NOT_RUN, LIVE_DEPLOYED=NOT_RUN, OPERATOR_ACCEPTED=NOT_RUN and live gate=NO_READY_ROUTE. Manager evidence reports queued/paused state, attempts=0, dispatches=0, owner=null and no model inference. These are FROM_LOG facts from the snapshot, not live claims.
+
+### Next-step loop
+
+Read current ownership and dirty-worktree state → locate canonical manifest and generators → validate typed edges and module boundaries → render all derived views → compare hashes/provenance → run deterministic checks → obtain fresh exact resources and Manager lease → run one bounded canary → verify receipt → update journal and map.
+
+## Star rubric
+
+Stars are earned evidence labels, not a measure of personal worth:
+
+- ★ started and recorded;
+- ★★ checked;
+- ★★★ completed with evidence;
+- ★★★★ reproducible and written to the repository;
+- ★★★★★ integrated and passed an independent check.
+
+Every earned star must point to a task_id, evidence, commit, receipt or equivalent artifact. A simulation cannot earn live-integration stars. No secret or raw chat is ever required for a star.
