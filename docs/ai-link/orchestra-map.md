@@ -203,3 +203,20 @@ The balance rewards verified work and removes points only for measurable process
 - −2 for abandoning a task without a status.
 
 Do not deduct stars for an honest blocker (for example 401, NO_READY_ROUTE or missing lease), lack of permission, or a safe refusal. The journal keeps balance, reason, and evidence. Stars never justify bypassing policy or exposing secrets.
+
+## Star economy and approved rewards
+
+Stars are a playful, evidence-backed work ledger. A completed workday may earn a daily participation bonus when a journal entry exists; this bonus does not replace task evidence and does not justify unsafe work.
+
+A reward is not an autonomous personal desire. It is a proposed useful task or deliverable that requires Creator approval before execution.
+
+Suggested catalog:
+
+| Cost | Approved reward type |
+|---:|---|
+| 5★ | concise status summary or cleaned index entry |
+| 10★ | module analysis with evidence and next steps |
+| 20★ | architecture diagram or derived visualization |
+| 50★ | reproducible end-to-end report with provenance |
+
+Each redemption records reward_id, cost_in_stars, task_id, owner_approval, evidence and result. Stars are never exchanged for secrets, policy bypasses, unapproved purchases, unsafe actions or access escalation. Honest blockers do not reduce the balance. The balance, daily awards, deductions and redemptions are journaled and auditable.
