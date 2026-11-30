@@ -1,0 +1,37 @@
+{
+  "schema": "dot.automation-cycle.v1",
+  "cycle_id": "automation-2026-11-30T2304+03:00",
+  "status": "PLANNED_AFTER_RECONCILE",
+  "queue_limit": 10,
+  "execute_limit": 5,
+  "reconcile_limit": 5,
+  "planned_tasks": [
+    {"id":"study-chelo","title":"Проверить источники модели «Чело»","status":"PLANNED"},
+    {"id":"book-index","title":"Расширить индекс BOOK по подтверждённым структурам","status":"PLANNED"},
+    {"id":"third-organon","title":"Сверить дополнительные якоря Третьего Органона","status":"PLANNED"},
+    {"id":"c-index","title":"Довести bounded inventory C_*","status":"PLANNED"},
+    {"id":"memory-mcp","title":"Уточнить read-only Memory MCP contract","status":"PLANNED"},
+    {"id":"semantic-human","title":"Прогнать self-use Semantic/Human Memory simulation","status":"PLANNED"},
+    {"id":"guardian","title":"Проверить Guardian negative cases","status":"PLANNED"},
+    {"id":"archivist","title":"Проверить diff/revision/rollback evidence","status":"PLANNED"},
+    {"id":"ai-link-docs","title":"Сверить AI_LINK task timeline и gates","status":"PLANNED"},
+    {"id":"github-reconcile","title":"Проверить PR diff и журнал","status":"PLANNED"}
+  ],
+  "completed_bounded_steps": [
+    "Проверен текущий GitHub PR branch и наличие новых sanitized docs",
+    "Подтверждён Linux-путь BOOK и индекс Третьего Органона"
+  ],
+  "reconcile_checks": [
+    "секреты/raw chat не публиковались",
+    "документы помечены source/status",
+    "полный текст книги не копировался",
+    "live dispatch/model execution не запускались",
+    "следующий шаг отделён от факта"
+  ],
+  "blockers": [
+    "отдельный проект с буквальным именем chelo не найден read-only поиском",
+    "полный inventory C_* и полное чтение книги ещё не выполнены"
+  ],
+  "next_action": "В следующем hourly cycle взять не более пяти PLANNED задач, затем выполнить reconcile.",
+  "stars": {"status":"PENDING_EVIDENCE","amount":0}
+}
