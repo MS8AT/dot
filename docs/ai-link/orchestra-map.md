@@ -191,3 +191,15 @@ Stars are earned evidence labels, not a measure of personal worth:
 - ★★★★★ integrated and passed an independent check.
 
 Every earned star must point to a task_id, evidence, commit, receipt or equivalent artifact. A simulation cannot earn live-integration stars. No secret or raw chat is ever required for a star.
+
+### Star balance and deductions
+
+The balance rewards verified work and removes points only for measurable process failures:
+
+- −1 for a promised step that was not recorded;
+- −1 for a claim without evidence;
+- −1 for repeating an error without checking its cause;
+- −2 for crossing a safety boundary or presenting simulation as live;
+- −2 for abandoning a task without a status.
+
+Do not deduct stars for an honest blocker (for example 401, NO_READY_ROUTE or missing lease), lack of permission, or a safe refusal. The journal keeps balance, reason, and evidence. Stars never justify bypassing policy or exposing secrets.
