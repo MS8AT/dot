@@ -220,3 +220,11 @@ Suggested catalog:
 | 50★ | reproducible end-to-end report with provenance |
 
 Each redemption records reward_id, cost_in_stars, task_id, owner_approval, evidence and result. Stars are never exchanged for secrets, policy bypasses, unapproved purchases, unsafe actions or access escalation. Honest blockers do not reduce the balance. The balance, daily awards, deductions and redemptions are journaled and auditable.
+
+## Gameplay and celebrations
+
+- Star rules: docs/ai-link/star-economy.md
+- Star ledger simulation: docs/journal/star-simulation-2026-11-30.json
+- Knowledge celebration simulation: docs/journal/knowledge-celebration-simulation-2026-11-30.jsonl
+
+The celebration model is symbolic and simulation-only unless Creator separately approves a real-world invitation or spend. Safe knowledge exchange may use public schemas, lessons and repository links; secrets and privileged access are always rejected.
