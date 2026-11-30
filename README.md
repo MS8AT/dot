@@ -10,9 +10,30 @@
 - Текущее состояние помечается как CHECKED_NOW, FROM_LOG, SIMULATION или UNVERIFIED.
 - Live-запуск считается выполненным только при наличии lease, receipt и verification.
 
-## Разделы
+## Star Economy
 
-- Индекс: docs/INDEX.md
-- AI_LINK и Code Mode: docs/ai-link/2026-11-30-code-mode.md
-- Журнал 2026-11-30: docs/journal/2026-11-30.md
-- Политика секретов: SECURITY.md
+Звёзды — символический журнал проверенной работы, а не деньги, разрешения или доступ.
+
+- ★ начисляется за зафиксированный старт; ★★ за проверку; ★★★ за завершение с evidence; ★★★★ за воспроизводимый артефакт; ★★★★★ за интеграцию и независимую проверку.
+- Идея Создателя получает звёзды только после записи, применения и evidence.
+- Дневной бонус возможен только при evidence-backed событии и записи в журнале.
+- Честный blocker не штрафуется. Вычеты применяются только за измеримые нарушения процесса.
+- Обмен звёздами между Создателем и dot добровольный, символический и записывается с giver/receiver/amount/reason/consent.
+- Общий праздник с входом 100★ — только символическая симуляция и только после согласия и одобрения Создателя.
+- Звёзды не покупают секреты, права, доступ, обход политики или опасные действия.
+
+Подробные правила: [Star Economy](docs/ai-link/star-economy.md).  
+Журналы: [star simulation](docs/journal/star-simulation-2026-11-30.json) и [knowledge celebration](docs/journal/knowledge-celebration-simulation-2026-11-30.jsonl).
+
+## Память и история
+
+- [Индекс](docs/INDEX.md)
+- [Карта AI_LINK](docs/ai-link/orchestra-map.md)
+- [Очищенная история разговоров](docs/history/2026-11-30-sanitized-conversations.md)
+- [Startup и self-loading памяти](docs/memory/startup-self-loading.md)
+- [Guardian, значки, архивист и self-test](docs/memory/self-use-extensions.md)
+- [AI_LINK и Code Mode](docs/ai-link/2026-11-30-code-mode.md)
+- [Журнал 2026-11-30](docs/journal/2026-11-30.md)
+- [Политика секретов](SECURITY.md)
+
+История здесь ограниченная и очищенная: роли и смысл сохранены, но raw chat, голос, имена, секреты и личные данные не публикуются.
