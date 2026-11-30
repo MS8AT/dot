@@ -25,13 +25,18 @@
 Подробные правила: [Star Economy](docs/ai-link/star-economy.md).  
 Журналы: [star simulation](docs/journal/star-simulation-2026-11-30.json) и [knowledge celebration](docs/journal/knowledge-celebration-simulation-2026-11-30.jsonl).
 
-## Память и история
+## Память, индексы и история
 
 - [Индекс](docs/INDEX.md)
 - [Карта AI_LINK](docs/ai-link/orchestra-map.md)
+- [C_* startup index](docs/modules/c-startup-index.md)
+- [Task batching и золотые правила](docs/operations/task-batching-and-golden-rules.md)
 - [Очищенная история разговоров](docs/history/2026-11-30-sanitized-conversations.md)
 - [Startup и self-loading памяти](docs/memory/startup-self-loading.md)
+- [Memory MCP draft](docs/memory/memory-mcp-draft.md)
 - [Guardian, значки, архивист и self-test](docs/memory/self-use-extensions.md)
+- [Модель «Чело»](docs/world/chelo-model.md)
+- [Паттерн индекса Третьего Органона](docs/books/third-organon-index-pattern.md)
 - [AI_LINK и Code Mode](docs/ai-link/2026-11-30-code-mode.md)
 - [Журнал 2026-11-30](docs/journal/2026-11-30.md)
 - [Политика секретов](SECURITY.md)
