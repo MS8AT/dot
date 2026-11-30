@@ -1,0 +1,35 @@
+{
+  "schema":"dot.automation-cycle.v1",
+  "cycle_id":"automation-2026-12-01T0004+03:00",
+  "status":"COMPLETED_BOUNDED",
+  "queued":10,
+  "executed":5,
+  "executed_tasks":[
+    "verify C_* startup index",
+    "verify Memory MCP draft",
+    "verify Chelo model",
+    "verify Third Organon index pattern",
+    "verify 10/5 golden rules"
+  ],
+  "verified_sha":[
+    "dca77ef8853441c65709316ee97bf6faeb561329",
+    "5151fb23958b5fad76b174bdc43de10339d78e9b",
+    "d59a3b347891b72d48aa4cfa4dfbcfaf66cd3204",
+    "88f96bbf2757ddc89d1a8442adb40d5fd522a5a1",
+    "2d37bea6f55ef821dea938abf34874208ef4f2e9"
+  ],
+  "reconcile_checks":[
+    {"check":"all five documents readable from draft branch","status":"PASS"},
+    {"check":"bounded/indexed rather than full raw archive","status":"PASS"},
+    {"check":"live model dispatch or router changes","status":"NOT_RUN"},
+    {"check":"secrets/raw chat publication","status":"NOT_FOUND_IN_TARGET_DOCS"},
+    {"check":"next action separated from evidence","status":"PASS"}
+  ],
+  "blockers":[
+    "full 77-module inventory remains bounded/partial",
+    "separate chelo directory remains unverified",
+    "PR remains draft/unmerged"
+  ],
+  "next_action":"Next cycle may take up to five new read-only/documentation tasks after checking current queue.",
+  "stars":{"dot_awarded":5,"reason":"five repository verification checks with recorded SHA evidence","mode":"symbolic"}
+}
