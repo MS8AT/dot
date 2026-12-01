@@ -12,7 +12,8 @@
 
 ## Разделы
 
-- Индекс: docs/INDEX.md
+- [Индекс](docs/INDEX.md)
+- [С чего начинает Искра: принцип AI_LINK и рабочий контекст](docs/ai-link/operating-principle.md)
 - AI_LINK и Code Mode: docs/ai-link/2026-11-30-code-mode.md
 - Журнал 2026-11-30: docs/journal/2026-11-30.md
 - Политика секретов: SECURITY.md
