@@ -47,7 +47,7 @@
 
 ## English: Lesson 7, DVR → Dewiar
 
-1 December 2026, 14:52–15:02 UTC. Reviewer/learner: Iskra. Source reading only; no installation or launch. **CHECKED_NOW / OWNER_CONFIRMED / LIVE_NOT_RUN**.
+1 December 2026, 14:52–15:02 UTC. Learner: Iskra (performed the source review). Source reading only; no installation or launch. **CHECKED_NOW / OWNER_CONFIRMED / LIVE_NOT_RUN**.
 
 1. Checked the Iskra and WorckBook indexes. Kept the original `DVR` key, searched literally and by name substring, and tried `DWR` and `Dewiar`. Lockfile matches were irrelevant; some code-search results were incomplete.
 2. The Creator confirmed the [application fork](https://github.com/MS8AT/dewiar-app) and the [separate patch repository](https://github.com/MS8AT/MS8AT8DEwiar). `DVR` is our lookup key, not an official acronym.
