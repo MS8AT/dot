@@ -1,0 +1,13 @@
+{
+  "schema":"dot.game-cycle-greeting.v1",
+  "cycle_id":"game-cycle-2026-12-01-start",
+  "status":"STARTED_NOT_COMPLETED",
+  "greeting":"Новый игровой цикл начат. Удачи и хороших успехов!",
+  "rules":{"queue_max":10,"execute_max":5,"reconcile_max":5},
+  "purpose":["учиться","проверять","записывать evidence","развивать проект","зарабатывать символические звёзды"],
+  "stars_awarded":0,
+  "reason":"Приветствие и старт не заменяют evidence завершения.",
+  "next_action":"Сформировать bounded пакет и записать результаты новым cycle_id.",
+  "evidence":["docs/operations/task-batching-and-golden-rules.md","docs/ai-link/star-economy.md"],
+  "live":"NOT_RUN"
+}

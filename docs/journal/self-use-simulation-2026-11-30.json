@@ -1,0 +1,25 @@
+{
+  "schema": "dot.self-use-simulation.v1",
+  "task_id": "sim-self-use-2026-11-30-001",
+  "status": "SIMULATION",
+  "objective": "Проверить применение двухслойной памяти к текущему запросу без внешних действий",
+  "steps": [
+    {"step": 1, "module": "Semantic Memory", "input": "текущий запрос и связанные темы", "result": "найдены временные и смысловые связи", "status": "SIMULATION"},
+    {"step": 2, "module": "Human Memory", "input": "карточки c_HUMAN_MEMORY", "result": "подняты карточки self-use, task timeline, privacy и star economy", "status": "SIMULATION"},
+    {"step": 3, "module": "Code Mode/Organon", "input": "bounded context", "result": "сформирован план: sanitized history, startup doc, README links", "status": "SIMULATION"},
+    {"step": 4, "module": "Verifier", "input": "план и доступные источники", "result": "разделены FROM_LOG, CORRECTED, SIMULATION и UNVERIFIED; global search не подтвердил полный архив", "status": "SIMULATION"},
+    {"step": 5, "module": "Journal", "input": "результат проверки", "result": "подготовлена evidence-запись; внешний runtime не запускался", "status": "SIMULATION"}
+  ],
+  "verdict": {
+    "technical_integrity": "PASS_SIMULATION",
+    "semantic_verifier": "PASS_WITH_UNVERIFIED_BOUNDARY",
+    "live": "NOT_RUN",
+    "evidence": ["docs/history/2026-11-30-sanitized-conversations.md", "docs/memory/startup-self-loading.md"],
+    "next_action": "Подтвердить точные пользовательские определения терминов и реализовать self-use в runtime."
+  },
+  "stars": {
+    "dot": 4,
+    "reason": "собран bounded sanitized history, исправлена модель двух слоёв, добавлена startup-инструкция и evidence",
+    "mode": "symbolic_only"
+  }
+}

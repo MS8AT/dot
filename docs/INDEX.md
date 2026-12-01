@@ -1,20 +1,21 @@
-# Индекс работы
+# Индекс работы Искры
 
-## Проект
+## Читать при запуске
 
-- AI_LINK: распределённая система локальных AI-нод.
-- Code Mode: планировщик и аналитический слой над детерминированным runtime.
-- Единый принцип: web-dashboard и MCP/Code Mode читают одно состояние.
+1. [Принцип AI_LINK и рабочий контекст](ai-link/operating-principle.md).
+2. [Карта оркестра](ai-link/orchestra-map.md) и [структура](ai-link/orchestra-structure.md).
+3. [Самозагрузка памяти](memory/startup-self-loading.md) и [индекс модулей](modules/c-startup-index.md).
+4. Последний относящийся к задаче журнал; начинать с [сводки 1 декабря](journal/global-assessment-2026-12-01.md) и сверять любые датированные утверждения.
 
-## Текущие материалы
+## Рабочие материалы
 
-- [Принцип AI_LINK и рабочий контекст Искры](ai-link/operating-principle.md): перечитывать при запуске работы.
-- [Цикл 10/5](cycle-2026-12-01-10-5.md).
+- [Code Mode и условия допуска](ai-link/2026-11-30-code-mode.md).
+- [Цикл 10/5/5 и золотые правила](operations/task-batching-and-golden-rules.md); [запись цикла 1 декабря](cycle-2026-12-01-10-5.md).
+- [Guardian, Archivist и self-test](memory/self-use-extensions.md); [черновик Memory MCP](memory/memory-mcp-draft.md).
+- [Звёздная игра](ai-link/star-economy.md), [симуляционный реестр](journal/star-simulation-2026-11-30.json), [симуляция праздника](journal/knowledge-celebration-simulation-2026-11-30.jsonl).
+- [Очищенная история](history/2026-11-30-sanitized-conversations.md); [модель «Чело»](world/chelo-model.md); [индексный паттерн Третьего Органона](books/third-organon-index-pattern.md).
+- [Журнал 30 ноября](journal/2026-11-30.md); [сравнение полноты контекста](journal/2026-12-01-context-simulation.md).
 
-- Архитектура Code Mode и командного quorum: docs/ai-link/2026-11-30-code-mode.md
-- Хронология безопасной проверки: docs/journal/2026-11-30.md
+## Границы
 
-## Статусы
-
-- Локальная simulation-задача: COMPLETED / PASS_SIMULATION.
-- Live canary на узле 20: NOT_RUN; причина: NO_READY_ROUTE, manager_lease=NOT_RUN, API authorization не подтверждена.
+Локальная симуляция AI_LINK — PASS_SIMULATION по датированной записи. Реальный контрольный запуск узла 20 — NOT_RUN в той же записи. Прямое подключение Искры к рабочему Memory MCP не подтверждено. Балансы игр в приложенных файлах симуляционные; объединение документации ничего не начисляет.
