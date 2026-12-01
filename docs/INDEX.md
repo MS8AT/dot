@@ -15,6 +15,8 @@
 
 ## Рабочие материалы
 
+- [Урок № 8: восстановление контекста после повторного подключения](journal/2026-12-01-iskra-lesson-08-reconnect.md).
+
 - [Урок № 7: DVR, Dewiar, память и WorckBook](journal/2026-12-01-iskra-lesson-07-dvr.md).
 
 - [Проверка восстановления контекста и обеих памятей](journal/2026-12-01-iskra-memory-recovery.md).
