@@ -9,6 +9,8 @@
 
 ## Рабочие материалы
 
+- [Двусторонний русско-китайский режим](operations/chinese-conversation-mode.md): команды, формат и результаты проверок.
+
 - [Code Mode и условия допуска](ai-link/2026-11-30-code-mode.md).
 - [Цикл 10/5/5 и золотые правила](operations/task-batching-and-golden-rules.md); [запись цикла 1 декабря](cycle-2026-12-01-10-5.md).
 - [Guardian, Archivist и self-test](memory/self-use-extensions.md); [черновик Memory MCP](memory/memory-mcp-draft.md).
