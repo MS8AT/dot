@@ -77,3 +77,7 @@ Scenarios:
 - SECRET_EXCHANGE_REJECTED: event is blocked and no stars move when someone proposes secrets or privileged access.
 
 A real invitation, purchase, payment or external message is a separate action requiring ordinary confirmation. The celebration simulation can run without external communication.
+
+## Пробное правило: проявление
+
+См. [как выбрать проверяемый результат и не списывать звёзды вперёд](../operations/star-manifestation-pilot.md). Статус: TRIAL / SIMULATION, реального списания нет.
