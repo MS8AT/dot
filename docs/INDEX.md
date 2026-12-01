@@ -2,12 +2,16 @@
 
 ## Читать при запуске
 
+Для любой модели: [AGENTS.md](../AGENTS.md).
+
 1. [Принцип AI_LINK и рабочий контекст](ai-link/operating-principle.md).
 2. [Карта оркестра](ai-link/orchestra-map.md) и [структура](ai-link/orchestra-structure.md).
 3. [Самозагрузка памяти](memory/startup-self-loading.md) и [индекс модулей](modules/c-startup-index.md).
 4. Последний относящийся к задаче журнал; начинать с [сводки 1 декабря](journal/global-assessment-2026-12-01.md) и сверять любые датированные утверждения.
 
 ## Рабочие материалы
+
+- [Передача контекста любой модели: сводка 1 декабря](journal/2026-12-01-context-handoff.md).
 
 - [Двусторонний русско-китайский режим](operations/chinese-conversation-mode.md): команды, формат и результаты проверок.
 

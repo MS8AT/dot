@@ -27,6 +27,7 @@
 
 ## Память, индексы и история
 
+- [Вход для любой модели](AGENTS.md)
 - [Индекс](docs/INDEX.md)
 - [Двусторонний русско-китайский режим](docs/operations/chinese-conversation-mode.md)
 - [Принцип AI_LINK и рабочий контекст Искры](docs/ai-link/operating-principle.md)
