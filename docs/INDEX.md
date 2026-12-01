@@ -2,6 +2,8 @@
 
 ## Читать при запуске
 
+[Память Искры: решения и ветки](memory/iskra-memory.md).
+
 Для любой модели: [AGENTS.md](../AGENTS.md).
 
 1. [Принцип AI_LINK и рабочий контекст](ai-link/operating-principle.md).
