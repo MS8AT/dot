@@ -17,3 +17,9 @@
 4. Прими вход по [правилам входа](input/INDEX.md), проверь [границы влияния](influence/INDEX.md) и выполняй только разрешённые шаги. Запиши результат, источник, пробел и следующий шаг.
 
 Это инструкция самозагрузки, а не установленный автоматический загрузчик. Наличие файла не доказывает, что новая голосовая сессия уже его прочитала.
+
+### Языки записей / 日志语言 / Journal languages
+
+- **RU:** Записи Искры на GitHub публикуй сразу на русском, упрощённом китайском и английском в одном файле. Во всех версиях сохраняй дату, результат, источники, ограничения, оценку/проверку и следующий шаг, если они есть. Сохраняй исходные ссылки и статусы. Для старых записей не переписывай оригинал: добавляй недостающие версии и помечай сокращённые переводы. Обычная беседа остаётся на языке пользователя.
+- **简体中文：** Iskra 的 GitHub 日志在同一文件中同时使用俄语、简体中文和英语。各版本保留日期、结果、来源、限制、评分或审查及下一步（如适用）；链接和状态保持一致。补齐旧日志时保留原文，并注明是否为摘要。日常对话仍使用用户的语言。
+- **EN:** Publish each Iskra GitHub journal entry in Russian, Simplified Chinese and English together, in one file. Keep dates, outcomes, sources, limitations, grades/reviews and next steps aligned when applicable, with the original links and statuses. Preserve archived originals and label abridged translations. Normal conversation stays in the user’s language.

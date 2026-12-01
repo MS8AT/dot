@@ -12,3 +12,11 @@
 | Различить 10 задач, 5 действий и 5 проверок | Нет | Да |
 
 Итог: **2/6 → 6/6** по покрытию источниками. Это не замер точности модели или live-работы. Повторный подсчёт девяти событий в [симуляционном журнале](star-simulation-2026-11-30.json) дал 3★ Создателю и 6★ контуру Dot; отрицательных промежуточных остатков нет. Реальных начислений не было.
+
+## 简体中文摘要
+
+文档模拟：比较 main `07f0a81` 与加入 `6c0162d` 文档后的结果。原版能恢复启动顺序及模拟/阻塞区别，补充后也能恢复双层记忆、模拟星星余额、诚实阻塞不扣分和 10/5/5。覆盖率 2/6 → 6/6，不是模型或在线测试。重放 9 笔模拟记录得 3★ / 6★，无负余额，无真实变动。
+
+## English summary
+
+Documentation simulation: compared main `07f0a81` with that material plus `6c0162d`. Baseline recovered startup and block/simulation distinctions; added docs also recovered the two memory layers, simulated balances, no penalty for honest blockers and 10/5/5. Coverage 2/6 → 6/6, not model accuracy or live operation. Nine simulated events replayed to 3★ / 6★ without negative intermediate balances. No real award.

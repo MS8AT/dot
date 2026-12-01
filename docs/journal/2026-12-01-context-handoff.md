@@ -7,3 +7,11 @@
 - **Перевод:** прямая команда включает или выключает режим. Сначала перевод реплики между русским и китайским, затем собственный ответ Искры парами предложений, если он нужен. [Протокол и тесты](../operations/chinese-conversation-mode.md). 20 локальных тестов с заглушкой прошли; голосовая проверка частичная.
 - **Звёздная игра:** вести раздельный учёт участников и считать только проведённые события по [правилам](../ai-link/star-economy.md). Пять символических звёзд предложены и приняты как подарок, но перевод в журнал не проведён: доступный остаток не подтверждён. Ноль проведённых операций в новом учёте не означает отсутствия прежних обменов. Балансы симуляции не переносятся в текущий учёт. Праздник обмена знаниями остаётся идеей; событие не открывалось.
 - **Следующий шаг:** при следующем назначении открыть индекс и эту сводку; по игре сверить прежние подтверждённые записи, если они доступны. Не начислять и не списывать задним числом на основании догадки.
+
+## 简体中文摘要
+
+2026 年 12 月 1 日的已脱敏交接：AGENTS 串联索引、架构、记忆、10/5/5 和证据。启动时恢复相关决定并保留未知项；文档不能证明工作记忆已连接。中俄互译按直接指令开关，20 项替身测试通过，语音验证仅部分完成。星星分账；当时提出的 5 星未入账，模拟余额不计入实际。下一次先读索引和交接，不猜测、不补记未经证实的交易。
+
+## English summary
+
+Sanitized 1 Dec handoff, not a transcript: AGENTS links indexes, architecture, memory, 10/5/5 and evidence. Recover relevant decisions and retain unknowns at startup; docs do not prove a live memory connection. Direct commands toggle Russian/Chinese relay; 20 stub tests passed and voice validation was partial. Star accounts are separate; the historical 5-star gift was not posted, and simulated balances do not count. Read the index and handoff next; do not backdate unverified transactions.

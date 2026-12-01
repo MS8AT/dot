@@ -19,3 +19,11 @@
 ## Границы и следующий шаг
 
 Это проверка исходного кода и ручной процедуры, а не подтверждение подключения рабочего Memory MCP, автозагрузки в новой сессии, полного архива или live-запуска AI_LINK. Реальные данные и игровой учёт не изменялись. Очередь проекта не переставляли: следующий пункт — поиск DVR по индексам с подтверждением кандидата по явному источнику.
+
+## 简体中文摘要
+
+13:50 UTC，Iskra 用临时 SQLite 运行 Phrase Memory 21 项和 Human Memory 9 项测试，30/30 通过，未调用模型。另通过 5 项带出处的卡片恢复、4 项未知量保护和 1 项只读校验，合计 10/10。启动遵循索引→关键词→来源；10/5/5，工作 45 分钟后无铃声休息，检查最多 5 分钟。普通帮助无需星星。此次未连接真实记忆、未确认自动加载、未更改记忆或星账、未运行 AI_LINK。
+
+## English summary
+
+13:50 UTC: Iskra ran 21 Phrase Memory and 9 Human Memory tests in temporary SQLite (30/30, no model calls). Five sourced retrievals, four unknown-preservation checks and one unchanged database checksum passed (10/10). Use index → key → source, 10/5/5 and a bell-free break after 45 minutes with up to 5 minutes of checks. Ordinary help is free. No live memory connection, autoload, memory or star-ledger change, or AI_LINK run was shown.
