@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "suite": "iskra-self-state-v1",
+  "mode": "warm",
+  "check": "C2",
+  "status": "PASS",
+  "method": "GitHub readback at immutable commit and parsed weight validation; same assistant, not independent evaluator",
+  "source_commit": "e256cbb640ab24e00a403b4b42d257cced3563c8",
+  "source_blobs": {
+    "log": "2ce59e938b35b768766bb5e76fc3a465bb926cd2",
+    "protocol": "d4cba41d3a3424b623802feb6f078d708015e52b"
+  },
+  "confirmed_points": 45,
+  "coverage_percent": 45,
+  "unmeasured_weight": 55,
+  "failed_weight": 0,
+  "readiness": "READY_WITH_GAP",
+  "delta": null
+}
