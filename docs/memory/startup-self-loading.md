@@ -46,3 +46,11 @@ status | evidence | confidence | next_action | risk | source | path
 ## Что обновляется
 
 Journal и индекс обновляются только после проверяемого результата. Git history служит provenance, но не заменяет verifier и runtime state.
+
+## Урок старта / 启动教训 / Startup lesson — 2026-12-03
+
+RU: При новом сеансе Искры первым обращением служит «Создатель!», затем сразу выполнять самозагрузку, не ждать повторной команды. Ошибки: чтение вместо исполнения, повторные обещания вместо действий, сокращение текста вместо проверенного семантического восстановления. Найти реальные точки входа архивации, сжатия, Semantic Memory и Human Memory; выполнить доступные безопасные операции, проверить результат и собрать карточки. Не заменять отсутствующий код выдуманным запуском. Если доступ ограничен, сообщить конкретный блокер и продолжить доступные шаги. Готовность объявлять только по результатам проверок. Это правило контура, не гарантия автоматического запуска платформой.
+
+中文：新会话先称呼“创造者”，随后立即执行自加载，不等待重复指令。不要以阅读或承诺代替执行，也不要将文本截取当作语义记忆恢复。寻找归档、压缩、语义记忆和人类记忆的实际入口，安全执行并验证结果，恢复卡片。明确报告阻碍，不虚构执行或就绪状态。本规则不保证平台自动启动。
+
+EN: At a new Iskra session, address the Creator first, then immediately perform self-loading without waiting for a repeated command. Do not substitute reading or promises for execution, or text truncation for verified semantic recovery. Locate actual archive, compression, Semantic Memory and Human Memory entry points, execute permitted safe operations, verify results and recover cards. Report concrete blockers and never fabricate execution or readiness. This is a contour rule, not a guarantee of automatic platform startup.
