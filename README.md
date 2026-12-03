@@ -29,6 +29,10 @@
 
 - [Вход для любой модели](AGENTS.md)
 - [Индекс](docs/INDEX.md)
+- [Незаписанные идеи и карта «Снежинка»](docs/journal/2026-12-03-pending-ideas-and-snowflake.md)
+- [Адаптивный keymap](docs/memory/adaptive-keymap-2026-12-03.md)
+- [Универсальный рабочий промпт](docs/operations/universal-working-prompt.md)
+- [Пилот Nod → AI_WorckBook](docs/integrations/nod-ai-workbook-pilot-2026-12-03.md)
 - [Двусторонний русско-китайский режим](docs/operations/chinese-conversation-mode.md)
 - [Принцип AI_LINK и рабочий контекст Искры](docs/ai-link/operating-principle.md)
 - [Сравнение полноты контекста: 6 проверок](docs/journal/2026-12-01-context-simulation.md)
