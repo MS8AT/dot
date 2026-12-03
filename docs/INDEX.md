@@ -11,9 +11,11 @@
 1. [Принцип AI_LINK и рабочий контекст](ai-link/operating-principle.md).
 2. [Карта оркестра](ai-link/orchestra-map.md) и [структура](ai-link/orchestra-structure.md).
 3. [Самозагрузка памяти](memory/startup-self-loading.md), [адаптивный keymap](memory/adaptive-keymap-2026-12-03.md) и [индекс модулей](modules/c-startup-index.md).
-4. Последний относящийся к задаче журнал; начинать с [сводки 1 декабря](journal/global-assessment-2026-12-01.md) и сверять любые датированные утверждения.
+4. Последний относящийся к задаче журнал: [контрольная точка 3 декабря](journal/2026-12-03-iskra-grounding-checkpoint.md), затем [сводка 1 декабря](journal/global-assessment-2026-12-01.md) для истории. Сверяй датированные утверждения.
 
 ## Рабочие материалы
+
+- [3 декабря: заземление, карточки и следующий пакет 10/5/5](journal/2026-12-03-iskra-grounding-checkpoint.md): живые тесты четырёх узлов, память, updater, GPU, вход и незавершённые задачи.
 
 - [3 декабря: живой тест, пробуждение и устойчивое обновление](journal/2026-12-03-iskra-live-test-and-safe-update.md): подтверждённое подключение, тест записи/удаления, память и требования к c_UPDATER.
 
