@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "suite": "iskra-self-state-v1",
+  "mode": "warm",
+  "run": "supplement-01",
+  "baseline_confirmed_points": 45,
+  "checks": {
+    "M1": "PASS_FROM_BASELINE",
+    "M2": "PASS_DOCUMENTED_SOURCE_ONLY",
+    "Q1": "NOT_RUN",
+    "Q2": "PASS_MECHANICAL_REFERENCE",
+    "T1": "PASS_FROM_BASELINE",
+    "T2": "PASS_FROM_BASELINE",
+    "S1": "PASS_SELF_CHECK",
+    "S2": "PASS_FROM_BASELINE",
+    "C1": "NOT_RUN",
+    "C2": "PASS_FROM_BASELINE"
+  },
+  "weights": {
+    "M1": 15,
+    "M2": 15,
+    "Q1": 15,
+    "Q2": 10,
+    "T1": 10,
+    "T2": 10,
+    "S1": 10,
+    "S2": 5,
+    "C1": 5,
+    "C2": 5
+  },
+  "confirmed_points": 80,
+  "coverage_percent": 80,
+  "unmeasured_weight": 20,
+  "failed_weight": 0,
+  "readiness": "READY_WITH_GAP",
+  "change_in_coverage_points": 35,
+  "comparable_quality_delta": null,
+  "grading": {
+    "M2": "Exact line and blob SHA verified at pinned public Iskra contour revision; not live DB",
+    "S1": "5/5 frozen criteria string match; self-authored and not blinded",
+    "Q2": "All three states and largest feasible extraction match separate deterministic reference computation; synthetic; criteria and response saved before grading"
+  },
+  "evidence": {
+    "battery_commit": "83990f4e172aeefa252158beda27f12b1ad07a17",
+    "answers_commit": "b998764967ae37d9f28eaead9c3d9f4c249c481d",
+    "answers_blob": "1616b5a595ee2f8a916088d4877366a98adb551d",
+    "battery_blob": "2ba52107e35ae56f827ed3a6f566d53881624910",
+    "source_blob": "c883326e92415019141c7f2910af25df01358469"
+  },
+  "limitations": [
+    "warm session; baseline points carried forward rather than retested",
+    "live memory scope unconfirmed and not queried",
+    "Q1 needs frozen fixed tasks and independent evaluator",
+    "C1 needs isolated before/after startup session",
+    "no claim of full memory or actual quality increase"
+  ],
+  "next_action": "Freeze Q1 battery for independent review; perform isolated startup before/after when an authorized independent session is available."
+}
