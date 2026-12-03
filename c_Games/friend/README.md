@@ -1,6 +1,6 @@
-# New Elite Prisma — Holographic World
+# Паноптикум
 
-Рабочее название проекта. Ранее в материалах: Uniuersum Panopticum.
+Авторское название: Паноптикум (Uniuersum Panopticum).
 
 Авторский игровой проект друга.
 
