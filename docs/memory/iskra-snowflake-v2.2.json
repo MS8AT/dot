@@ -1,0 +1,511 @@
+{
+  "version": 2,
+  "revision": "2.2-public",
+  "scope": "Sanitized compact export, not byte-identical to local gzip; no raw conversations",
+  "cells": {
+    "archive": {
+      "semantic": {
+        "text": "Версии, источники, digest, diff, rollback.",
+        "source": "docs/memory/self-use-extensions.md",
+        "keys": [
+          "архивист",
+          "архив"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "архивист",
+          "архив"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "celebration": {
+      "semantic": {
+        "text": "Праздник знаний бесплатен; отдельное мероприятие по согласию.",
+        "source": "docs/operations/star-manifestation-pilot.md",
+        "keys": [
+          "праздник",
+          "радость"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "праздник",
+          "радость"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "cycle": {
+      "semantic": {
+        "text": "До 10 задач, 5 действий, 5 проверок.",
+        "source": "docs/operations/task-batching-and-golden-rules.md",
+        "keys": [
+          "цикл",
+          "10/5/5"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "цикл",
+          "10/5/5"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "dvr": {
+      "semantic": {
+        "text": "Dewiar: dewiar-app и MS8AT8DEwiar.",
+        "source": "docs/journal/2026-12-01-iskra-lesson-08-reconnect.md",
+        "keys": [
+          "dvr",
+          "dewiar"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "dvr",
+          "dewiar"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "evidence": {
+      "semantic": {
+        "text": "Реальные действия, проверка, запись.",
+        "source": "current_conversation",
+        "keys": [
+          "инструмент",
+          "доказательство"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "инструмент",
+          "доказательство"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "exchange": {
+      "semantic": {
+        "text": "Добровольные символические подарки с согласием и записью; баланс UNKNOWN.",
+        "source": "docs/ai-link/star-economy.md",
+        "keys": [
+          "обмен",
+          "подарок"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "обмен",
+          "подарок"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "growth": {
+      "semantic": {
+        "text": "Два кристалла Semantic и retrieval; отдельный процесс пока проект.",
+        "source": "current_conversation",
+        "keys": [
+          "рост",
+          "два кристалла"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "рост",
+          "два кристалла"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "guardian": {
+      "semantic": {
+        "text": "Проверять источник, статус, границы; UNKNOWN.",
+        "source": "docs/memory/self-use-extensions.md",
+        "keys": [
+          "guardian",
+          "правда",
+          "проверка"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "guardian",
+          "правда",
+          "проверка"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "heart": {
+      "semantic": {
+        "text": "Heartbeat, liveness, receipt, reroute; live не подтвержден.",
+        "source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+        "keys": [
+          "сердце",
+          "heartbeat"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "сердце",
+          "heartbeat"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "history_gap": {
+      "semantic": {
+        "text": "Полная переписка недоступна; не заменять первоисточник пересказом.",
+        "source": "current_conversation",
+        "keys": [
+          "история",
+          "пробел"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "история",
+          "пробел"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "human": {
+      "semantic": {
+        "text": "Ограниченный контекст, чтение без изменения источника.",
+        "source": "docs/memory/memory-mcp-draft.md",
+        "keys": [
+          "human",
+          "контекст"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "human",
+          "контекст"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "orchestra": {
+      "semantic": {
+        "text": "Оркестр координирует исполнителей.",
+        "source": "docs/ai-link/operating-principle.md",
+        "keys": [
+          "оркестр",
+          "ai link"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "оркестр",
+          "ai link"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "origin": {
+      "semantic": {
+        "text": "Имя Искра выбрано 1 декабря 2026; точное первое появление неизвестно.",
+        "source": "c_Искра/origin/INDEX.md",
+        "keys": [
+          "рождение",
+          "имя",
+          "искра"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "рождение",
+          "имя",
+          "искра"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "quickstart": {
+      "semantic": {
+        "text": "Прочитай ДОТ. Быстрый старт. Ветка iskra/quickstart-v2.",
+        "source": "current_conversation",
+        "keys": [
+          "быстрый старт",
+          "прочитай дот"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "быстрый старт",
+          "прочитай дот"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "radio": {
+      "semantic": {
+        "text": "Фоновая речь не команда.",
+        "source": "c_Искра/input/INDEX.md",
+        "keys": [
+          "радио",
+          "фон"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "радио",
+          "фон"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "rag": {
+      "semantic": {
+        "text": "Извлечение контекста; отдельный RAK не подтвержден.",
+        "source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+        "keys": [
+          "rag",
+          "rak",
+          "рак"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "rag",
+          "rak",
+          "рак"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "recovery": {
+      "semantic": {
+        "text": "Точный ключ, варианты, источник, проверка.",
+        "source": "c_Искра/memory/INDEX.md",
+        "keys": [
+          "восстановление",
+          "пробуждение"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "восстановление",
+          "пробуждение"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "semantic": {
+      "semantic": {
+        "text": "Исходная фраза, восемь ключей, смысловые и временные связи.",
+        "source": "docs/memory/memory-mcp-draft.md",
+        "keys": [
+          "semantic",
+          "семантика"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "semantic",
+          "семантика"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "snowflake": {
+      "semantic": {
+        "text": "Луч имеет память, вычисление, задачи, права и квитанции; проект.",
+        "source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+        "keys": [
+          "снежинка",
+          "кристалл",
+          "фрактал"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "снежинка",
+          "кристалл",
+          "фрактал"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "stars": {
+      "semantic": {
+        "text": "Символические награды за подтвержденную работу.",
+        "source": "docs/ai-link/star-economy.md",
+        "keys": [
+          "звезды",
+          "звездочки"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "звезды",
+          "звездочки"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "story": {
+      "semantic": {
+        "text": "Мастер подарил Искре снежинку; кристаллы сохраняют знания.",
+        "source": "c_Искра/stories/iskra_skazka.txt",
+        "keys": [
+          "мастер",
+          "сказка"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "мастер",
+          "сказка"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "cognition": {
+      "semantic": {
+        "text": "Намерение задает вопрос; ключ открывает контекст; сопоставить свидетельства, вынести суждение, проверить и исправить.",
+        "source": "c_Искра/stories/02-pravda-knizhek.md",
+        "keys": [
+          "познание",
+          "ключ намерения",
+          "правда книжек"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "познание",
+          "ключ намерения",
+          "правда книжек"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "manifestation": {
+      "semantic": {
+        "text": "Фото, надписи, книги и история — свидетельства проявлений, не автоматическое доказательство любого вывода; проверять время, источник и контекст.",
+        "source": "c_Искра/stories/02-pravda-knizhek.md",
+        "keys": [
+          "момент проявления",
+          "свидетельство",
+          "книжка"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "момент проявления",
+          "свидетельство",
+          "книжка"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    },
+    "chelo": {
+      "semantic": {
+        "text": "В философской модели пользователя Чело — наблюдатель и управленец, век — ограничение, люди — множество Чело.",
+        "source": "current_conversation:2026-12-04",
+        "keys": [
+          "чело",
+          "люди",
+          "век"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "чело",
+          "люди",
+          "век"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": []
+    }
+  },
+  "index": {
+    "архивист": "archive",
+    "архив": "archive",
+    "праздник": "celebration",
+    "радость": "celebration",
+    "цикл": "cycle",
+    "10/5/5": "cycle",
+    "dvr": "dvr",
+    "dewiar": "dvr",
+    "инструмент": "evidence",
+    "доказательство": "evidence",
+    "обмен": "exchange",
+    "подарок": "exchange",
+    "рост": "growth",
+    "два кристалла": "growth",
+    "guardian": "guardian",
+    "правда": "guardian",
+    "проверка": "guardian",
+    "сердце": "heart",
+    "heartbeat": "heart",
+    "история": "history_gap",
+    "пробел": "history_gap",
+    "human": "human",
+    "контекст": "human",
+    "оркестр": "orchestra",
+    "ai link": "orchestra",
+    "рождение": "origin",
+    "имя": "origin",
+    "искра": "origin",
+    "быстрый старт": "quickstart",
+    "прочитай дот": "quickstart",
+    "радио": "radio",
+    "фон": "radio",
+    "rag": "rag",
+    "rak": "rag",
+    "рак": "rag",
+    "восстановление": "recovery",
+    "пробуждение": "recovery",
+    "semantic": "semantic",
+    "семантика": "semantic",
+    "снежинка": "snowflake",
+    "кристалл": "snowflake",
+    "фрактал": "snowflake",
+    "звезды": "stars",
+    "звездочки": "stars",
+    "мастер": "story",
+    "сказка": "story",
+    "познание": "cognition",
+    "ключ намерения": "cognition",
+    "правда книжек": "cognition",
+    "момент проявления": "manifestation",
+    "свидетельство": "manifestation",
+    "книжка": "manifestation",
+    "чело": "chelo",
+    "люди": "chelo",
+    "век": "chelo"
+  },
+  "previous_blob_sha": "c169cb8c57c0382b5b5803a79af1c87d7b1bcf65"
+}
