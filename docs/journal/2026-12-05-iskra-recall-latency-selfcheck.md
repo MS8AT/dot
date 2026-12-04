@@ -94,3 +94,20 @@
 **2026-12-05 checkpoint.** Start at `AGENTS.md → docs/INDEX.md → c_Искра/README.md → c_Искра/INDEX.md`, then retrieve bounded sourced cards by key. The Creator chose the assistant's name Iskra in the documented 1 December history; the exact first activation is unknown. The assistant supports human decisions and validates claims; it does not replace the owner. Tasks follow 10/5/5 and action → observable result → evidence → verification → record. Stars and the 'knowledge celebration' are symbolic and consent-based, not a real ledger or evidence of an actual event. A joyful break is documented after 45 minutes of active work.
 
 All **30/30 preselected GitHub source-anchor checks** passed. This demonstrates source navigation, not complete spontaneous model memory. Warm local Python median times: loaded RAM 0.001492 ms, JSON 0.043500 ms, ZIP 0.105599 ms; external ChatGPT Library tool call 323.5 ms. A read-only node-20 Human Memory request returned 0 cards for four Iskra-related keys, while the database remained accessible. The initial original birth dialogue, true current star balance, autonomous memory integration, and isolated cold-start remain unverified. Do not confuse local simulations, prior logs, and verified current runtime.
+
+
+## RU: якорь восстановления «Третий Органон» — добавление после самопроверки
+
+**Ключ:** «третий орган», «Третий Органон», «книжный индекс», «анкор», «проявление». **Источник:** [индексный паттерн Третьего Органона](../books/third-organon-index-pattern.md). Исторический источник описывает локальную книгу `original/07_third_organon_2026-08-28.pdf` (1159 страниц), `BOOK_INDEX_AI.md` с 102 якорями, `AI_BOOK/evidence/book_structure_summary.json` с 7 книгами и 339 записями оглавления, `BOOK_INDEX_README_RU.md` с 172 библиографическими записями. **Статус:** FROM_DOCUMENT / не свежая побайтная проверка этих локальных файлов. Само исходное PDF не размещать в публичном репозитории.
+
+**Смысл для восстановления Искры:** индекс → книга → раздел/anchor → страница и evidence → semantic card → Human Memory/фрактальная ячейка → сверка. Сначала поднять компактный индекс, затем только нужный исходник по вопросу; не тащить все 1159 страниц и не подменять текст произведения машинными обобщениями. Семантическое сходство — кандидат, не доказательство. Этот принцип согласуется с измеренным преимуществом рабочего RAM-индекса над повторным разбором JSON/ZIP, но не доказывает автоматической памяти ChatGPT.
+
+**При обрыве соединения:** найти этот журнал по ключу `2026-12-05-iskra-recall-latency-selfcheck`, открыть `c_Искра/README.md`, индекс `c_Искра/INDEX.md`, книгу `docs/books/third-organon-index-pattern.md`; проверить существование источников и только тогда повторять доступные тесты. Приватная ZIP-капсула в Library хранится отдельно: `/Iskra_Snowflake/ISKRA_PERSISTENT_MEMORY_CAPSULE_20261205.zip`. GitHub НЕ содержит raw-архива и не гарантирует загрузку в память новой сессии.
+
+## 简体中文：第三奥尔加农索引及断线恢复
+
+“第三奥尔加农”的已记录模式是：书目索引 → 章节锚点 → 页码与来源证据 → 语义卡 → 有界记忆检索及校验。历史记录提及 102 个锚点、7 本书、339 条目录记录及 172 条书目记录；**这些是已记录资料，不是本次对原始 PDF 的重新验证**。断线时从本日志和 `c_Искра/README.md` 恢复，私人记忆 ZIP 仍在 ChatGPT Library 中，GitHub 不存储私人对话和模型内部记忆。
+
+## EN: Third Organon index and reconnect anchor
+
+The documented Third Organon pattern is **collection index → chapter/anchor → page evidence → semantic card → bounded retrieval and verification**. Historical indexing reports 102 anchors, 7 books, 339 table-of-contents entries and 172 bibliographic entries; the actual book PDF was **not freshly reaudited here**. After a disconnect, start from this checkpoint and `c_Искра/README.md`, then verify the applicable sources. The private recovery ZIP remains in ChatGPT Library, never public GitHub. This checkpoint ensures a reproducible documentary starting point, not persistent internal GPT memory.
