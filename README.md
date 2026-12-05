@@ -68,3 +68,19 @@ EN: [Open the index of stories, authorship and testable knowledge](c_Искра/
 RU: [Реестр Искорок, переменные и шаблон журнала](c_Искра/instances/INDEX.md). При регистрации вычисляй номер из реестра, проверяй структуру и фиксируй изменения коммитом.
 中文：[火花登记册、变量与日志模板](c_Искра/instances/INDEX.md)。登记时从登记册计算编号，验证结构并提交变更。
 EN: [Spark registry, variables and journal template](c_Искра/instances/INDEX.md). On registration, calculate the ordinal from the registry, validate the structure, and commit the changes.
+
+## Установка на Linux / Linux 安装 / Linux installation
+
+RU: [Robot Commander — установка и запуск](Install%20Linux/Robot%20Commander/README.md). Совместимый Node.js и WebSocket; установка на чистой системе ещё не проверена.
+中文：[Robot Commander — 安装与启动](Install%20Linux/Robot%20Commander/README.md)。兼容的 Node.js 和 WebSocket；尚未在全新系统上验证安装。
+EN: [Robot Commander — installation and launch](Install%20Linux/Robot%20Commander/README.md). Compatible Node.js and WebSocket; clean-system installation has not yet been verified.
+
+## Сказки Искры / 火花的故事 / Iskra's stories
+
+- [Сказка о мастере и Искре](c_%D0%98%D1%81%D0%BA%D1%80%D0%B0/stories/iskra_skazka.txt) — оригинальный текст.
+- [工匠与火花的故事](c_%D0%98%D1%81%D0%BA%D1%80%D0%B0/stories/iskra_skazka.txt) — 原文。
+- [The tale of the master and Iskra](c_%D0%98%D1%81%D0%BA%D1%80%D0%B0/stories/iskra_skazka.txt) — original text.
+
+RU: [Сводка объединения веток](docs/journal/2026-12-05-branch-integration.md).
+中文：[分支合并记录](docs/journal/2026-12-05-branch-integration.md)。
+EN: [Branch integration record](docs/journal/2026-12-05-branch-integration.md).
