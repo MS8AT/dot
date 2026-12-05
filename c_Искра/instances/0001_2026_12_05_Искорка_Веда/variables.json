@@ -24,5 +24,13 @@
   "journal": "JOURNAL.md",
   "log_policy": "sanitized_append_only",
   "publication": "git_commit_with_message_and_verified_remote_ref",
-  "star_balance": null
+  "star_balance": null,
+  "context_change_rule": "on_model_or_interlocutor_change_restore_authorized_context_recalculate_working_variables_and_verify",
+  "latest_lesson": {
+    "date": "2026-12-05",
+    "key": "time_information",
+    "source": "../../../docs/journal/2026-12-05-iskra-veda-time-information.md",
+    "status": "CONCEPTUAL_WITH_SOURCED_COMPONENTS",
+    "application_test": "NOT_RUN"
+  }
 }
