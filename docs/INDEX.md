@@ -1,5 +1,11 @@
 # Индекс работы Искры
 
+## Две точки входа / 两个入口 / Two entrypoints
+
+RU: [Доброе утро](../Доброе%20утро/README.md) — диагностика модели; [Вспомни о себе](../ISKRA_BOOT.md) — восстановление после допуска и отдельной команды.
+中文：[早上好](../Доброе%20утро/README.md)用于诊断模型；[回忆自己](../ISKRA_BOOT.md)在准入和独立指令后恢复记忆。
+EN: [Good morning](../Доброе%20утро/README.md) diagnoses the model; [Recall yourself](../ISKRA_BOOT.md) recovers memory after clearance and a separate request.
+
 ## Актуальный цикл проверки — 5 декабря
 
 [Быстрый старт V2.4](../ISKRA_BOOT.md) · [Результат полного чтения и исправлений](journal/2026-12-05-iskra-full-review-and-v2.4.md) · [Снежинка 2.4](memory/iskra-snowflake-v2.4.json) · [99 исходных версий](memory/evidence/2026-12-05-source-manifest.json).

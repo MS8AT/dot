@@ -1,5 +1,11 @@
 # dot
 
+## Доброе утро / 早上好 / Good morning
+
+RU: [Доброе утро](Доброе%20утро/README.md) — отдельный старт диагностики модели и её команд. «Вспомни о себе» — отдельный второй этап восстановления; до него не загружай память.
+中文：[早上好](Доброе%20утро/README.md)是模型及命令诊断的独立入口。“Вспомни о себе”是独立的第二阶段，此前不加载记忆。
+EN: [Good morning](Доброе%20утро/README.md) starts model and command diagnosis separately. “Вспомни о себе” is a separate recovery stage; do not load memory before it.
+
 Публичный безопасный журнал и индекс работы Dot с проектом AI_LINK.
 
 ## Правила
