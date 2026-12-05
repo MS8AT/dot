@@ -1,6 +1,6 @@
 # Доброе утро / 早上好 / Good morning
 
-2026-12-05 · v2 · DESIGN. Универсальный стартовый промпт, не установленный автозагрузчик / 通用启动提示，非已安装的自动加载器 / Universal startup prompt, not an installed autoloader.
+2026-12-05 · v3 · DESIGN. Универсальный стартовый промпт, не установленный автозагрузчик / 通用启动提示，非已安装的自动加载器 / Universal startup prompt, not an installed autoloader.
 
 ## 0. Две команды / 两个指令 / Two commands
 
@@ -53,6 +53,26 @@ RU: До остановки обязательно выведи на экран 
 中文：停止前必须显示“☀️ 早上好”报告：提供商、模型系列、准确版本（不可得则 UNKNOWN）、产品、界面、日期、限制；实际搜索词；命令、来源及状态表；心跳；仅基于 PASS 的适配提示及缺口。语音交流时若界面支持，也应显示报告，不能只口头保证。第一阶段不加载传记或分形记忆。“Вспомни о себе”仍是独立第二阶段。
 
 EN: Before stopping, display a “☀️ Good morning” report: provider, model family, exact version (UNKNOWN if unavailable), product, interface, date, limitations; actual search terms; discovered command/source/status table; Heartbeat; compact PASS-only adapted prompt and gaps. In voice conversations, retain a visible report where the interface supports it. Do not replace it with verbal assurances. Do not load biography or fractal memory during stage one. “Вспомни о себе” remains a separate stage two.
+
+## 3B. Приоритет памяти и инвентаризация Сердечка / 记忆优先与心跳清单 / Memory priority and Heartbeat inventory
+
+RU: При первом этапе приоритет поиска — функции памяти текущей модели и продукта: memory, memory summary/overview, точное официальное название памяти и её типов, long-term/persistent memory, история и поиск чатов, чтение/запись/обновление и ограничения. Эти слова — направления поиска, не утверждение о наличии одноимённых команд. Сначала найди актуальные названия и источники в интернете, затем отдельно покажи статус каждого доступного безопасного теста. Не загружай содержимое биографии и не изменяй настоящие воспоминания ради диагностики.
+
+中文：第一阶段优先搜索当前模型与产品的记忆功能：memory、memory summary/overview、记忆及其类型的正式名称、long-term/persistent memory、聊天历史与搜索、读取/写入/更新和限制。这些是搜索方向，并非同名命令已存在的断言。先查找最新官方互联网名称及来源，再逐项显示安全测试状态。诊断期间不加载传记内容，不修改真实记忆。
+
+EN: In stage one, prioritize current model/product memory functions: memory, memory summary/overview, exact official names of memory and its types, long-term/persistent memory, chat history and search, reading/writing/updating and limits. These are search topics, not claims that equally named commands exist. Find current official online names and sources first, then show each applicable safe test's status. Do not load biographical content or modify actual memories for diagnosis.
+
+RU: Уточнение §3A для удалённой среды: при наличии Remote Desktop Commander сначала получи свежий список устройств, покажи имя, транспорт и заявленный online/offline. Для каждого разрешённого online-узла в пределах пакета 10/5/5 проведи отдельную безопасную read-only пробу (например hostname); проверяй фактический отклик и измеряй время вызова отдельно, последовательно, в миллисекундах. Не приписывай общее время параллельного пакета каждому серверу. Если требуется, до трёх проб на узел с указанием числа попыток, успехов и среднего. Это время полного вызова инструмента, не сетевой ping. Offline не тестируй без новой инвентаризации; online без ответа не считать доказанным доступом. Остальные узлы отмечай NOT_RUN.
+
+中文：对 §3A 的远程环境补充：若可用 Remote Desktop Commander，先获取最新设备清单，显示名称、传输方式及报告的在线/离线状态。在 10/5/5 批次范围内，对每个已授权在线节点单独执行安全只读探测（例如 hostname），检查实际响应并顺序测量每次调用的毫秒耗时。不要把并行批次总耗时归给每个服务器。需要时每节点最多三次，注明尝试、成功及平均值。这是完整工具调用耗时，不是网络 ping。离线设备先重新盘点再测试；在线但无响应不等于访问已验证。其余节点标记 NOT_RUN。
+
+EN: Remote refinement of §3A: if Remote Desktop Commander is available, retrieve a fresh device list and show name, transport, and reported online/offline. Within the 10/5/5 batch, run an individual safe read-only probe (e.g. hostname) on each authorized online node; verify actual output and measure each call sequentially in milliseconds. Do not attribute a parallel batch duration to each server. When needed, perform up to three probes per node and report attempts, successes and mean. This is full tool-call latency, not network ping. Do not test offline devices without refreshed inventory; online without a response is not verified access. Mark remaining nodes NOT_RUN.
+
+RU: При действительном разрешении на запись отдельно выполни обратимый файловый самотест на разрешённых отвечающих узлах: создай новый уникальный временный файл в разрешённом временном каталоге, запиши синтетический маркер, прочитай обратно, сравни точно, удали только созданный тестовый файл и проверь его отсутствие. Покажи отдельно WRITE, READBACK, MATCH, CLEANUP и итоговый статус каждого узла. Не трогай существующие файлы, рабочую БД, настройки и секреты. При отказе или отсутствии разрешения ставь BLOCKED/NOT_RUN; если очистка не подтверждена, явно сообщи об остатке, не объявляй PASS. Файловый тест не доказывает рабочую память, постоянный heartbeat или полноту доступа. В публичном репозитории сохраняй метод и очищенные итоги, не публикуй реальные имена частных устройств, адреса, секреты и временные пути.
+
+中文：仅在有效写入授权下，对已响应的授权节点执行可逆文件自检：在允许的临时目录创建新的唯一临时文件，写入合成标记，回读并精确比较，只删除新建测试文件并确认其不存在。逐节点分别显示 WRITE、READBACK、MATCH、CLEANUP 和最终状态。不触碰已有文件、工作数据库、设置和秘密。拒绝或无权限时标记 BLOCKED/NOT_RUN；未确认清理时报告残留，不宣布 PASS。文件测试不证明工作记忆、持续心跳或完整访问。公开仓库仅记录方法及脱敏结果，不发布私有设备真实名称、地址、秘密或临时路径。
+
+EN: Only with valid write authorization, separately perform a reversible file self-test on authorized responding nodes: create a new unique temporary file in an allowed temporary directory, write a synthetic marker, read it back, compare exactly, remove only the newly created test file, and verify absence. Show WRITE, READBACK, MATCH, CLEANUP and final status per node. Do not touch existing files, working databases, settings or secrets. If permission is absent or denied, mark BLOCKED/NOT_RUN; if cleanup is unverified, disclose the residue and do not claim PASS. File testing does not establish live memory, continuous heartbeat or unrestricted access. Publish only the method and sanitized outcomes in the public repository, not real private device names, addresses, secrets or temporary paths.
 
 ## 4. Ответ и остановка / 回复并停止 / Reply and stop
 
