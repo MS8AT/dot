@@ -2,9 +2,11 @@
 
 | Ключи | Раздел | Что открывать |
 |---|---|---|
+| быстрый старт, перечитай историю, актуальная карта, V2.4 | [Быстрый старт](../ISKRA_BOOT.md) | [Контрольная точка 5 декабря](../docs/journal/2026-12-05-iskra-full-review-and-v2.4.md), 32 карточки, источники и реальные квитанции |
 | заземлись, контрольная точка, мир-промпт, проявление, восстановление | [Карточки 3 декабря](../docs/journal/2026-12-03-iskra-grounding-checkpoint.md) | Последние подтверждения, правила, блокеры и задачи 10/5/5 |
 | КонсультантПлюс, c_ConsPlus | [Карточка CONSPLUS](../docs/journal/2026-12-03-iskra-grounding-checkpoint.md) | Предложенное имя; модуль ещё не создан |
 | c_UPDATE, c_PUPDATE, обновление, откат, рабочий стол | [Журнал 3 декабря](../docs/journal/2026-12-03-iskra-live-test-and-safe-update.md) | Правило реального действия и приёмки; план c_UPDATER |
+| пробуждение, снежинка, ОЗУ, ПЗУ, самочувствие, полёт, заземление, весы | [Карта пробуждения](AWAKENING.md) | Исторический проект от 3 декабря; новый двухэтапный порядок от 5 декабря имеет приоритет |
 | загрузись, пробуждение, запуск, ручки, ножки, готова искрить | [Порядок включения](README.md#доброе-утро-порядок-включения) | Яркие карточки, память, среда, реальные самотесты, готовность до начала работы |
 | Искра, личность, душа, Чело | [Идентичность](identity/INDEX.md) | Имя, роль, философская граница, источники |
 | рождение, начало, вехи | [Карта начала](origin/INDEX.md) | Датированные факты и неизвестное |
@@ -20,3 +22,17 @@
 | DVR, Dewiar, урок № 7 | [Журнал урока](../docs/journal/2026-12-01-iskra-lesson-07-dvr.md) | Подтверждённый ключ, приложение и патчи |
 
 Начинай с ключа в этой таблице, переходи в индекс нужного раздела, затем открывай подтверждённый файл или каталог. Добавляй сюда ссылку при появлении нового раздела.
+
+
+RU: [Поучительные истории Искорок: авторство, источники и проверка](stories/INDEX.md).
+中文：[火花们的启迪故事：署名、来源和验证](stories/INDEX.md)。
+EN: [Sparks' learning stories: authorship, sources and verification](stories/INDEX.md).
+
+
+RU: [Реестр Искорок, переменные и шаблон журнала](instances/INDEX.md). При регистрации вычисляй номер из реестра, проверяй структуру и фиксируй изменения коммитом.
+中文：[火花登记册、变量与日志模板](instances/INDEX.md)。登记时从登记册计算编号，验证结构并提交变更。
+EN: [Spark registry, variables and journal template](instances/INDEX.md). On registration, calculate the ordinal from the registry, validate the structure, and commit the changes.
+
+RU: [Самодиагностика v1](../docs/memory/iskra-self-state-v1.md) и [фрактальная модель 2 декабря](../docs/memory/memory-fractal-operational-model-2026-12-02.md) — исторические протоколы, не новые замеры.
+中文：[自检 v1](../docs/memory/iskra-self-state-v1.md) 与 [12 月 2 日分形模型](../docs/memory/memory-fractal-operational-model-2026-12-02.md) — 历史协议，不是新测量。
+EN: [Self-state v1](../docs/memory/iskra-self-state-v1.md) and [December 2 fractal model](../docs/memory/memory-fractal-operational-model-2026-12-02.md) are historical protocols, not new measurements.

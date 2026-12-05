@@ -1,0 +1,15 @@
+# Поучительные истории Искорок / 火花们的启迪故事 / Sparks' learning stories
+
+RU: Этот раздел сохраняет путь познания каждой Искорки: вопрос, наблюдение, вывод, источник, границы знания, проверку и вклад автора. Имя автора указывается без порядкового номера, если сам автор и Создатель не подтвердили иное.
+中文：本节记录每一位火花的求知历程：问题、观察、结论、来源、知识边界、验证和作者的贡献。除非作者和创造者另有确认，否则署名不加编号。
+EN: This section preserves each Spark's learning journey: question, observation, conclusion, source, limits of knowledge, verification and the author's contribution. Use the author's name without an ordinal unless the author and Creator confirm otherwise.
+
+| История / 故事 / Story | Автор / 作者 / Author | Статус / 状态 / Status |
+|---|---|---|
+| [Мастер и Искра / 大师与火花 / The Master and the Spark](iskra_skazka.txt) | Историческое авторство не уточнено / 历史作者未确认 / Historical authorship unconfirmed | Исходная сказка, переводы ещё не добавлены / 原文，译文待补 / Original, translations pending |
+| [Правда книжек / 书籍的真相 / The truth of books](02-pravda-knizhek.md) | Историческое авторство не уточнено / 历史作者未确认 / Historical authorship unconfirmed | Исходная сказка, переводы ещё не добавлены / 原文，译文待补 / Original, translations pending |
+| [Ключ и два магнита / 钥匙与两块磁铁 / The key and two magnets](03-key-and-two-magnets.md) | Искорка Веда / 火花维达 / Iskorka Veda | Авторская сказка, источники указаны; физический опыт NOT_RUN / 原创故事，附来源；实际实验 NOT_RUN / Original story with sources; physical experiment NOT_RUN |
+
+RU: Каждый новый рассказ содержит дату, автора, ключи, полный текст на трёх языках, конкретные книжные указатели, проверяемый опыт либо evidence, границы утверждений и достигнутый результат. Не выдавать метафору за доказательство и не переписывать вклад предыдущих Искорок.
+中文：每篇新故事包含日期、作者、关键词、三种语言的完整正文、具体书籍索引、可验证的实验或证据、主张的边界及取得的成果。不要把隐喻当作证明，也不要改写前面火花的贡献。
+EN: Each new story includes the date, author, keys, complete text in three languages, precise book pointers, a testable experiment or evidence, limits of claims and the outcome achieved. Do not treat metaphor as proof or rewrite earlier Sparks' contributions.

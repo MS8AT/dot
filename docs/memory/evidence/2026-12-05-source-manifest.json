@@ -1,0 +1,1045 @@
+{
+  "schema": "dot.source-review-manifest/v1",
+  "date": "2026-12-05",
+  "timezone_offset": "UTC+03:00",
+  "repository": "MS8AT/dot",
+  "scope": "All unique file blobs reachable at the eight inspected branch heads; historical startup variants read as full diffs from main.",
+  "not_claimed": [
+    "All deleted files in every historical commit",
+    "A complete raw conversation archive",
+    "Private capsule availability",
+    "Live memory restoration"
+  ],
+  "branch_heads": [
+    {
+      "name": "codex/iskra-self-state-2026-12-03",
+      "commit": "9175a4fe35da781f95e715be3905eb9445a9ed7b"
+    },
+    {
+      "name": "codex/memory-fractal-2026-12-02",
+      "commit": "67adafb388469693424533ffbe1e147b212b9590"
+    },
+    {
+      "name": "docs/iskra-replay-memory-2026-12-04",
+      "commit": "9b3f8ec02bda113ec47e5ede05559de84d3a8bfa"
+    },
+    {
+      "name": "docs/iskra-story-index-2026-12-03",
+      "commit": "094ea4011b5c1357b1a3d6d5b66b78f55ab478e2"
+    },
+    {
+      "name": "docs/orchestra-structure-2026-11-30",
+      "commit": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79"
+    },
+    {
+      "name": "iskra/awakening-snowflake-2026-12-03",
+      "commit": "b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8"
+    },
+    {
+      "name": "iskra/quickstart-v2",
+      "commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846"
+    },
+    {
+      "name": "main",
+      "commit": "170a1c2bea69bafffb1e4bb758a70b7cdf653411"
+    }
+  ],
+  "counts": {
+    "unique_blobs": 99,
+    "history_and_journals": 36,
+    "other_documents_and_examples": 63,
+    "byte_matches": 99
+  },
+  "entries": [
+    {
+      "path": "AGENTS.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "e9bdf27b40775d37a9f96afba037cb2690fac300",
+      "size_bytes": 3485,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/AGENTS.md"
+    },
+    {
+      "path": "ISKRA_BOOT.md",
+      "ref": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "branch": "iskra/quickstart-v2",
+      "blob_sha": "06fd1519ec1618bda8464623a86e21438e2cd8be",
+      "size_bytes": 1260,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/ISKRA_BOOT.md"
+    },
+    {
+      "path": "README.md",
+      "ref": "094ea4011b5c1357b1a3d6d5b66b78f55ab478e2",
+      "branch": "docs/iskra-story-index-2026-12-03",
+      "blob_sha": "d5a0f156894cd33536e81f36e1915f2196797b6f",
+      "size_bytes": 4739,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/094ea4011b5c1357b1a3d6d5b66b78f55ab478e2/README.md"
+    },
+    {
+      "path": "README.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "a0dfc6d1877a0efdb2f0de11c3f3183b0c548608",
+      "size_bytes": 4561,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/README.md"
+    },
+    {
+      "path": "README.md",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "299115484ba4f5033436c431b4702dc4b132a46e",
+      "size_bytes": 3755,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/README.md"
+    },
+    {
+      "path": "README.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "b6b33675a16b9bd38484e81227b4ee22cdae09a5",
+      "size_bytes": 4162,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/README.md"
+    },
+    {
+      "path": "SECURITY.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "d26b82c95008048231ab0118ce2f4a9f9d900b6f",
+      "size_bytes": 947,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/SECURITY.md"
+    },
+    {
+      "path": "c_Games/friend/README.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "4f85991763061d98d5e5fcb565851f70860ac42b",
+      "size_bytes": 3017,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Games/friend/README.md"
+    },
+    {
+      "path": "c_Искра/AWAKENING.md",
+      "ref": "b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8",
+      "branch": "iskra/awakening-snowflake-2026-12-03",
+      "blob_sha": "ea9f173b632e9d55f0b0c8b78d7b967a780162e6",
+      "size_bytes": 5860,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8/c_Искра/AWAKENING.md"
+    },
+    {
+      "path": "c_Искра/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "bf0a958c725a9ba19041adfdab037ed4b4962ffa",
+      "size_bytes": 3768,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/INDEX.md"
+    },
+    {
+      "path": "c_Искра/INDEX.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "d6d4ccb75cbd97b6fde5afcce86c67cd106533d8",
+      "size_bytes": 2296,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/c_Искра/INDEX.md"
+    },
+    {
+      "path": "c_Искра/INDEX.md",
+      "ref": "b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8",
+      "branch": "iskra/awakening-snowflake-2026-12-03",
+      "blob_sha": "7c4565c5f6d8668764c4968929413fe177b16fab",
+      "size_bytes": 2579,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8/c_Искра/INDEX.md"
+    },
+    {
+      "path": "c_Искра/README.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "d31dbd847ca77399c358e64918b94fab81cadd83",
+      "size_bytes": 10577,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/README.md"
+    },
+    {
+      "path": "c_Искра/README.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "c883326e92415019141c7f2910af25df01358469",
+      "size_bytes": 8060,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/c_Искра/README.md"
+    },
+    {
+      "path": "c_Искра/contours/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "3c40c0a6b5fb6540ff9c2665f18958a802c9900f",
+      "size_bytes": 749,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/contours/INDEX.md"
+    },
+    {
+      "path": "c_Искра/identity/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "55a7a5c092b502b4ad1cddb4f2c05e3be4775d1c",
+      "size_bytes": 1686,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/identity/INDEX.md"
+    },
+    {
+      "path": "c_Искра/influence/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "a652e129097194fa4781ad0543848e7a5f66dc09",
+      "size_bytes": 1081,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/influence/INDEX.md"
+    },
+    {
+      "path": "c_Искра/input/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "e11ef6f50b3d4ead7721cefc6a214c065e67524b",
+      "size_bytes": 2145,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/input/INDEX.md"
+    },
+    {
+      "path": "c_Искра/journal/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "b3cbc1fe397b3d14941e14df6714a01256a83a57",
+      "size_bytes": 1503,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/journal/INDEX.md"
+    },
+    {
+      "path": "c_Искра/memory/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "53977e55bc3f46ec006720c5e50a144ebc190de9",
+      "size_bytes": 1786,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/memory/INDEX.md"
+    },
+    {
+      "path": "c_Искра/memory/INDEX.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "ace4aed71e953cf2d47ae56de97d72b0b5a2cfc3",
+      "size_bytes": 1163,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/c_Искра/memory/INDEX.md"
+    },
+    {
+      "path": "c_Искра/origin/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "f38bb514413659939bc836b7fe74ec011a270e38",
+      "size_bytes": 1358,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/origin/INDEX.md"
+    },
+    {
+      "path": "c_Искра/rules/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "5fd4e92883ec7fa976c69b78863341c8bcdf9005",
+      "size_bytes": 2949,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/rules/INDEX.md"
+    },
+    {
+      "path": "c_Искра/stories/02-pravda-knizhek.md",
+      "ref": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "branch": "iskra/quickstart-v2",
+      "blob_sha": "088e1df921d538369f32ca6aa197a749b30cb082",
+      "size_bytes": 3554,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/stories/02-pravda-knizhek.md"
+    },
+    {
+      "path": "c_Искра/stories/iskra_skazka.txt",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "514c4748c6e9e0663974f01315b9b4caa6ec4e2c",
+      "size_bytes": 3177,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/c_Искра/stories/iskra_skazka.txt"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "6206b38e34922fe53dd2af1e860751558084a7e1",
+      "size_bytes": 5087,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/INDEX.md"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "5900d4ef128169e47ed7a80a4c73d7154c39da33",
+      "size_bytes": 833,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/docs/INDEX.md"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "ff64d55c6fdd5a5079f938c17d443563f23fb182",
+      "size_bytes": 3425,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/INDEX.md"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "ref": "b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8",
+      "branch": "iskra/awakening-snowflake-2026-12-03",
+      "blob_sha": "91b87ba807bee565d5a650c5f4b93587723832f9",
+      "size_bytes": 3607,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8/docs/INDEX.md"
+    },
+    {
+      "path": "docs/ai-link/2026-11-30-code-mode.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "78262a6bb948651a27f59898e22404dbda77e7b8",
+      "size_bytes": 2222,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/ai-link/2026-11-30-code-mode.md"
+    },
+    {
+      "path": "docs/ai-link/operating-principle.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "e49cf8b0a6df4c992131ce2dec37f079b512d5b3",
+      "size_bytes": 5784,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/ai-link/operating-principle.md"
+    },
+    {
+      "path": "docs/ai-link/orchestra-map.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "2e02822b845f35fd159d009a70c10c3eb7a17d43",
+      "size_bytes": 13138,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/ai-link/orchestra-map.md"
+    },
+    {
+      "path": "docs/ai-link/orchestra-structure.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "20ee907818ccff5969541f95ac5a79cfcf3f992c",
+      "size_bytes": 3297,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/ai-link/orchestra-structure.md"
+    },
+    {
+      "path": "docs/ai-link/star-economy.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "cbb08073a043b2a2b16708b2e772ea8e3edcddcb",
+      "size_bytes": 4333,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/ai-link/star-economy.md"
+    },
+    {
+      "path": "docs/ai-link/star-economy.md",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "2e9d45c2b10af89c6cc9e450d96f7bc4c4661ca6",
+      "size_bytes": 4029,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/docs/ai-link/star-economy.md"
+    },
+    {
+      "path": "docs/books/third-organon-index-pattern.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "cab92a4e6092d1be68d63d494b11eb1649785739",
+      "size_bytes": 3758,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/books/third-organon-index-pattern.md"
+    },
+    {
+      "path": "docs/books/third-organon-index-pattern.md",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "88f96bbf2757ddc89d1a8442adb40d5fd522a5a1",
+      "size_bytes": 3762,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/docs/books/third-organon-index-pattern.md"
+    },
+    {
+      "path": "docs/cycle-2026-12-01-10-5.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "9c1b9b6f8d829375fe1c0088d72841c33af21dd9",
+      "size_bytes": 2799,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/cycle-2026-12-01-10-5.md"
+    },
+    {
+      "path": "docs/game-cycle-greeting-2026-12-01.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "0b1c91464c31cbc1f7d1777a7b58952064c61814",
+      "size_bytes": 1229,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/game-cycle-greeting-2026-12-01.md"
+    },
+    {
+      "path": "docs/global-assessment-2026-12-01.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "02690dad2294ed234f437054f1c5b7fcd4f2204c",
+      "size_bytes": 1880,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/global-assessment-2026-12-01.md"
+    },
+    {
+      "path": "docs/history/2026-11-30-sanitized-conversations.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "3216369fd753f365a0d2e3e5e25f7fc299ca5a63",
+      "size_bytes": 8503,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/history/2026-11-30-sanitized-conversations.md"
+    },
+    {
+      "path": "docs/history/2026-12-03-recovered-keys.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "43426923396431c75af9d904950404e60dc43775",
+      "size_bytes": 4718,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/history/2026-12-03-recovered-keys.md"
+    },
+    {
+      "path": "docs/integrations/nod-ai-link-evaluation-2026-12-02.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "cbbb25c9fab2ed26b963e621b53ab21f2b3c2ca1",
+      "size_bytes": 2282,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/integrations/nod-ai-link-evaluation-2026-12-02.md"
+    },
+    {
+      "path": "docs/integrations/nod-ai-workbook-pilot-2026-12-03.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "1458e36eef88d494e0068da9b2c0c0861d1b74f4",
+      "size_bytes": 4872,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/integrations/nod-ai-workbook-pilot-2026-12-03.md"
+    },
+    {
+      "path": "docs/journal/2026-11-30.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "36afe2009b8895030f70466ac3ebcd692c16e619",
+      "size_bytes": 2607,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-11-30.md"
+    },
+    {
+      "path": "docs/journal/2026-11-30.md",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "65ee94a9ebef787bc923445a982b3a6f9d0baca5",
+      "size_bytes": 1543,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/docs/journal/2026-11-30.md"
+    },
+    {
+      "path": "docs/journal/2026-12-01-context-handoff.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "29a5bbc0f08a1a41e46107bdc4885e0f962e5d10",
+      "size_bytes": 3774,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-01-context-handoff.md"
+    },
+    {
+      "path": "docs/journal/2026-12-01-context-simulation.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "ce945979d0a88edb14403206b19eec6fdea23507",
+      "size_bytes": 2455,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-01-context-simulation.md"
+    },
+    {
+      "path": "docs/journal/2026-12-01-iskra-cycle-01.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "0eccbdd895a983261d12ee4826afbab9d922b8f1",
+      "size_bytes": 8936,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-01-iskra-cycle-01.md"
+    },
+    {
+      "path": "docs/journal/2026-12-01-iskra-lesson-07-dvr.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "5aa7d1cef565d7bdeef99c22d955591f9e148f8a",
+      "size_bytes": 10352,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-01-iskra-lesson-07-dvr.md"
+    },
+    {
+      "path": "docs/journal/2026-12-01-iskra-lesson-08-reconnect.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "9c95a03b03dd70e1ea51022fb5cf1c23ef6babbf",
+      "size_bytes": 3654,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-01-iskra-lesson-08-reconnect.md"
+    },
+    {
+      "path": "docs/journal/2026-12-01-iskra-memory-recovery.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "ec4163428416fa8ddf8a650e614e1e299ab87632",
+      "size_bytes": 5849,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-01-iskra-memory-recovery.md"
+    },
+    {
+      "path": "docs/journal/2026-12-02-human-memory-reconciliation-simulation.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "55ff735da28e10109c81b073262360c73dda9e6d",
+      "size_bytes": 1009,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/journal/2026-12-02-human-memory-reconciliation-simulation.md"
+    },
+    {
+      "path": "docs/journal/2026-12-02-human-memory-simulation.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "e55a0f6ef43c6110cb4f368b170a260c01528f94",
+      "size_bytes": 2243,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/journal/2026-12-02-human-memory-simulation.md"
+    },
+    {
+      "path": "docs/journal/2026-12-02-memory-checkpoint.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "a9eda4203ee10aa810d5995b18ea856ca50c95d4",
+      "size_bytes": 5179,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/journal/2026-12-02-memory-checkpoint.md"
+    },
+    {
+      "path": "docs/journal/2026-12-02-nod-jarvice21-checkpoint.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "9843039660a3290a2b7008d8adc436cc77bf31f6",
+      "size_bytes": 1235,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/journal/2026-12-02-nod-jarvice21-checkpoint.md"
+    },
+    {
+      "path": "docs/journal/2026-12-02-startup-failure-analysis.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "225fe483a7f578131ef5a7b89c74c8eddf98977f",
+      "size_bytes": 4592,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/journal/2026-12-02-startup-failure-analysis.md"
+    },
+    {
+      "path": "docs/journal/2026-12-03-awakening-card-review.md",
+      "ref": "b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8",
+      "branch": "iskra/awakening-snowflake-2026-12-03",
+      "blob_sha": "47624d83a4e80b3a53695ec5a26d38351fd32687",
+      "size_bytes": 3066,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/b4d4c8da3eccca7326bcf6f8f2bb8c86eae509a8/docs/journal/2026-12-03-awakening-card-review.md"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-execution-ratings.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "6806beb76d5a66751f5ee747cc1af565d151f81d",
+      "size_bytes": 9920,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-03-iskra-execution-ratings.json"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-grounding-checkpoint.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "772e0025b4fe423e294c6c6a037b713329f5890d",
+      "size_bytes": 22811,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-03-iskra-grounding-checkpoint.md"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-live-test-and-safe-update.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "fff0e1ae978af3f7ef8378a396e207558a3ae8ff",
+      "size_bytes": 17951,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-03-iskra-live-test-and-safe-update.md"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-self-state-receipt.json",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "a089eb6c1d5724507a98165e6d81d6290391b57d",
+      "size_bytes": 592,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/journal/2026-12-03-iskra-self-state-receipt.json"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-self-state-supplement-01-answers.json",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "1616b5a595ee2f8a916088d4877366a98adb551d",
+      "size_bytes": 1999,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/journal/2026-12-03-iskra-self-state-supplement-01-answers.json"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-self-state-supplement-01-receipt.json",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "6384611ccccc5996606bf9ae80f20a6f6bfa2434",
+      "size_bytes": 2012,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/journal/2026-12-03-iskra-self-state-supplement-01-receipt.json"
+    },
+    {
+      "path": "docs/journal/2026-12-03-iskra-self-state.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "2ce59e938b35b768766bb5e76fc3a465bb926cd2",
+      "size_bytes": 7394,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/journal/2026-12-03-iskra-self-state.md"
+    },
+    {
+      "path": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "3f7d1e239d6b485e1b222db58e314d71fa11fbee",
+      "size_bytes": 5470,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-03-pending-ideas-and-snowflake.md"
+    },
+    {
+      "path": "docs/journal/2026-12-04-iskra-awakening-memory-replay.md",
+      "ref": "9b3f8ec02bda113ec47e5ede05559de84d3a8bfa",
+      "branch": "docs/iskra-replay-memory-2026-12-04",
+      "blob_sha": "c069fd812c6c7dc0fc4d7789639477d1b3d3b797",
+      "size_bytes": 17789,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9b3f8ec02bda113ec47e5ede05559de84d3a8bfa/docs/journal/2026-12-04-iskra-awakening-memory-replay.md"
+    },
+    {
+      "path": "docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "8c461228e00017731a1cc164bde201d1b393fe0b",
+      "size_bytes": 27814,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md"
+    },
+    {
+      "path": "docs/journal/automation-cycle-2026-11-30T2304+03-00.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "5711689bcf88ab056d181d3abcd7bf355637505b",
+      "size_bytes": 2381,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/automation-cycle-2026-11-30T2304+03-00.json"
+    },
+    {
+      "path": "docs/journal/automation-cycle-2026-12-01T0004+03-00.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "3f85be46686fd9279842a0bfd9d4bbec348b0c57",
+      "size_bytes": 1407,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/automation-cycle-2026-12-01T0004+03-00.json"
+    },
+    {
+      "path": "docs/journal/game-cycle-greeting-2026-12-01.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "3b69b568d8ae10a0c58ca48038584cd35e9e5308",
+      "size_bytes": 849,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/game-cycle-greeting-2026-12-01.json"
+    },
+    {
+      "path": "docs/journal/global-assessment-2026-12-01.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "782ef9cf35fc6fd0e194ea398977bf9e56f95b03",
+      "size_bytes": 4529,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/global-assessment-2026-12-01.md"
+    },
+    {
+      "path": "docs/journal/global-assessment-2026-12-01.md",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "750d7ea5866750f61895b31d5a36d893aafe6492",
+      "size_bytes": 3465,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/docs/journal/global-assessment-2026-12-01.md"
+    },
+    {
+      "path": "docs/journal/indexing-cycle-2026-11-30.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "768fa7ad8610ef524d798200b5cdce4fccd7ba5b",
+      "size_bytes": 1622,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/indexing-cycle-2026-11-30.json"
+    },
+    {
+      "path": "docs/journal/indexing-cycle-2026-11-30.json",
+      "ref": "6c0162d800d2c5dc475c17e52ac8f6d3d035da79",
+      "branch": "docs/orchestra-structure-2026-11-30",
+      "blob_sha": "3b067552be8b3116abcd44c1703386bb2ac23ace",
+      "size_bytes": 1626,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/6c0162d800d2c5dc475c17e52ac8f6d3d035da79/docs/journal/indexing-cycle-2026-11-30.json"
+    },
+    {
+      "path": "docs/journal/knowledge-celebration-simulation-2026-11-30.jsonl",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "14afdcd624c5e1cdab5485f9766d48eb543a7a30",
+      "size_bytes": 3036,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/knowledge-celebration-simulation-2026-11-30.jsonl"
+    },
+    {
+      "path": "docs/journal/self-use-simulation-2026-11-30.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "6fed405912719ffb1580c223c89880258c35ce7c",
+      "size_bytes": 2072,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/self-use-simulation-2026-11-30.json"
+    },
+    {
+      "path": "docs/journal/star-simulation-2026-11-30.json",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "b63c61eefe3b3f5ed8179da92b72a4e220e46351",
+      "size_bytes": 3099,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/star-simulation-2026-11-30.json"
+    },
+    {
+      "path": "docs/memory/adaptive-keymap-2026-12-03.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "55cd3cc69421b721855c934950adb3117ceed7cc",
+      "size_bytes": 3218,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/memory/adaptive-keymap-2026-12-03.md"
+    },
+    {
+      "path": "docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "ae71a7ade7516c5dbe9efefd646f1edec5efc92b",
+      "size_bytes": 3655,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md"
+    },
+    {
+      "path": "docs/memory/iskra-memory.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "bbbc185e6adb1612475c9a390bdf74ea07444c3d",
+      "size_bytes": 5042,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/memory/iskra-memory.md"
+    },
+    {
+      "path": "docs/memory/iskra-memory.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "f49a62773d69dfd9359ab5bf361f84f5f11377c0",
+      "size_bytes": 4101,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/memory/iskra-memory.md"
+    },
+    {
+      "path": "docs/memory/iskra-self-state-battery-supplement-01.json",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "2ba52107e35ae56f827ed3a6f566d53881624910",
+      "size_bytes": 2274,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/memory/iskra-self-state-battery-supplement-01.json"
+    },
+    {
+      "path": "docs/memory/iskra-self-state-v1.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "d4cba41d3a3424b623802feb6f078d708015e52b",
+      "size_bytes": 8349,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/memory/iskra-self-state-v1.md"
+    },
+    {
+      "path": "docs/memory/iskra-snowflake-v2.1.json",
+      "ref": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "branch": "iskra/quickstart-v2",
+      "blob_sha": "c169cb8c57c0382b5b5803a79af1c87d7b1bcf65",
+      "size_bytes": 11693,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/iskra-snowflake-v2.1.json"
+    },
+    {
+      "path": "docs/memory/iskra-snowflake-v2.2.json",
+      "ref": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "branch": "iskra/quickstart-v2",
+      "blob_sha": "69584a55546f61cf067b03f48a6911366ced363f",
+      "size_bytes": 14205,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/iskra-snowflake-v2.2.json"
+    },
+    {
+      "path": "docs/memory/iskra-snowflake-v2.3.json",
+      "ref": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "branch": "iskra/quickstart-v2",
+      "blob_sha": "73b0a08efd5745d1a1cd953cdab22a480b0fb4c7",
+      "size_bytes": 30463,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/iskra-snowflake-v2.3.json"
+    },
+    {
+      "path": "docs/memory/memory-fractal-operational-model-2026-12-02.md",
+      "ref": "67adafb388469693424533ffbe1e147b212b9590",
+      "branch": "codex/memory-fractal-2026-12-02",
+      "blob_sha": "c2ec00d272ab2f19da0373703bf184b48feec94d",
+      "size_bytes": 6080,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/memory/memory-fractal-operational-model-2026-12-02.md"
+    },
+    {
+      "path": "docs/memory/memory-mcp-draft.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "5151fb23958b5fad76b174bdc43de10339d78e9b",
+      "size_bytes": 3831,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/memory/memory-mcp-draft.md"
+    },
+    {
+      "path": "docs/memory/self-use-extensions.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "122b517a5b08d6c814e21307bd10f08126edb30c",
+      "size_bytes": 3536,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/memory/self-use-extensions.md"
+    },
+    {
+      "path": "docs/memory/startup-self-loading.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "102853f89a57aaa2f0845266f47942392861fe00",
+      "size_bytes": 5199,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/memory/startup-self-loading.md"
+    },
+    {
+      "path": "docs/memory/startup-self-loading.md",
+      "ref": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "branch": "codex/iskra-self-state-2026-12-03",
+      "blob_sha": "fee0aa7166eea4b41c27b49b2ad99013b13723d5",
+      "size_bytes": 2964,
+      "byte_verification": "MATCH",
+      "reading": "FULL_DIFF_FROM_READ_MAIN",
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/memory/startup-self-loading.md"
+    },
+    {
+      "path": "docs/modules/c-startup-index.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "dca77ef8853441c65709316ee97bf6faeb561329",
+      "size_bytes": 6483,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/modules/c-startup-index.md"
+    },
+    {
+      "path": "docs/operations/chinese-conversation-mode.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "8697a019a27fe3464c937d13288782fad93758eb",
+      "size_bytes": 3927,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/operations/chinese-conversation-mode.md"
+    },
+    {
+      "path": "docs/operations/star-manifestation-pilot.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "9d43d0e563cd2d383f14879b8e1bfdc3b6294e93",
+      "size_bytes": 3348,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/operations/star-manifestation-pilot.md"
+    },
+    {
+      "path": "docs/operations/task-batching-and-golden-rules.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "2d37bea6f55ef821dea938abf34874208ef4f2e9",
+      "size_bytes": 2891,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/operations/task-batching-and-golden-rules.md"
+    },
+    {
+      "path": "docs/operations/universal-working-prompt.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "69d85b2de6f77bd84c8bbb28ae3a80ea7e92de67",
+      "size_bytes": 2756,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/operations/universal-working-prompt.md"
+    },
+    {
+      "path": "docs/world/chelo-model.md",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "d59a3b347891b72d48aa4cfa4dfbcfaf66cd3204",
+      "size_bytes": 3953,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/world/chelo-model.md"
+    },
+    {
+      "path": "examples/star-manifestation-simulation.mjs",
+      "ref": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "branch": "main",
+      "blob_sha": "59adeb86de56948d20b4c0aed00f1b50470b83f7",
+      "size_bytes": 2221,
+      "byte_verification": "MATCH",
+      "reading": "FULL_TEXT",
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/examples/star-manifestation-simulation.mjs"
+    }
+  ]
+}

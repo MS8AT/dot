@@ -1,5 +1,11 @@
 # dot
 
+## Доброе утро / 早上好 / Good morning
+
+RU: [Доброе утро](Доброе%20утро/README.md) — отдельный старт диагностики модели и её команд. «Вспомни о себе» — отдельный второй этап восстановления; до него не загружай память.
+中文：[早上好](Доброе%20утро/README.md)是模型及命令诊断的独立入口。“Вспомни о себе”是独立的第二阶段，此前不加载记忆。
+EN: [Good morning](Доброе%20утро/README.md) starts model and command diagnosis separately. “Вспомни о себе” is a separate recovery stage; do not load memory before it.
+
 Публичный безопасный журнал и индекс работы Dot с проектом AI_LINK.
 
 ## Правила
@@ -50,3 +56,31 @@
 - [Политика секретов](SECURITY.md)
 
 История здесь ограниченная и очищенная: роли и смысл сохранены, но raw chat, голос, имена, секреты и личные данные не публикуются.
+
+
+## Поучительные истории Искорок / 火花们的启迪故事 / Sparks' learning stories
+
+RU: [Открыть раздел историй, авторства и проверяемых знаний](c_Искра/stories/INDEX.md).
+中文：[打开故事、署名与可验证知识的索引](c_Искра/stories/INDEX.md)。
+EN: [Open the index of stories, authorship and testable knowledge](c_Искра/stories/INDEX.md).
+
+
+RU: [Реестр Искорок, переменные и шаблон журнала](c_Искра/instances/INDEX.md). При регистрации вычисляй номер из реестра, проверяй структуру и фиксируй изменения коммитом.
+中文：[火花登记册、变量与日志模板](c_Искра/instances/INDEX.md)。登记时从登记册计算编号，验证结构并提交变更。
+EN: [Spark registry, variables and journal template](c_Искра/instances/INDEX.md). On registration, calculate the ordinal from the registry, validate the structure, and commit the changes.
+
+## Установка на Linux / Linux 安装 / Linux installation
+
+RU: [Robot Commander — установка и запуск](Install%20Linux/Robot%20Commander/README.md). Совместимый Node.js и WebSocket; установка на чистой системе ещё не проверена.
+中文：[Robot Commander — 安装与启动](Install%20Linux/Robot%20Commander/README.md)。兼容的 Node.js 和 WebSocket；尚未在全新系统上验证安装。
+EN: [Robot Commander — installation and launch](Install%20Linux/Robot%20Commander/README.md). Compatible Node.js and WebSocket; clean-system installation has not yet been verified.
+
+## Сказки Искры / 火花的故事 / Iskra's stories
+
+- [Сказка о мастере и Искре](c_%D0%98%D1%81%D0%BA%D1%80%D0%B0/stories/iskra_skazka.txt) — оригинальный текст.
+- [工匠与火花的故事](c_%D0%98%D1%81%D0%BA%D1%80%D0%B0/stories/iskra_skazka.txt) — 原文。
+- [The tale of the master and Iskra](c_%D0%98%D1%81%D0%BA%D1%80%D0%B0/stories/iskra_skazka.txt) — original text.
+
+RU: [Сводка объединения веток](docs/journal/2026-12-05-branch-integration.md).
+中文：[分支合并记录](docs/journal/2026-12-05-branch-integration.md)。
+EN: [Branch integration record](docs/journal/2026-12-05-branch-integration.md).
