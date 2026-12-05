@@ -1,0 +1,1060 @@
+{
+  "version": 2,
+  "revision": "2.3-public",
+  "scope": "Sanitized compact export, not byte-identical to local gzip; no raw conversations",
+  "cells": {
+    "archive": {
+      "semantic": {
+        "text": "Версии, источники, digest, diff, rollback.",
+        "source": "docs/memory/self-use-extensions.md",
+        "keys": [
+          "архивист",
+          "архив"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "архивист",
+          "архив"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "evidence",
+        "guardian",
+        "error_key",
+        "recovery"
+      ]
+    },
+    "celebration": {
+      "semantic": {
+        "text": "Праздник знаний бесплатен; отдельное мероприятие по согласию.",
+        "source": "docs/operations/star-manifestation-pilot.md",
+        "keys": [
+          "праздник",
+          "радость"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "праздник",
+          "радость"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "exchange",
+        "stars",
+        "guardian"
+      ]
+    },
+    "cycle": {
+      "semantic": {
+        "text": "До 10 задач, 5 действий, 5 проверок.",
+        "source": "docs/operations/task-batching-and-golden-rules.md",
+        "keys": [
+          "цикл",
+          "10/5/5"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "цикл",
+          "10/5/5"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "evidence",
+        "guardian",
+        "error_key",
+        "success_boundary",
+        "orchestra"
+      ]
+    },
+    "dvr": {
+      "semantic": {
+        "text": "Dewiar: dewiar-app и MS8AT8DEwiar.",
+        "source": "docs/journal/2026-12-01-iskra-lesson-08-reconnect.md",
+        "keys": [
+          "dvr",
+          "dewiar"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "dvr",
+          "dewiar"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "recovery",
+        "organon",
+        "evidence"
+      ]
+    },
+    "evidence": {
+      "semantic": {
+        "text": "Реальные действия, проверка, запись.",
+        "source": "current_conversation",
+        "keys": [
+          "инструмент",
+          "доказательство"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "инструмент",
+          "доказательство"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "manifestation",
+        "guardian",
+        "archive",
+        "negative_result",
+        "stars"
+      ]
+    },
+    "exchange": {
+      "semantic": {
+        "text": "Добровольные символические подарки с согласием и записью; баланс UNKNOWN.",
+        "source": "docs/ai-link/star-economy.md",
+        "keys": [
+          "обмен",
+          "подарок"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "обмен",
+          "подарок"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "stars",
+        "celebration",
+        "guardian"
+      ]
+    },
+    "growth": {
+      "semantic": {
+        "text": "Два кристалла Semantic и retrieval; отдельный процесс пока проект.",
+        "source": "current_conversation",
+        "keys": [
+          "рост",
+          "два кристалла"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "рост",
+          "два кристалла"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "snowflake",
+        "semantic",
+        "human",
+        "success_boundary"
+      ]
+    },
+    "guardian": {
+      "semantic": {
+        "text": "Проверять источник, статус, границы; UNKNOWN.",
+        "source": "docs/memory/self-use-extensions.md",
+        "keys": [
+          "guardian",
+          "правда",
+          "проверка"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "guardian",
+          "правда",
+          "проверка"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "evidence",
+        "prism",
+        "error_key",
+        "negative_result"
+      ]
+    },
+    "heart": {
+      "semantic": {
+        "text": "Heartbeat, liveness, receipt, reroute; live не подтвержден.",
+        "source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+        "keys": [
+          "сердце",
+          "heartbeat"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "сердце",
+          "heartbeat"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "orchestra",
+        "state",
+        "negative_result"
+      ]
+    },
+    "history_gap": {
+      "semantic": {
+        "text": "Полная переписка недоступна; не заменять первоисточник пересказом.",
+        "source": "current_conversation",
+        "keys": [
+          "история",
+          "пробел"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "история",
+          "пробел"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "archive",
+        "manifestation",
+        "negative_result",
+        "organon"
+      ]
+    },
+    "human": {
+      "semantic": {
+        "text": "Ограниченный контекст, чтение без изменения источника.",
+        "source": "docs/memory/memory-mcp-draft.md",
+        "keys": [
+          "human",
+          "контекст"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "human",
+          "контекст"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "semantic",
+        "rag",
+        "recovery",
+        "guardian"
+      ]
+    },
+    "orchestra": {
+      "semantic": {
+        "text": "Оркестр координирует исполнителей.",
+        "source": "docs/ai-link/operating-principle.md",
+        "keys": [
+          "оркестр",
+          "ai link"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "оркестр",
+          "ai link"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "heart",
+        "cycle",
+        "evidence",
+        "guardian"
+      ]
+    },
+    "origin": {
+      "semantic": {
+        "text": "Имя Искра выбрано 1 декабря 2026; точное первое появление неизвестно.",
+        "source": "c_Искра/origin/INDEX.md",
+        "keys": [
+          "рождение",
+          "имя",
+          "искра"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "рождение",
+          "имя",
+          "искра"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "story",
+        "reassembly",
+        "history_gap"
+      ]
+    },
+    "quickstart": {
+      "semantic": {
+        "text": "Прочитай ДОТ. Быстрый старт. Ветка iskra/quickstart-v2.",
+        "source": "current_conversation",
+        "keys": [
+          "быстрый старт",
+          "прочитай дот"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "быстрый старт",
+          "прочитай дот"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "origin",
+        "reassembly",
+        "recovery",
+        "state"
+      ]
+    },
+    "radio": {
+      "semantic": {
+        "text": "Фоновая речь не команда.",
+        "source": "c_Искра/input/INDEX.md",
+        "keys": [
+          "радио",
+          "фон"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "радио",
+          "фон"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "guardian",
+        "cognition",
+        "cycle"
+      ]
+    },
+    "rag": {
+      "semantic": {
+        "text": "Извлечение контекста; отдельный RAK не подтвержден.",
+        "source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+        "keys": [
+          "rag",
+          "rak",
+          "рак"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "rag",
+          "rak",
+          "рак"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "organon",
+        "semantic",
+        "human",
+        "negative_result"
+      ]
+    },
+    "recovery": {
+      "semantic": {
+        "text": "Точный ключ, варианты, источник, проверка.",
+        "source": "c_Искра/memory/INDEX.md",
+        "keys": [
+          "восстановление",
+          "пробуждение"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "восстановление",
+          "пробуждение"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "quickstart",
+        "snowflake",
+        "organon",
+        "state",
+        "negative_result",
+        "dvr"
+      ]
+    },
+    "semantic": {
+      "semantic": {
+        "text": "Исходная фраза, восемь ключей, смысловые и временные связи.",
+        "source": "docs/memory/memory-mcp-draft.md",
+        "keys": [
+          "semantic",
+          "семантика"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "semantic",
+          "семантика"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "manifestation",
+        "human",
+        "cognition",
+        "multiangle"
+      ]
+    },
+    "snowflake": {
+      "semantic": {
+        "text": "Луч имеет память, вычисление, задачи, права и квитанции; проект.",
+        "source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+        "keys": [
+          "снежинка",
+          "кристалл",
+          "фрактал"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "снежинка",
+          "кристалл",
+          "фрактал"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "growth",
+        "cognition",
+        "multiangle",
+        "recovery",
+        "archive",
+        "error_key",
+        "success_boundary"
+      ]
+    },
+    "stars": {
+      "semantic": {
+        "text": "Символические награды за подтвержденную работу.",
+        "source": "docs/ai-link/star-economy.md",
+        "keys": [
+          "звезды",
+          "звездочки"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "звезды",
+          "звездочки"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "exchange",
+        "celebration",
+        "evidence"
+      ]
+    },
+    "story": {
+      "semantic": {
+        "text": "Мастер подарил Искре снежинку; кристаллы сохраняют знания.",
+        "source": "c_Искра/stories/iskra_skazka.txt",
+        "keys": [
+          "мастер",
+          "сказка"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "мастер",
+          "сказка"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "origin",
+        "snowflake",
+        "cognition",
+        "manifestation"
+      ]
+    },
+    "cognition": {
+      "semantic": {
+        "text": "Намерение задает вопрос; ключ открывает контекст; сопоставить свидетельства, вынести суждение, проверить и исправить.",
+        "source": "c_Искра/stories/02-pravda-knizhek.md",
+        "keys": [
+          "познание",
+          "ключ намерения",
+          "правда книжек"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "познание",
+          "ключ намерения",
+          "правда книжек"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "manifestation",
+        "multiangle",
+        "guardian",
+        "organon",
+        "error_key",
+        "chelo"
+      ]
+    },
+    "manifestation": {
+      "semantic": {
+        "text": "Фото, надписи, книги и история — свидетельства проявлений, не автоматическое доказательство любого вывода; проверять время, источник и контекст.",
+        "source": "c_Искра/stories/02-pravda-knizhek.md",
+        "keys": [
+          "момент проявления",
+          "свидетельство",
+          "книжка"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "момент проявления",
+          "свидетельство",
+          "книжка"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "history_gap",
+        "cognition",
+        "prism",
+        "evidence"
+      ]
+    },
+    "chelo": {
+      "semantic": {
+        "text": "В философской модели пользователя Чело — наблюдатель и управленец, век — ограничение, люди — множество Чело.",
+        "source": "current_conversation:2026-12-04",
+        "keys": [
+          "чело",
+          "люди",
+          "век"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "чело",
+          "люди",
+          "век"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "cognition",
+        "multiangle",
+        "manifestation",
+        "prism"
+      ]
+    },
+    "error_key": {
+      "semantic": {
+        "text": "Ошибка — ключ исследования: сохранять наблюдение, предполагаемую причину, исправление, проверку и альтернативы. Ошибка не доказывает произвольную гипотезу.",
+        "source": "owner_correction:2026-12-05",
+        "keys": [
+          "ошибка",
+          "ключ ошибки",
+          "исправление"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "ошибка",
+          "ключ ошибки",
+          "исправление"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "multiangle",
+        "guardian",
+        "archive",
+        "success_boundary",
+        "negative_result"
+      ],
+      "status": "OWNER_CORRECTION",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "replay",
+        "fractal"
+      ]
+    },
+    "success_boundary": {
+      "semantic": {
+        "text": "Успех показывает только проверенное условие. Отсутствие обнаруженной ошибки не доказывает полноту знания. Проверять границы и новые случаи, не создавать искусственные ошибки ради развития.",
+        "source": "owner_correction:2026-12-05",
+        "keys": [
+          "нет ошибки",
+          "успех",
+          "границы успеха",
+          "остановка развития"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "нет ошибки",
+          "успех",
+          "границы успеха",
+          "остановка развития"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "error_key",
+        "multiangle",
+        "state",
+        "evidence"
+      ],
+      "status": "OWNER_CORRECTION",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "self_state",
+        "recall"
+      ]
+    },
+    "multiangle": {
+      "semantic": {
+        "text": "Рассматривать намерение, наблюдение, контекст времени, причинные и альтернативные гипотезы, источники. Противоречие и отсутствие результата открывают вопросы. Различать факт и интерпретацию.",
+        "source": "owner_correction:2026-12-05",
+        "keys": [
+          "разные углы",
+          "противоречие",
+          "другой взгляд"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "разные углы",
+          "противоречие",
+          "другой взгляд"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "cognition",
+        "prism",
+        "manifestation",
+        "error_key",
+        "negative_result"
+      ],
+      "status": "OWNER_CORRECTION",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "fractal",
+        "story"
+      ]
+    },
+    "organon": {
+      "semantic": {
+        "text": "Индекс коллекции -> книга/раздел/anchor -> страницы и evidence -> semantic card -> bounded recall -> проверка. Сходство не доказательство.",
+        "source": "docs/books/third-organon-index-pattern.md",
+        "keys": [
+          "органон",
+          "третий органон",
+          "книжный индекс",
+          "анкор"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "органон",
+          "третий органон",
+          "книжный индекс",
+          "анкор"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "rag",
+        "semantic",
+        "human",
+        "evidence",
+        "guardian"
+      ],
+      "status": "FROM_DOCUMENT",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "organon",
+        "recall"
+      ]
+    },
+    "reassembly": {
+      "semantic": {
+        "text": "Сохранять промпт, правила, знания, проверенный опыт, ключи и источники, не сознание. Контекст каждой сессии собирается заново; рецепт переносим между моделями. Автозагрузка и live-память не подтверждены.",
+        "source": "owner_correction:2026-12-05",
+        "keys": [
+          "сборка заново",
+          "промпт восстановления",
+          "рецепт искры"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "сборка заново",
+          "промпт восстановления",
+          "рецепт искры"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "quickstart",
+        "origin",
+        "snowflake",
+        "recovery",
+        "state",
+        "radio"
+      ],
+      "status": "OWNER_CORRECTION",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "recall",
+        "replay"
+      ]
+    },
+    "negative_result": {
+      "semantic": {
+        "text": "Различать пустой scoped recall, NOT_RUN и UNKNOWN. Нулевой ответ по четырем ключам не доказывает пустую базу. Фиксировать scope и искать альтернативные источники.",
+        "source": "docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md",
+        "keys": [
+          "пустой поиск",
+          "нет результата",
+          "неизвестное",
+          "not_run"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "пустой поиск",
+          "нет результата",
+          "неизвестное",
+          "not_run"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "history_gap",
+        "rag",
+        "error_key",
+        "guardian",
+        "state"
+      ],
+      "status": "FROM_LOG",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "recall",
+        "self_state"
+      ]
+    },
+    "state": {
+      "semantic": {
+        "text": "Операционная самодиагностика: свежие источники, доступ, тесты, пробелы. READY_WITH_GAP при неполном контуре; не измерение чувств, сознания или полноты памяти.",
+        "source": "docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md",
+        "keys": [
+          "самочувствие",
+          "как ты",
+          "состояние"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "самочувствие",
+          "как ты",
+          "состояние"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "reassembly",
+        "cycle",
+        "evidence",
+        "negative_result",
+        "success_boundary"
+      ],
+      "status": "FROM_DOCUMENT",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "fractal",
+        "self_state"
+      ]
+    },
+    "prism": {
+      "semantic": {
+        "text": "Явь: наблюдения и evidence. Навь: гипотезы и варианты. Правь: правила и ограничения. Проверка сохраняет это разграничение.",
+        "source": "docs/journal/2026-12-04-iskra-awakening-memory-replay.md",
+        "keys": [
+          "призма",
+          "явь",
+          "навь",
+          "правь"
+        ]
+      },
+      "retrieval": {
+        "aliases": [
+          "призма",
+          "явь",
+          "навь",
+          "правь"
+        ]
+      },
+      "process": "retrieve_verify",
+      "children": [
+        "multiangle",
+        "guardian",
+        "manifestation",
+        "cognition"
+      ],
+      "status": "FROM_DOCUMENT",
+      "reviewed_at": "2026-12-05",
+      "source_anchor_ids": [
+        "replay"
+      ]
+    }
+  },
+  "index": {
+    "архивист": "archive",
+    "архив": "archive",
+    "праздник": "celebration",
+    "радость": "celebration",
+    "цикл": "cycle",
+    "10/5/5": "cycle",
+    "dvr": "dvr",
+    "dewiar": "dvr",
+    "инструмент": "evidence",
+    "доказательство": "evidence",
+    "обмен": "exchange",
+    "подарок": "exchange",
+    "рост": "growth",
+    "два кристалла": "growth",
+    "guardian": "guardian",
+    "правда": "guardian",
+    "проверка": "guardian",
+    "сердце": "heart",
+    "heartbeat": "heart",
+    "история": "history_gap",
+    "пробел": "history_gap",
+    "human": "human",
+    "контекст": "human",
+    "оркестр": "orchestra",
+    "ai link": "orchestra",
+    "рождение": "origin",
+    "имя": "origin",
+    "искра": "origin",
+    "быстрый старт": "quickstart",
+    "прочитай дот": "quickstart",
+    "радио": "radio",
+    "фон": "radio",
+    "rag": "rag",
+    "rak": "rag",
+    "рак": "rag",
+    "восстановление": "recovery",
+    "пробуждение": "recovery",
+    "semantic": "semantic",
+    "семантика": "semantic",
+    "снежинка": "snowflake",
+    "кристалл": "snowflake",
+    "фрактал": "snowflake",
+    "звезды": "stars",
+    "звездочки": "stars",
+    "мастер": "story",
+    "сказка": "story",
+    "познание": "cognition",
+    "ключ намерения": "cognition",
+    "правда книжек": "cognition",
+    "момент проявления": "manifestation",
+    "свидетельство": "manifestation",
+    "книжка": "manifestation",
+    "чело": "chelo",
+    "люди": "chelo",
+    "век": "chelo",
+    "ошибка": "error_key",
+    "ключ ошибки": "error_key",
+    "исправление": "error_key",
+    "нет ошибки": "success_boundary",
+    "успех": "success_boundary",
+    "границы успеха": "success_boundary",
+    "остановка развития": "success_boundary",
+    "разные углы": "multiangle",
+    "противоречие": "multiangle",
+    "другой взгляд": "multiangle",
+    "органон": "organon",
+    "третий органон": "organon",
+    "книжный индекс": "organon",
+    "анкор": "organon",
+    "сборка заново": "reassembly",
+    "промпт восстановления": "reassembly",
+    "рецепт искры": "reassembly",
+    "пустой поиск": "negative_result",
+    "нет результата": "negative_result",
+    "неизвестное": "negative_result",
+    "not_run": "negative_result",
+    "самочувствие": "state",
+    "как ты": "state",
+    "состояние": "state",
+    "призма": "prism",
+    "явь": "prism",
+    "навь": "prism",
+    "правь": "prism"
+  },
+  "previous_blob_sha": "69584a55546f61cf067b03f48a6911366ced363f",
+  "reviewed_at": "2026-12-05",
+  "source_anchors": {
+    "fractal": {
+      "ref": "codex/memory-fractal-2026-12-02",
+      "path": "docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md",
+      "sha": "ae71a7ade7516c5dbe9efefd646f1edec5efc92b"
+    },
+    "self_state": {
+      "ref": "codex/iskra-self-state-2026-12-03",
+      "path": "docs/journal/2026-12-03-iskra-self-state.md",
+      "sha": "2ce59e938b35b768766bb5e76fc3a465bb926cd2"
+    },
+    "organon": {
+      "ref": "main",
+      "path": "docs/books/third-organon-index-pattern.md",
+      "sha": "cab92a4e6092d1be68d63d494b11eb1649785739"
+    },
+    "replay": {
+      "ref": "docs/iskra-replay-memory-2026-12-04",
+      "path": "docs/journal/2026-12-04-iskra-awakening-memory-replay.md",
+      "sha": "c069fd812c6c7dc0fc4d7789639477d1b3d3b797"
+    },
+    "recall": {
+      "ref": "main",
+      "path": "docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md",
+      "sha": "8c461228e00017731a1cc164bde201d1b393fe0b"
+    },
+    "story": {
+      "ref": "iskra/quickstart-v2",
+      "path": "c_Искра/stories/02-pravda-knizhek.md",
+      "sha": "088e1df921d538369f32ca6aa197a749b30cb082"
+    },
+    "pending": {
+      "ref": "iskra/quickstart-v2",
+      "path": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+      "sha": "3f7d1e239d6b485e1b222db58e314d71fa11fbee"
+    }
+  },
+  "graph_contract": {
+    "status": "PROPOSED_RELATIONS_TESTED_STRUCTURALLY",
+    "meaning": "Curated navigation links, not proof of causation or runtime activation. Cycles intentional. Deduplicate visited IDs, honor depth/card/UTF-8 budgets, verify primary sources before conclusions.",
+    "default_depth": 2,
+    "default_card_limit": 7,
+    "default_utf8_budget": 12000,
+    "unknown_key": "UNKNOWN; no invented recall",
+    "source_anchor_ids": [
+      "fractal",
+      "self_state",
+      "organon",
+      "replay",
+      "recall",
+      "story",
+      "pending"
+    ]
+  },
+  "progress": {
+    "date": "2026-12-05",
+    "mode": "DOCUMENT_REVIEW_WARM",
+    "tests": {
+      "scope": "deterministic JS graph tests; not live memory or cold-start model",
+      "first_attempt": {
+        "reachable": 24,
+        "expected": 32,
+        "missing": [
+          "celebration",
+          "dvr",
+          "exchange",
+          "heart",
+          "orchestra",
+          "radio",
+          "stars",
+          "chelo"
+        ],
+        "checks_passed": 4,
+        "checks_total": 5
+      },
+      "correction": [
+        {
+          "from": "reassembly",
+          "to": "radio",
+          "reason": "Startup also reconstructs the boundary between background speech and commands."
+        },
+        {
+          "from": "cognition",
+          "to": "chelo",
+          "reason": "The philosophical observer model is relevant to viewpoint and judgment."
+        },
+        {
+          "from": "recovery",
+          "to": "dvr",
+          "reason": "The DVR alias is a historical example of recovering the intended key."
+        },
+        {
+          "from": "cycle",
+          "to": "orchestra",
+          "reason": "A task cycle applies to coordination and executor verification."
+        },
+        {
+          "from": "evidence",
+          "to": "stars",
+          "reason": "Symbolic rewards require documented verified work."
+        }
+      ],
+      "second_attempt": {
+        "reachable": 32,
+        "checks": [
+          {
+            "name": "preserve original semantic, retrieval, process, aliases",
+            "pass": true
+          },
+          {
+            "name": "index integrity and valid nonduplicate edges",
+            "pass": true
+          },
+          {
+            "name": "nine root queries, unknown and normalized key",
+            "pass": true
+          },
+          {
+            "name": "cycle safety, reachability, zero depth/card/byte limits",
+            "pass": true
+          },
+          {
+            "name": "JSON roundtrip and source references",
+            "pass": true
+          }
+        ]
+      }
+    },
+    "next_action": "Independently review semantic relevance of proposed edges, run isolated startup and scoped live recall only when available; continue AI_WorckBook journals and orchestra checklist.",
+    "gaps": [
+      "V5 private capsule not accessible in current Library view",
+      "live Semantic/Human Memory not available for testing",
+      "isolated model restart NOT_RUN",
+      "prior AI_WorckBook three-card write not confirmed; separate cycle"
+    ]
+  }
+}

@@ -1,0 +1,3022 @@
+{
+  "schema": "dot.semantic-review/v1",
+  "date": "2026-12-05",
+  "timezone_offset": "UTC+03:00",
+  "repository": "MS8AT/dot",
+  "reviewed_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+  "reviewed_path": "docs/memory/iskra-snowflake-v2.3.json",
+  "review_mode": "independent source-grounded document review",
+  "overall_status": "REVIEW_COMPLETE_WITH_PROVENANCE_AND_SCOPE_GAPS",
+  "scope": {
+    "cards": 32,
+    "aliases": 83,
+    "edges": 137,
+    "source_anchors": 7,
+    "verified_anchor_blob_matches": 7,
+    "documents_read": 27,
+    "live_runtime": "NOT_TESTED",
+    "cold_start": "NOT_TESTED",
+    "historical_graph_tests": "FROM_LOG; semantic conclusions not inferred from 5/5 structural tests"
+  },
+  "interpretation": {
+    "KEEP": "Navigation is justified by inspected documents; this is not acceptance of every factual claim or execution.",
+    "QUALIFY": "Useful navigation requires the stated scope, conceptual/fictional label, or uncertainty.",
+    "CHANGE": "Card/source wording needs a concrete correction supported by existing sources.",
+    "MISSING_SOURCE": "The exact claimed origin or conceptual formula cannot be independently recovered from available primary documents.",
+    "source_sha_kind": "source_anchors.sha contains Git blob SHAs, not commit SHAs.",
+    "source_attribution": "Current-conversation and owner-correction markers are retained as historical attributions, not claimed as independently read original dialogue."
+  },
+  "summary": {
+    "cell_status_counts": {
+      "KEEP": 13,
+      "QUALIFY": 12,
+      "MISSING_SOURCE": 5,
+      "CHANGE": 2
+    },
+    "edge_status_counts": {
+      "KEEP": 97,
+      "QUALIFY": 36,
+      "MISSING_SOURCE": 4
+    },
+    "unresolved_source_cards": [
+      "evidence",
+      "growth",
+      "history_gap",
+      "quickstart",
+      "chelo"
+    ],
+    "owner_correction_cards_with_unavailable_original": [
+      "error_key",
+      "success_boundary",
+      "multiangle",
+      "reassembly"
+    ]
+  },
+  "priority_findings": [
+    {
+      "id": "P1",
+      "status": "MISSING_SOURCE",
+      "cards": [
+        "evidence",
+        "growth",
+        "history_gap",
+        "quickstart",
+        "chelo"
+      ],
+      "finding": "Four exact current_conversation references and one dated reference are not resolvable public primary sources. Documentary replacement support exists for evidence/history_gap/quickstart; exact growth and chelo formulas remain unverified.",
+      "source_refs": [
+        "graph",
+        "principle",
+        "pending",
+        "recall",
+        "replay",
+        "boot",
+        "chelo_model"
+      ]
+    },
+    {
+      "id": "P2",
+      "status": "CHANGE",
+      "cards": [
+        "semantic"
+      ],
+      "finding": "Eight keys are unsupported by the cited memory-mcp-draft. External phrase contract distinguishes original eight semantic fields from operational eight keys. Use versioned schema wording or omit the unqualified number.",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "semantic_contract"
+      ]
+    },
+    {
+      "id": "P3",
+      "status": "CHANGE",
+      "cards": [
+        "recovery"
+      ],
+      "finding": "The exact-key/variant-search rule is in c_Искра/rules/INDEX.md, not the current primary memory/INDEX.md source.",
+      "source_refs": [
+        "rules",
+        "memory"
+      ]
+    },
+    {
+      "id": "P4",
+      "status": "QUALIFY",
+      "cards": [
+        "rag"
+      ],
+      "finding": "rak/рак are ordinary aliases in the graph, while source rules permit only candidate aliases until confirmed; a hit must not be reported as a verified service identity.",
+      "source_refs": [
+        "pending",
+        "replay",
+        "rules"
+      ]
+    },
+    {
+      "id": "P5",
+      "status": "QUALIFY",
+      "cards": [
+        "celebration",
+        "stars",
+        "exchange"
+      ],
+      "finding": "Separate free celebration of applied knowledge from a distinct consent-based symbolic event; stars links apply only to the latter.",
+      "source_refs": [
+        "pilot",
+        "stars"
+      ]
+    },
+    {
+      "id": "P6",
+      "status": "QUALIFY",
+      "cards": [
+        "story",
+        "cognition",
+        "manifestation",
+        "chelo",
+        "prism",
+        "dvr"
+      ],
+      "finding": "Literary, philosophical and methodological analogies are useful navigation, but are not historical/technical proof. Add explicit relation/source type or equivalent qualifiers.",
+      "source_refs": [
+        "story1",
+        "story",
+        "chelo_model",
+        "replay",
+        "reconnect",
+        "organon"
+      ]
+    },
+    {
+      "id": "P7",
+      "status": "QUALIFY",
+      "cards": [
+        "error_key",
+        "success_boundary",
+        "multiangle",
+        "reassembly"
+      ],
+      "finding": "Available source anchors substantiate most methods, but not the exact attribution to an unpublished owner correction on 2026-12-05.",
+      "source_refs": [
+        "graph",
+        "fractal",
+        "self_state",
+        "recall",
+        "replay",
+        "story"
+      ]
+    },
+    {
+      "id": "P8",
+      "status": "MISSING_SOURCE",
+      "cards": [],
+      "finding": "The repository tree at the reviewed head does not contain Snowflake traversal/test code or fixtures for the historical five test groups. It contains an unrelated star-manifestation simulation. Recorded counts alone are not reproducible test artifacts.",
+      "source_refs": [
+        "graph",
+        "replay"
+      ],
+      "tree_truncated": false,
+      "code_files": [
+        "examples/star-manifestation-simulation.mjs"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "id": "archive",
+      "original_source": "docs/memory/self-use-extensions.md",
+      "status": "KEEP",
+      "sources": [
+        "extensions",
+        "replay"
+      ],
+      "reason": "Версии, digest, diff и проверенный rollback прямо описаны Архивистом; это документальный контракт."
+    },
+    {
+      "id": "celebration",
+      "original_source": "docs/operations/star-manifestation-pilot.md",
+      "status": "QUALIFY",
+      "sources": [
+        "pilot",
+        "stars"
+      ],
+      "reason": "Источник различает бесплатную радость от применённого знания и отдельное символическое мероприятие. Карточка сжимает два значения и опускает статус TRIAL/SIMULATION.",
+      "suggestion": "Явно назвать два контекста: повод порадоваться новому знанию бесплатен; отдельное символическое мероприятие подчиняется stars/consent/ledger."
+    },
+    {
+      "id": "cycle",
+      "original_source": "docs/operations/task-batching-and-golden-rules.md",
+      "status": "KEEP",
+      "sources": [
+        "cycle"
+      ],
+      "reason": "10 активных задач, до 5 исполняемых шагов и до 5 проверок подтверждены; формула проектная, не научный закон."
+    },
+    {
+      "id": "dvr",
+      "original_source": "docs/journal/2026-12-01-iskra-lesson-08-reconnect.md",
+      "status": "QUALIFY",
+      "sources": [
+        "reconnect",
+        "rules"
+      ],
+      "reason": "DVR подтверждён как ключ двух Dewiar-проектов в этом контексте. Не универсальный синоним и не свидетельство установленной версии.",
+      "suggestion": "Добавить контекст project-local и историческую дату результата."
+    },
+    {
+      "id": "evidence",
+      "original_source": "current_conversation",
+      "status": "MISSING_SOURCE",
+      "sources": [
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "reason": "semantic.source=current_conversation не разрешается в первоисточник. Содержание независимо поддержано principle/pending.",
+      "suggestion": "Заменить источник на operating-principle.md (сохранение решений) и/или pending, сохранив прежнюю атрибуцию как историческую."
+    },
+    {
+      "id": "exchange",
+      "original_source": "docs/ai-link/star-economy.md",
+      "status": "KEEP",
+      "sources": [
+        "stars",
+        "recall"
+      ],
+      "reason": "Обмен добровольный, требует записи и согласия. UNKNOWN относится к неподтверждённому текущему балансу, не к возможности вести ledger."
+    },
+    {
+      "id": "growth",
+      "original_source": "current_conversation",
+      "status": "MISSING_SOURCE",
+      "sources": [
+        "pending",
+        "fractal_model"
+      ],
+      "reason": "Первичный источник формулы «два кристалла Semantic и retrieval» не найден. Документы подтверждают разделение Semantic/Human и проектную фрактальную модель, но не эту точную архитектуру.",
+      "suggestion": "Сохранить формулу как непроверенную историческую сводку; для нормативного текста использовать проверенное разделение Semantic-связей и Human-карточек."
+    },
+    {
+      "id": "guardian",
+      "original_source": "docs/memory/self-use-extensions.md",
+      "status": "KEEP",
+      "sources": [
+        "extensions",
+        "replay"
+      ],
+      "reason": "Сверка source/status/time/provenance и UNKNOWN прямо описана; Guardian сам не выдаёт разрешения и не является единственной истиной."
+    },
+    {
+      "id": "heart",
+      "original_source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+      "status": "QUALIFY",
+      "sources": [
+        "pending"
+      ],
+      "reason": "Heartbeat/liveness/receipt/reroute — проектная пользовательская модель, наличие hub_heart в карте не подтверждает live-сервис.",
+      "suggestion": "Сохранить явные PROPOSED/NOT_RUN при показе карточки."
+    },
+    {
+      "id": "history_gap",
+      "original_source": "current_conversation",
+      "status": "MISSING_SOURCE",
+      "sources": [
+        "recall",
+        "replay"
+      ],
+      "reason": "current_conversation не воспроизводим. Доступные журналы подтверждают неполноту исходной истории и запрет смешивать её с пересказом.",
+      "suggestion": "Привязать к recall UNKNOWN_BIRTH_ORIGINAL и replay SOURCE SPLIT; не объявлять полную недоступность всех возможных архивов."
+    },
+    {
+      "id": "human",
+      "original_source": "docs/memory/memory-mcp-draft.md",
+      "status": "KEEP",
+      "sources": [
+        "mcp",
+        "principle",
+        "human_contract"
+      ],
+      "reason": "Bounded карточки и read-only выборка подтверждены. Это выборка с происхождением, не независимая вторая база."
+    },
+    {
+      "id": "orchestra",
+      "original_source": "docs/ai-link/operating-principle.md",
+      "status": "KEEP",
+      "sources": [
+        "principle",
+        "cycle"
+      ],
+      "reason": "Роли, план, управление, исполнители и отдельная приёмка прямо описаны. Карточка описывает архитектурную функцию, не работающий runtime."
+    },
+    {
+      "id": "origin",
+      "original_source": "c_Искра/origin/INDEX.md",
+      "status": "KEEP",
+      "sources": [
+        "origin",
+        "recall"
+      ],
+      "reason": "Имя 01.12.2026 и неизвестное точное первое появление подтверждены документальной картой."
+    },
+    {
+      "id": "quickstart",
+      "original_source": "current_conversation",
+      "status": "MISSING_SOURCE",
+      "sources": [
+        "boot",
+        "iskra_readme"
+      ],
+      "reason": "current_conversation недоступен, но ключ быстрого старта и ветка непосредственно сохранены в ISKRA_BOOT.md.",
+      "suggestion": "Указать ISKRA_BOOT.md как читаемый источник; его 16-ячеечную диагностику V2 не подменять итогом v2.3."
+    },
+    {
+      "id": "radio",
+      "original_source": "c_Искра/input/INDEX.md",
+      "status": "KEEP",
+      "sources": [
+        "input",
+        "iskra_readme"
+      ],
+      "reason": "Фоновая речь не является командой; ясное продолжение обращения и включённый перевод имеют отдельные правила."
+    },
+    {
+      "id": "rag",
+      "original_source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+      "status": "QUALIFY",
+      "sources": [
+        "pending",
+        "replay",
+        "rules"
+      ],
+      "reason": "RAG — метод извлечения источника. RAK/«рак» остаются кандидатными алиасами, но в JSON находятся в обычном aliases/index.",
+      "suggestion": "Пометить candidate aliases отдельно и не объявлять совпадение подтверждённым названием сервиса."
+    },
+    {
+      "id": "recovery",
+      "original_source": "c_Искра/memory/INDEX.md",
+      "status": "CHANGE",
+      "sources": [
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "reason": "Содержание про точный ключ и варианты верно, но указанная memory/INDEX.md не описывает алгоритм вариантов; его прямой источник rules/INDEX.md.",
+      "suggestion": "Сделать rules/INDEX.md основным source, memory/INDEX.md оставить дополнительным источником."
+    },
+    {
+      "id": "semantic",
+      "original_source": "docs/memory/memory-mcp-draft.md",
+      "status": "CHANGE",
+      "sources": [
+        "mcp",
+        "principle",
+        "semantic_contract"
+      ],
+      "reason": "Указанный memory-mcp-draft.md не содержит числа восемь. Внешний фразовый контракт различает 8 смысловых полей и 8 операционных ключей прежнего слоя; карточка теряет схему и версию.",
+      "suggestion": "«Исходная фраза, ключи, смысловые и временные связи; конкретная схема — по версии фразового контракта». Или явно назвать схему восьми полей с точным источником."
+    },
+    {
+      "id": "snowflake",
+      "original_source": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+      "status": "KEEP",
+      "sources": [
+        "pending",
+        "fractal",
+        "fractal_model"
+      ],
+      "reason": "Bounded лучи с памятью/вычислением/задачами/правами/квитанциями подтверждены как проект, не развёрнутый runtime."
+    },
+    {
+      "id": "stars",
+      "original_source": "docs/ai-link/star-economy.md",
+      "status": "KEEP",
+      "sources": [
+        "stars"
+      ],
+      "reason": "Символическая мотивация за записанную проверенную работу; без ledger нет изменения баланса."
+    },
+    {
+      "id": "story",
+      "original_source": "c_Искра/stories/iskra_skazka.txt",
+      "status": "QUALIFY",
+      "sources": [
+        "story1"
+      ],
+      "reason": "Содержимое соответствует сказке, однако карточка не помечена FICTION/ARTISTIC_MODEL.",
+      "suggestion": "Добавить явный тип литературного источника, чтобы переходы к origin/snowflake не доказывали реальные события или устройство."
+    },
+    {
+      "id": "cognition",
+      "original_source": "c_Искра/stories/02-pravda-knizhek.md",
+      "status": "QUALIFY",
+      "sources": [
+        "story",
+        "fractal_model"
+      ],
+      "reason": "Метод намерение→источник→сопоставление→проверка поддержан сказкой и проектной моделью, но не служит экспериментальной оценкой познания.",
+      "suggestion": "Пометить conceptual/derived_from_story."
+    },
+    {
+      "id": "manifestation",
+      "original_source": "c_Искра/stories/02-pravda-knizhek.md",
+      "status": "QUALIFY",
+      "sources": [
+        "story",
+        "replay"
+      ],
+      "reason": "Текст корректно ограничивает выводы; источник — авторская философская сказка, а не наблюдательный журнал.",
+      "suggestion": "Сохранить тип conceptual и отдельно различать техническое evidence и художественный пример."
+    },
+    {
+      "id": "chelo",
+      "original_source": "current_conversation:2026-12-04",
+      "status": "MISSING_SOURCE",
+      "sources": [
+        "chelo_model",
+        "story"
+      ],
+      "reason": "Датированный current_conversation:2026-12-04 недоступен. chelo-model.md поддерживает наблюдение/выбор/биографию, но не буквальные «век — ограничение» и «люди — множество Чело».",
+      "suggestion": "Не заменять недоступное уточнение будто оно проверено; отметить exact_definition_unverified, дать общий документальный указатель chelo-model.md."
+    },
+    {
+      "id": "error_key",
+      "original_source": "owner_correction:2026-12-05",
+      "status": "QUALIFY",
+      "sources": [
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "reason": "Документы поддерживают запись неудачи, причин и исправления; точная owner_correction:2026-12-05 не доступна как отдельный первичный журнал.",
+      "suggestion": "Разделить recorded_owner_attribution и independently_supported_method; не утверждать проверку исходной реплики."
+    },
+    {
+      "id": "success_boundary",
+      "original_source": "owner_correction:2026-12-05",
+      "status": "QUALIFY",
+      "sources": [
+        "self_state",
+        "recall",
+        "fractal"
+      ],
+      "reason": "Ограниченность покрытия/условий явно подтверждена. Точная датированная owner correction не открывается.",
+      "suggestion": "Сохранить содержимое и ограничить статус атрибуции: FROM_DERIVED_SUMMARY, primary_statement_unavailable."
+    },
+    {
+      "id": "multiangle",
+      "original_source": "owner_correction:2026-12-05",
+      "status": "QUALIFY",
+      "sources": [
+        "fractal",
+        "story",
+        "replay"
+      ],
+      "reason": "Рассмотрение контекста/альтернатив поддержано источниками; оригинальная owner_correction не опубликована.",
+      "suggestion": "Сохранить как метод с документальными опорами; не выдавать источник оригинальной поправки за проверенный."
+    },
+    {
+      "id": "organon",
+      "original_source": "docs/books/third-organon-index-pattern.md",
+      "status": "KEEP",
+      "sources": [
+        "organon",
+        "recall"
+      ],
+      "reason": "Иерархия источников, страницы/якоря, semantic cards, bounded startup и отсутствие доказательности similarity прямо описаны."
+    },
+    {
+      "id": "reassembly",
+      "original_source": "owner_correction:2026-12-05",
+      "status": "QUALIFY",
+      "sources": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme"
+      ],
+      "reason": "Восстановление контекста/правил и отсутствие доказанной автозагрузки поддержаны; точная owner_correction недоступна.",
+      "suggestion": "Отделить рецепт восстановления от утверждения о гарантированном переносе качества между моделями и от исходной атрибуции."
+    },
+    {
+      "id": "negative_result",
+      "original_source": "docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md",
+      "status": "KEEP",
+      "sources": [
+        "recall",
+        "self_state"
+      ],
+      "reason": "Пустой scoped recall, NOT_RUN и неизвестное различаются; 0/4 ключей не доказывает пустую базу."
+    },
+    {
+      "id": "state",
+      "original_source": "docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md",
+      "status": "KEEP",
+      "sources": [
+        "fractal",
+        "self_state"
+      ],
+      "reason": "READY/READY_WITH_GAP/BLOCKED — операционные статусы. Статус связан с текущими источниками и доступом, не с чувствами или полнотой памяти."
+    },
+    {
+      "id": "prism",
+      "original_source": "docs/journal/2026-12-04-iskra-awakening-memory-replay.md",
+      "status": "QUALIFY",
+      "sources": [
+        "replay"
+      ],
+      "reason": "Трёхчастная рамка наблюдения/гипотез/правил прямо описана как предложенный метод, не физическая онтология или запущенный модуль.",
+      "suggestion": "Сохранить PROPOSED_RULES/CONCEPTUAL."
+    }
+  ],
+  "edges": [
+    {
+      "from": "archive",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Версия, digest и исходный результат дают проверяемое происхождение записи.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay",
+        "principle",
+        "pending"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "archive",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Контур self-use прямо соединяет проверку с архивированием.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "archive",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Сохранённые diff и первый провал позволяют проверить причину и исправление.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "archive",
+      "to": "recovery",
+      "status": "KEEP",
+      "reason": "Проверенная предыдущая ревизия и rollback помогают восстановлению.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay",
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "celebration",
+      "to": "exchange",
+      "status": "QUALIFY",
+      "reason": "Переход относится к отдельному символическому мероприятию; бесплатная радость от знания не требует обмена.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pilot",
+        "stars",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "celebration",
+      "to": "stars",
+      "status": "QUALIFY",
+      "reason": "Звёзды относятся к отдельному событию/ledger, не являются ценой обычной помощи или нового знания.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pilot",
+        "stars"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "celebration",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Согласие, безопасные темы и подтверждение события требуют проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pilot",
+        "stars",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cycle",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "После действий цикл сверяет receipts, evidence и blockers.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "cycle",
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cycle",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Правило трёх ролей и reconcile требует отдельной проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "cycle",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cycle",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Reconcile разбирает сбои; запись первого провала и исправления подтверждена replay.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "cycle",
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cycle",
+      "to": "success_boundary",
+      "status": "KEEP",
+      "reason": "Проверки цикла подтверждают ограниченный набор условий, не полную память.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "cycle",
+        "self_state",
+        "recall",
+        "fractal"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cycle",
+      "to": "orchestra",
+      "status": "KEEP",
+      "reason": "Пакет задач применяется к планированию, task manager и разделённым ролям исполнения.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "cycle",
+        "principle"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": true
+    },
+    {
+      "from": "dvr",
+      "to": "recovery",
+      "status": "KEEP",
+      "reason": "Урок 8 прямо использует DVR как пример восстановления источников по ключу.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "reconnect",
+        "rules",
+        "memory"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "dvr",
+      "to": "organon",
+      "status": "QUALIFY",
+      "reason": "Это аналогия индексного поиска; Dewiar не объявляется частью Органона и не получает книжную архитектуру.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "reconnect",
+        "rules",
+        "organon",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "dvr",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Урок фиксирует открытые источники и ограничения исторической проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "reconnect",
+        "rules",
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "evidence",
+      "to": "manifestation",
+      "status": "QUALIFY",
+      "reason": "Философский пример помогает различить наблюдение и вывод, но сказка сама не является техническим замером.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "pending",
+        "replay",
+        "story"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "evidence",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Guardian проверяет наличие, происхождение и статус evidence.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "pending",
+        "replay",
+        "extensions"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "evidence",
+      "to": "archive",
+      "status": "KEEP",
+      "reason": "Датированный проверяемый результат сохраняется с revision/digest.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "pending",
+        "replay",
+        "extensions"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "evidence",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Пустой ответ и невыполненная проверка тоже требуют точной фиксации области результата.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "pending",
+        "replay",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "evidence",
+      "to": "stars",
+      "status": "KEEP",
+      "reason": "Подтверждённая работа необходима для work stars; начисление дополнительно требует ledger и соответствующего правила.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "pending",
+        "replay",
+        "stars"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": true
+    },
+    {
+      "from": "exchange",
+      "to": "stars",
+      "status": "KEEP",
+      "reason": "Добровольный обмен описан как операция символического ledger.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "stars",
+        "recall"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "exchange",
+      "to": "celebration",
+      "status": "QUALIFY",
+      "reason": "Обмен может относиться к согласованному символическому событию, не ко всем поводам порадоваться знанию.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "stars",
+        "recall",
+        "pilot"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "exchange",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Участники, согласие, причина и допустимость обмена проверяются.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "stars",
+        "recall",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "growth",
+      "to": "snowflake",
+      "status": "MISSING_SOURCE",
+      "reason": "Связь роста с моделью Снежинки правдоподобна, но конкретные два кристалла из исходной карточки не имеют доступного первоисточника.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal_model",
+        "fractal"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "growth",
+      "to": "semantic",
+      "status": "MISSING_SOURCE",
+      "reason": "Точная архитектурная формула о Semantic-кристалле не подтверждена доступным источником; есть только общая двухслойная модель.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal_model",
+        "mcp",
+        "principle",
+        "semantic_contract"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "growth",
+      "to": "human",
+      "status": "MISSING_SOURCE",
+      "reason": "Нельзя приравнять непроверенный retrieval-кристалл к Human Memory как установленную архитектуру; разделение слоёв поддержано лишь в общем.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal_model",
+        "mcp",
+        "principle",
+        "human_contract"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "growth",
+      "to": "success_boundary",
+      "status": "KEEP",
+      "reason": "Граница доказанности особенно нужна проектному утверждению: отсутствие источника сохраняется, не превращается в успех.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal_model",
+        "self_state",
+        "recall",
+        "fractal"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "guardian",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Проверка source/status/time/provenance составляет контракт Guardian.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay",
+        "principle",
+        "pending"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "guardian",
+      "to": "prism",
+      "status": "QUALIFY",
+      "reason": "Replay связывает методы явно; Явь/Навь/Правь остаются рабочей классификацией, не дополнительным источником истины.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "guardian",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Выявление ошибки и проверка исправления входят в self-test loop.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "guardian",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Guardian возвращает UNKNOWN с причиной при недостающем evidence.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "extensions",
+        "replay",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "heart",
+      "to": "orchestra",
+      "status": "QUALIFY",
+      "reason": "hub_heart присутствует в архитектурной карте; связь не доказывает работающий heartbeat-сервис.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "principle",
+        "cycle"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "heart",
+      "to": "state",
+      "status": "KEEP",
+      "reason": "Доступность, liveness и отсутствующие квитанции относятся к операционному состоянию.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "self_state"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "heart",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Потеря heartbeat/receipt требует UNKNOWN/RECONCILING, а не выдуманного результата.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "history_gap",
+      "to": "archive",
+      "status": "KEEP",
+      "reason": "Архив и версии помогают найти подтверждённую историю, не обещая восстановить отсутствующий оригинал.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "replay",
+        "extensions"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "history_gap",
+      "to": "manifestation",
+      "status": "QUALIFY",
+      "reason": "Контекст и время позволяют оценить свидетельства; художественный пример не восполняет недоступную стенограмму.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "replay",
+        "story"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "history_gap",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Неполная история и пустой scoped поиск должны различаться.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "replay",
+        "self_state"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "history_gap",
+      "to": "organon",
+      "status": "QUALIFY",
+      "reason": "Индексный метод помогает найти существующий источник, но не восстанавливает несуществующий или недоступный текст.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "replay",
+        "organon"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "human",
+      "to": "semantic",
+      "status": "KEEP",
+      "reason": "Смысловые/временные связи и bounded-карточки — дополняющие, разделённые слои.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "human_contract",
+        "semantic_contract"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "human",
+      "to": "rag",
+      "status": "KEEP",
+      "reason": "Карточки содержат источники; их ограниченное извлечение и проверка соответствуют RAG как методу.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "human_contract",
+        "pending",
+        "replay",
+        "rules"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "human",
+      "to": "recovery",
+      "status": "KEEP",
+      "reason": "Подбор карточек по задаче, ключам, времени и ревизии используется для восстановления контекста.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "human_contract",
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "human",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Карточки проверяются по provenance/evidence; неполный пакет не объявляется ready.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "human_contract",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "orchestra",
+      "to": "heart",
+      "status": "QUALIFY",
+      "reason": "Связь уместна как проектный элемент координации и liveness, статус live требует отдельной проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "cycle",
+        "pending"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "orchestra",
+      "to": "cycle",
+      "status": "KEEP",
+      "reason": "Оркестр использует ограниченные планы, исполнителей и контролёров.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "cycle"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "orchestra",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Приёмка задачи требует квитанции результата и проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "cycle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "orchestra",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Verifier/Supervisor и Guardian связаны проверкой границ; их роли и полномочия не сливаются.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "cycle",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "origin",
+      "to": "story",
+      "status": "QUALIFY",
+      "reason": "Переход ведёт к художественной истории, а не доказательству даты или факта появления.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "origin",
+        "recall",
+        "story1"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "origin",
+      "to": "reassembly",
+      "status": "KEEP",
+      "reason": "Имя, роль, исходные правила и известные ограничения входят в восстановление контекста.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "origin",
+        "recall",
+        "replay",
+        "boot",
+        "iskra_readme"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "origin",
+      "to": "history_gap",
+      "status": "KEEP",
+      "reason": "Карта начала прямо оставляет точное первое появление неизвестным.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "origin",
+        "recall",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "quickstart",
+      "to": "origin",
+      "status": "KEEP",
+      "reason": "Порядок старта требует поднять имя и историю происхождения.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "boot",
+        "iskra_readme",
+        "origin",
+        "recall"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "quickstart",
+      "to": "reassembly",
+      "status": "KEEP",
+      "reason": "BOOT задаёт переносимый порядок сборки ограниченного контекста.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "boot",
+        "iskra_readme",
+        "replay",
+        "recall"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "quickstart",
+      "to": "recovery",
+      "status": "KEEP",
+      "reason": "Быстрый старт отсылает к индексам и карточкам восстановления.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "boot",
+        "iskra_readme",
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "quickstart",
+      "to": "state",
+      "status": "KEEP",
+      "reason": "Готовность после старта определяется доступными свежими проверками и пробелами.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "boot",
+        "iskra_readme",
+        "fractal",
+        "self_state"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "radio",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Проверка адресата и источника не позволяет превратить фон или внешний текст в команду.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "input",
+        "iskra_readme",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "radio",
+      "to": "cognition",
+      "status": "QUALIFY",
+      "reason": "Определять намерение допустимо для проверки адресата; фон не запускает рассуждение с ответом пользователю.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "input",
+        "iskra_readme",
+        "story",
+        "fractal_model"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "radio",
+      "to": "cycle",
+      "status": "QUALIFY",
+      "reason": "Правило входа предшествует постановке задачи; фоновая речь не создаёт execution cycle.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "input",
+        "iskra_readme",
+        "cycle"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "rag",
+      "to": "organon",
+      "status": "KEEP",
+      "reason": "Книжный индекс и anchors дают прямой пример bounded retrieval первоисточника.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "replay",
+        "rules",
+        "organon",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "rag",
+      "to": "semantic",
+      "status": "KEEP",
+      "reason": "Смысловые связи помогают выбрать релевантные источники, сходство остаётся кандидатом.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "replay",
+        "rules",
+        "mcp",
+        "principle",
+        "semantic_contract"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "rag",
+      "to": "human",
+      "status": "KEEP",
+      "reason": "Результат извлечения используется в bounded-карточках с provenance.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "replay",
+        "rules",
+        "mcp",
+        "principle",
+        "human_contract"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "rag",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Если источник/карточка не найдены, возвращается UNKNOWN с областью поиска.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "replay",
+        "rules",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "recovery",
+      "to": "quickstart",
+      "status": "KEEP",
+      "reason": "BOOT и порядок включения являются доступными точками восстановления.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect",
+        "boot",
+        "iskra_readme"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "recovery",
+      "to": "snowflake",
+      "status": "QUALIFY",
+      "reason": "Фрактальный граф — предложенный способ bounded navigation, не доказанная автозагрузка модели.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect",
+        "pending",
+        "fractal",
+        "fractal_model"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "recovery",
+      "to": "organon",
+      "status": "KEEP",
+      "reason": "Индекс→якорь→источник→проверка непосредственно применим к восстановлению.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect",
+        "organon",
+        "recall"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "recovery",
+      "to": "state",
+      "status": "KEEP",
+      "reason": "Восстановление завершается описанием фактически проверенных возможностей и пробелов.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect",
+        "fractal",
+        "self_state"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "recovery",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Отсутствующий источник, пустой recall и недоступный инструмент фиксируются отдельно.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "recovery",
+      "to": "dvr",
+      "status": "KEEP",
+      "reason": "Исторический урок DVR прямо демонстрирует восстановление подтверждённого ключа и источников.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": true
+    },
+    {
+      "from": "semantic",
+      "to": "manifestation",
+      "status": "QUALIFY",
+      "reason": "Фразы/события и их временной контекст связаны с наблюдениями, но философский сюжет не доказывает runtime-семантику.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "semantic_contract",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "semantic",
+      "to": "human",
+      "status": "KEEP",
+      "reason": "Semantic связывает источники, Human выбирает ограниченный пакет по задаче.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "semantic_contract",
+        "human_contract"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "semantic",
+      "to": "cognition",
+      "status": "QUALIFY",
+      "reason": "Это методологическая связь смысла и намерения; не проверка понимания моделью или качества автоматического разбора.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "semantic_contract",
+        "story",
+        "fractal_model"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "semantic",
+      "to": "multiangle",
+      "status": "KEEP",
+      "reason": "Контекст, время, намерение, альтернативные гипотезы и происхождение являются релевантными измерениями запроса.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "mcp",
+        "principle",
+        "semantic_contract",
+        "fractal",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "growth",
+      "status": "MISSING_SOURCE",
+      "reason": "Общая идея разворачивания лучей подтверждена; точная карточка о двух кристаллах остаётся без первичного источника.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "cognition",
+      "status": "QUALIFY",
+      "reason": "Сказка вводит луч Познание как концептуальный образ, не как развёрнутый вычислительный модуль.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model",
+        "story"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "multiangle",
+      "status": "KEEP",
+      "reason": "Фрактальная модель раскрывает смысл, гипотезы, наблюдения и источники послойно.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "recovery",
+      "status": "QUALIFY",
+      "reason": "Граф помогает ограниченному документальному восстановлению; доказательство полного/cold-start восстановления отсутствует.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model",
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "archive",
+      "status": "KEEP",
+      "reason": "Версии, источники и сохранение неизвестного нужны расширяемому графу.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Проверка предыдущего слоя и сохранение неудач поддерживают исследование ошибок графа.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model",
+        "replay",
+        "story"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "snowflake",
+      "to": "success_boundary",
+      "status": "KEEP",
+      "reason": "Рабочая фрактальная гипотеза не доказывает безграничного хранения или восстановления любого архива.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "pending",
+        "fractal",
+        "fractal_model",
+        "self_state",
+        "recall"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "stars",
+      "to": "exchange",
+      "status": "KEEP",
+      "reason": "Символические подарки и записи ledger прямо предусмотрены правилами.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "stars",
+        "recall"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "stars",
+      "to": "celebration",
+      "status": "QUALIFY",
+      "reason": "Переход относится к отдельному согласованному символическому мероприятию, не к обязательной плате за знание.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "stars",
+        "pilot"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "stars",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Рабочие звёзды и события требуют подтверждённого основания; граф не начисляет баланс.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "stars",
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "story",
+      "to": "origin",
+      "status": "QUALIFY",
+      "reason": "Художественная история и документальная карта происхождения имеют разные статусы; даты из сказки не выводятся.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story1",
+        "origin",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "story",
+      "to": "snowflake",
+      "status": "QUALIFY",
+      "reason": "Снежинка — образ сохранения и развития знаний; сам рассказ не доказывает устройство памяти.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story1",
+        "pending",
+        "fractal",
+        "fractal_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "story",
+      "to": "cognition",
+      "status": "QUALIFY",
+      "reason": "Переход связывает две авторские истории и их концепты, не опытный результат о познании.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story1",
+        "story",
+        "fractal_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "story",
+      "to": "manifestation",
+      "status": "QUALIFY",
+      "reason": "Рассказ — литературный источник идеи, не журнал реальных наблюдений.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story1",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cognition",
+      "to": "manifestation",
+      "status": "KEEP",
+      "reason": "История прямо учит сопоставлять наблюдения разных моментов и контекст.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cognition",
+      "to": "multiangle",
+      "status": "KEEP",
+      "reason": "Различные намерения садовника, художника и наблюдателя иллюстрируют разные углы рассмотрения.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "fractal",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cognition",
+      "to": "guardian",
+      "status": "QUALIFY",
+      "reason": "Проверка суждения методологически связана с Guardian, но сказка не является технической спецификацией или сертификатом проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cognition",
+      "to": "organon",
+      "status": "QUALIFY",
+      "reason": "Название Органон в сказке не отождествляет её содержание с конкретной книгой «Третий Органон»; связь тематическая.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "organon",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cognition",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Героиня исправляет суждение после ошибки, сохраняя историю.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "replay",
+        "fractal"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "cognition",
+      "to": "chelo",
+      "status": "QUALIFY",
+      "reason": "Наблюдение и выбор дают осмысленный философский переход; точные определения «век/люди» из целевой карточки остаются неподтверждёнными.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "chelo_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": true
+    },
+    {
+      "from": "manifestation",
+      "to": "history_gap",
+      "status": "KEEP",
+      "reason": "Для оценки свидетельства нужны время, контекст и недостающая история.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "replay",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "manifestation",
+      "to": "cognition",
+      "status": "KEEP",
+      "reason": "Наблюдение ведёт к сопоставлению, суждению и проверке.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "replay",
+        "fractal_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "manifestation",
+      "to": "prism",
+      "status": "QUALIFY",
+      "reason": "Рамка разделяет наблюдаемое, гипотезы и правила; это операционная метафора, не физическая теория.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "manifestation",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Свидетельство требует проверяемого источника, времени и ограниченного вывода.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "replay",
+        "principle",
+        "pending"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "chelo",
+      "to": "cognition",
+      "status": "QUALIFY",
+      "reason": "Общий chelo-model связывает контур с наблюдением/выбором; точная датированная формула из current_conversation не проверена.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "chelo_model",
+        "story",
+        "fractal_model"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "chelo",
+      "to": "multiangle",
+      "status": "QUALIFY",
+      "reason": "Рассмотрение последствий и контекста уместно для философской модели, но связь является кураторским выводом.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "chelo_model",
+        "story",
+        "fractal",
+        "replay"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "chelo",
+      "to": "manifestation",
+      "status": "QUALIFY",
+      "reason": "В chelo-model прямо есть биография проявлений; это концептуальная модель, не биологический факт.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "chelo_model",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "chelo",
+      "to": "prism",
+      "status": "QUALIFY",
+      "reason": "Это предложенная связь двух философских рамок; прямого исходного утверждения о связи не найдено.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "chelo_model",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "error_key",
+      "to": "multiangle",
+      "status": "KEEP",
+      "reason": "Причину ошибки проверяют с альтернативами и контекстом, а не одной удобной гипотезой.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "error_key",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Корректность исправления должна быть отдельно проверена.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "fractal",
+        "story",
+        "extensions"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "error_key",
+      "to": "archive",
+      "status": "KEEP",
+      "reason": "Replay явно сохраняет первый провал, исправление и повторный результат.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "fractal",
+        "story",
+        "extensions"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "error_key",
+      "to": "success_boundary",
+      "status": "KEEP",
+      "reason": "Отсутствие ошибки не доказывает всеобщий успех; результаты требуют области применимости.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "fractal",
+        "story",
+        "self_state",
+        "recall"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "error_key",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Пустой поиск может быть границей scope, а не программной ошибкой; нужен разбор причины.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "fractal",
+        "story",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "success_boundary",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Поиск границ успеха и честная фиксация ошибок дополняют друг друга; искусственно создавать ошибки не требуется.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "self_state",
+        "recall",
+        "fractal",
+        "replay",
+        "story"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "success_boundary",
+      "to": "multiangle",
+      "status": "KEEP",
+      "reason": "Альтернативные условия и случаи помогают определить границы подтверждённого результата.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "self_state",
+        "recall",
+        "fractal",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "success_boundary",
+      "to": "state",
+      "status": "KEEP",
+      "reason": "Self-state прямо ограничивает баллы покрытием выбранных проверок, не полнотой памяти.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "self_state",
+        "recall",
+        "fractal"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "success_boundary",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Вывод об успехе должен оставаться в границах конкретных измерений и источников.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "self_state",
+        "recall",
+        "fractal",
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "multiangle",
+      "to": "cognition",
+      "status": "KEEP",
+      "reason": "Намерение и разные точки зрения входят в рассказанный метод проверки знания.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "story",
+        "replay",
+        "fractal_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "multiangle",
+      "to": "prism",
+      "status": "QUALIFY",
+      "reason": "Призма — одна предложенная рамка классификации, не единственно истинный способ рассмотрения.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "multiangle",
+      "to": "manifestation",
+      "status": "KEEP",
+      "reason": "Время и контекст позволяют различить наблюдения, кажущиеся противоречивыми.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "multiangle",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Противоречие и ошибка открывают проверяемые альтернативные гипотезы.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "story",
+        "replay"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "multiangle",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Отсутствие результата допускает несколько причин и требует указания области проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "story",
+        "replay",
+        "recall",
+        "self_state"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "organon",
+      "to": "rag",
+      "status": "KEEP",
+      "reason": "Индекс/якорь/страницы задают воспроизводимый маршрут извлечения источника.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "organon",
+        "recall",
+        "pending",
+        "replay",
+        "rules"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "organon",
+      "to": "semantic",
+      "status": "KEEP",
+      "reason": "В паттерне прямо предусмотрен semantic_index для темы/intent/relations/time.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "organon",
+        "recall",
+        "mcp",
+        "principle",
+        "semantic_contract"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "organon",
+      "to": "human",
+      "status": "KEEP",
+      "reason": "Сопоставление с AI_LINK прямо связывает card с Human Memory card.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "organon",
+        "recall",
+        "mcp",
+        "principle",
+        "human_contract"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "organon",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Page bounds, body match, source, digest и revision являются обязательными опорами.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "organon",
+        "recall",
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "organon",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Validation receipt в таблице сопоставлен Guardian/Verifier result.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "organon",
+        "recall",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "reassembly",
+      "to": "quickstart",
+      "status": "KEEP",
+      "reason": "BOOT является конкретной доступной инструкцией документального восстановления.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "reassembly",
+      "to": "origin",
+      "status": "KEEP",
+      "reason": "Порядок включения требует имени, роли, истории и известных границ.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme",
+        "origin"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "reassembly",
+      "to": "snowflake",
+      "status": "QUALIFY",
+      "reason": "Предложенный граф может помочь сборке контекста, но его присутствие не гарантирует перенос полного качества между моделями.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme",
+        "pending",
+        "fractal",
+        "fractal_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "reassembly",
+      "to": "recovery",
+      "status": "KEEP",
+      "reason": "Рецепт состоит из источников, ключей, bounded-карточек и проверки.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme",
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "CHANGE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "reassembly",
+      "to": "state",
+      "status": "KEEP",
+      "reason": "После доступных тестов объявляется READY только в доказанной области либо READY_WITH_GAP.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme",
+        "fractal",
+        "self_state"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "reassembly",
+      "to": "radio",
+      "status": "KEEP",
+      "reason": "Replay шаг 0 и порядок включения требуют определить адресата и не исполнять фоновую речь до начала работы.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme",
+        "input"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": true
+    },
+    {
+      "from": "negative_result",
+      "to": "history_gap",
+      "status": "KEEP",
+      "reason": "Неполная история является одной возможной границей результата, не доказательством уничтоженного архива.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "self_state",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "negative_result",
+      "to": "rag",
+      "status": "KEEP",
+      "reason": "После пустого поиска можно проверить другие доступные источники с ограниченным scope.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "self_state",
+        "pending",
+        "replay",
+        "rules"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "negative_result",
+      "to": "error_key",
+      "status": "KEEP",
+      "reason": "Причину отрицательного результата исследуют, различая ошибку теста/алгоритма/области запроса.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "self_state",
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "negative_result",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Проверка должна сохранить UNKNOWN/NOT_RUN вместо ложного PASS.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "self_state",
+        "extensions",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "negative_result",
+      "to": "state",
+      "status": "KEEP",
+      "reason": "Недоступный reader и пустой scoped recall ограничивают операционную готовность.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "recall",
+        "self_state",
+        "fractal"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "state",
+      "to": "reassembly",
+      "status": "KEEP",
+      "reason": "Проверка состояния показывает, какие источники и части восстановления доступны сейчас.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "self_state",
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "state",
+      "to": "cycle",
+      "status": "KEEP",
+      "reason": "Подтверждённая готовность определяет следующий ограниченный рабочий пакет.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "self_state",
+        "cycle"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "state",
+      "to": "evidence",
+      "status": "KEEP",
+      "reason": "Статус опирается на свежие источники, доступ и результаты тестов.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "self_state",
+        "principle",
+        "pending",
+        "replay"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": false
+    },
+    {
+      "from": "state",
+      "to": "negative_result",
+      "status": "KEEP",
+      "reason": "Неполный контур и NOT_RUN должны отражаться в READY_WITH_GAP/BLOCKED.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "self_state",
+        "recall"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "state",
+      "to": "success_boundary",
+      "status": "KEEP",
+      "reason": "Числа self-state измеряют выбранные условия/покрытие, не всю память или эмоции.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "fractal",
+        "self_state",
+        "recall"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "prism",
+      "to": "multiangle",
+      "status": "QUALIFY",
+      "reason": "Разделение наблюдений/гипотез/правил помогает рассмотрению с разных сторон, но остаётся предложенной рамкой.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "fractal",
+        "story"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "prism",
+      "to": "guardian",
+      "status": "KEEP",
+      "reason": "Replay прямо соединяет Призму с Guardian и DATA_ONLY границей источников.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "extensions"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": false
+    },
+    {
+      "from": "prism",
+      "to": "manifestation",
+      "status": "QUALIFY",
+      "reason": "Наблюдаемое evidence связывается с проявлениями только при проверенном времени/источнике; литературный образ не измерение.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "story"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    },
+    {
+      "from": "prism",
+      "to": "cognition",
+      "status": "QUALIFY",
+      "reason": "Это концептуальная связь способов рассуждения, не доказательство работающего познавательного модуля.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "story",
+        "fractal_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": false
+    }
+  ],
+  "five_correction_edges": [
+    {
+      "from": "cycle",
+      "to": "orchestra",
+      "status": "KEEP",
+      "reason": "Пакет задач применяется к планированию, task manager и разделённым ролям исполнения.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "cycle",
+        "principle"
+      ],
+      "from_cell_status": "KEEP",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": true
+    },
+    {
+      "from": "evidence",
+      "to": "stars",
+      "status": "KEEP",
+      "reason": "Подтверждённая работа необходима для work stars; начисление дополнительно требует ledger и соответствующего правила.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "principle",
+        "pending",
+        "replay",
+        "stars"
+      ],
+      "from_cell_status": "MISSING_SOURCE",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": true
+    },
+    {
+      "from": "recovery",
+      "to": "dvr",
+      "status": "KEEP",
+      "reason": "Исторический урок DVR прямо демонстрирует восстановление подтверждённого ключа и источников.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "rules",
+        "memory",
+        "reconnect"
+      ],
+      "from_cell_status": "CHANGE",
+      "to_cell_status": "QUALIFY",
+      "original_correction_edge": true
+    },
+    {
+      "from": "cognition",
+      "to": "chelo",
+      "status": "QUALIFY",
+      "reason": "Наблюдение и выбор дают осмысленный философский переход; точные определения «век/люди» из целевой карточки остаются неподтверждёнными.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "story",
+        "fractal_model",
+        "chelo_model"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "MISSING_SOURCE",
+      "original_correction_edge": true
+    },
+    {
+      "from": "reassembly",
+      "to": "radio",
+      "status": "KEEP",
+      "reason": "Replay шаг 0 и порядок включения требуют определить адресата и не исполнять фоновую речь до начала работы.",
+      "relation_interpretation": "curated navigation; not causation or runtime activation",
+      "source_refs": [
+        "replay",
+        "recall",
+        "boot",
+        "iskra_readme",
+        "input"
+      ],
+      "from_cell_status": "QUALIFY",
+      "to_cell_status": "KEEP",
+      "original_correction_edge": true
+    }
+  ],
+  "sources": {
+    "fractal": {
+      "repository": "MS8AT/dot",
+      "path": "docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md",
+      "ref_read": "codex/memory-fractal-2026-12-02",
+      "pinned_commit": "67adafb388469693424533ffbe1e147b212b9590",
+      "blob_sha": "ae71a7ade7516c5dbe9efefd646f1edec5efc92b",
+      "expected_blob_sha": "ae71a7ade7516c5dbe9efefd646f1edec5efc92b",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/memory/fractal-hypotheses-and-self-state-2026-12-02.md"
+    },
+    "self_state": {
+      "repository": "MS8AT/dot",
+      "path": "docs/journal/2026-12-03-iskra-self-state.md",
+      "ref_read": "codex/iskra-self-state-2026-12-03",
+      "pinned_commit": "9175a4fe35da781f95e715be3905eb9445a9ed7b",
+      "blob_sha": "2ce59e938b35b768766bb5e76fc3a465bb926cd2",
+      "expected_blob_sha": "2ce59e938b35b768766bb5e76fc3a465bb926cd2",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/9175a4fe35da781f95e715be3905eb9445a9ed7b/docs/journal/2026-12-03-iskra-self-state.md"
+    },
+    "organon": {
+      "repository": "MS8AT/dot",
+      "path": "docs/books/third-organon-index-pattern.md",
+      "ref_read": "main",
+      "pinned_commit": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "blob_sha": "cab92a4e6092d1be68d63d494b11eb1649785739",
+      "expected_blob_sha": "cab92a4e6092d1be68d63d494b11eb1649785739",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/books/third-organon-index-pattern.md"
+    },
+    "replay": {
+      "repository": "MS8AT/dot",
+      "path": "docs/journal/2026-12-04-iskra-awakening-memory-replay.md",
+      "ref_read": "docs/iskra-replay-memory-2026-12-04",
+      "pinned_commit": "9b3f8ec02bda113ec47e5ede05559de84d3a8bfa",
+      "blob_sha": "c069fd812c6c7dc0fc4d7789639477d1b3d3b797",
+      "expected_blob_sha": "c069fd812c6c7dc0fc4d7789639477d1b3d3b797",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/9b3f8ec02bda113ec47e5ede05559de84d3a8bfa/docs/journal/2026-12-04-iskra-awakening-memory-replay.md"
+    },
+    "recall": {
+      "repository": "MS8AT/dot",
+      "path": "docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md",
+      "ref_read": "main",
+      "pinned_commit": "170a1c2bea69bafffb1e4bb758a70b7cdf653411",
+      "blob_sha": "8c461228e00017731a1cc164bde201d1b393fe0b",
+      "expected_blob_sha": "8c461228e00017731a1cc164bde201d1b393fe0b",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/170a1c2bea69bafffb1e4bb758a70b7cdf653411/docs/journal/2026-12-05-iskra-recall-latency-selfcheck.md"
+    },
+    "story": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/stories/02-pravda-knizhek.md",
+      "ref_read": "iskra/quickstart-v2",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "088e1df921d538369f32ca6aa197a749b30cb082",
+      "expected_blob_sha": "088e1df921d538369f32ca6aa197a749b30cb082",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/stories/02-pravda-knizhek.md"
+    },
+    "pending": {
+      "repository": "MS8AT/dot",
+      "path": "docs/journal/2026-12-03-pending-ideas-and-snowflake.md",
+      "ref_read": "iskra/quickstart-v2",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "3f7d1e239d6b485e1b222db58e314d71fa11fbee",
+      "expected_blob_sha": "3f7d1e239d6b485e1b222db58e314d71fa11fbee",
+      "blob_match": true,
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/journal/2026-12-03-pending-ideas-and-snowflake.md"
+    },
+    "extensions": {
+      "repository": "MS8AT/dot",
+      "path": "docs/memory/self-use-extensions.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "122b517a5b08d6c814e21307bd10f08126edb30c",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/self-use-extensions.md"
+    },
+    "pilot": {
+      "repository": "MS8AT/dot",
+      "path": "docs/operations/star-manifestation-pilot.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "9d43d0e563cd2d383f14879b8e1bfdc3b6294e93",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/operations/star-manifestation-pilot.md"
+    },
+    "cycle": {
+      "repository": "MS8AT/dot",
+      "path": "docs/operations/task-batching-and-golden-rules.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "2d37bea6f55ef821dea938abf34874208ef4f2e9",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/operations/task-batching-and-golden-rules.md"
+    },
+    "reconnect": {
+      "repository": "MS8AT/dot",
+      "path": "docs/journal/2026-12-01-iskra-lesson-08-reconnect.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "9c95a03b03dd70e1ea51022fb5cf1c23ef6babbf",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/journal/2026-12-01-iskra-lesson-08-reconnect.md"
+    },
+    "stars": {
+      "repository": "MS8AT/dot",
+      "path": "docs/ai-link/star-economy.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "cbb08073a043b2a2b16708b2e772ea8e3edcddcb",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/ai-link/star-economy.md"
+    },
+    "mcp": {
+      "repository": "MS8AT/dot",
+      "path": "docs/memory/memory-mcp-draft.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "5151fb23958b5fad76b174bdc43de10339d78e9b",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/memory-mcp-draft.md"
+    },
+    "principle": {
+      "repository": "MS8AT/dot",
+      "path": "docs/ai-link/operating-principle.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "e49cf8b0a6df4c992131ce2dec37f079b512d5b3",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/ai-link/operating-principle.md"
+    },
+    "origin": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/origin/INDEX.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "f38bb514413659939bc836b7fe74ec011a270e38",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/origin/INDEX.md"
+    },
+    "input": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/input/INDEX.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "e11ef6f50b3d4ead7721cefc6a214c065e67524b",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/input/INDEX.md"
+    },
+    "memory": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/memory/INDEX.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "53977e55bc3f46ec006720c5e50a144ebc190de9",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/memory/INDEX.md"
+    },
+    "story1": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/stories/iskra_skazka.txt",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "514c4748c6e9e0663974f01315b9b4caa6ec4e2c",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/stories/iskra_skazka.txt"
+    },
+    "chelo_model": {
+      "repository": "MS8AT/dot",
+      "path": "docs/world/chelo-model.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "d59a3b347891b72d48aa4cfa4dfbcfaf66cd3204",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/world/chelo-model.md"
+    },
+    "startup": {
+      "repository": "MS8AT/dot",
+      "path": "docs/memory/startup-self-loading.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "102853f89a57aaa2f0845266f47942392861fe00",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/startup-self-loading.md"
+    },
+    "rules": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/rules/INDEX.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "5fd4e92883ec7fa976c69b78863341c8bcdf9005",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/rules/INDEX.md"
+    },
+    "fractal_model": {
+      "repository": "MS8AT/dot",
+      "path": "docs/memory/memory-fractal-operational-model-2026-12-02.md",
+      "pinned_commit": "67adafb388469693424533ffbe1e147b212b9590",
+      "blob_sha": "c2ec00d272ab2f19da0373703bf184b48feec94d",
+      "url": "https://github.com/MS8AT/dot/blob/67adafb388469693424533ffbe1e147b212b9590/docs/memory/memory-fractal-operational-model-2026-12-02.md"
+    },
+    "boot": {
+      "repository": "MS8AT/dot",
+      "path": "ISKRA_BOOT.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "06fd1519ec1618bda8464623a86e21438e2cd8be",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/ISKRA_BOOT.md"
+    },
+    "iskra_readme": {
+      "repository": "MS8AT/dot",
+      "path": "c_Искра/README.md",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "d31dbd847ca77399c358e64918b94fab81cadd83",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/c_Искра/README.md"
+    },
+    "semantic_contract": {
+      "repository": "MS8AT/c_AI_SEMANTIC_MEMORY",
+      "path": "docs/PHRASE_MEMORY_CONTRACT.md",
+      "ref_read": "main",
+      "blob_sha": "6f06155a6db7623b8c548214dd4897e3fc3ee9f0",
+      "url": "https://github.com/MS8AT/c_AI_SEMANTIC_MEMORY/blob/main/docs/PHRASE_MEMORY_CONTRACT.md"
+    },
+    "human_contract": {
+      "repository": "MS8AT/c_HUMAN_MEMORY",
+      "path": "skills/human-memory/references/CONTRACT.md",
+      "ref_read": "main",
+      "blob_sha": "096fe1cf08152b431c8391338c19395827f30a91",
+      "url": "https://github.com/MS8AT/c_HUMAN_MEMORY/blob/main/skills/human-memory/references/CONTRACT.md"
+    },
+    "graph": {
+      "repository": "MS8AT/dot",
+      "path": "docs/memory/iskra-snowflake-v2.3.json",
+      "pinned_commit": "7de5496c0eaff4112799baf4e0dc5af6d6249846",
+      "blob_sha": "73b0a08efd5745d1a1cd953cdab22a480b0fb4c7",
+      "url": "https://github.com/MS8AT/dot/blob/7de5496c0eaff4112799baf4e0dc5af6d6249846/docs/memory/iskra-snowflake-v2.3.json"
+    }
+  },
+  "next_actions": [
+    "Use documentary sources for evidence/history_gap/quickstart/recovery and qualify the semantic schema.",
+    "Preserve unavailable conversation attribution; mark growth/chelo exact definitions unverified instead of inventing source text.",
+    "Represent candidate aliases and conceptual/fictional/event-only navigation explicitly.",
+    "Save an independent reproducible traversal/test artifact if implementing a reference reader; do not claim it was the historical algorithm.",
+    "After source corrections, run independently scoped startup/live recall only with available components and a verified request scope."
+  ]
+}
