@@ -1,0 +1,917 @@
+{
+  "checked_at_utc": "2026-12-05T16:14:42.879812+00:00",
+  "status": "PASS_OFFLINE_STRUCTURE_AND_REFERENCE_TRAVERSAL",
+  "scope": "Fresh separate local Python process; data validation and newly supplied reference traversal",
+  "not_tested": [
+    "semantic relevance of edges",
+    "remote live Human/Semantic Memory",
+    "isolated LLM startup",
+    "automatic loading",
+    "private capsules",
+    "historical JS implementation"
+  ],
+  "source": {
+    "repository": "MS8AT/dot",
+    "commit": null,
+    "path": "docs/memory/iskra-snowflake-v2.4.json",
+    "revision": "2.4-public",
+    "version": 2,
+    "bytes": 55307,
+    "sha256": "5e6b8ef5c41f1a0a091259eeb7dae8b2e85dc4f2ff54a55f3532f106f221ff72",
+    "git_blob_sha1": "ab33b243fa601d0b31ba787c469694a617721c37",
+    "expected_git_blob": null,
+    "git_blob_pin_check": "NOT_REQUESTED"
+  },
+  "validator": {
+    "python": "3.12.16",
+    "implementation": "CPython",
+    "sha256": "6c0a7a8d36d1badbd6f70e79acd4fe365049a72644daf76c375444a0da664a95"
+  },
+  "reference_contract": {
+    "order": "BFS, children in stored order, deduplicate when enqueued",
+    "depth_zero": "root only",
+    "zero_cards_or_bytes": "empty",
+    "budget_scope": "canonical UTF-8 JSON array of {id, card}; empty emits 0 card bytes",
+    "byte_overflow": "stop before first overflow, no skip-and-fill",
+    "query_normalization": "Unicode NFC + casefold + collapsed whitespace",
+    "candidate_aliases": "normalized exact match only; NEEDS_DISAMBIGUATION, no cards, explicit candidate target",
+    "candidate_priority": "candidates win over accidental canonical collisions; validation still fails the collision",
+    "status": "explicit new reference semantics; not evidence of an installed runtime"
+  },
+  "counts": {
+    "cells": 32,
+    "index_aliases": 81,
+    "edges": 137,
+    "anchors": 25,
+    "candidate_aliases": 2
+  },
+  "provenance_notes": {
+    "conversation_only_source_cells": [],
+    "external_source_anchors_not_fetched_by_validator": [
+      "boot",
+      "chelo_model",
+      "cycle",
+      "extensions",
+      "fractal",
+      "fractal_model",
+      "graph",
+      "input",
+      "iskra_readme",
+      "mcp",
+      "memory",
+      "organon",
+      "origin",
+      "pending",
+      "pilot",
+      "principle",
+      "recall",
+      "reconnect",
+      "replay",
+      "rules",
+      "self_state",
+      "stars",
+      "startup",
+      "story",
+      "story1"
+    ]
+  },
+  "summary": {
+    "checks_passed": 23,
+    "checks_total": 23,
+    "groups_passed": 7,
+    "groups_total": 7
+  },
+  "checks": [
+    {
+      "group": "source",
+      "name": "no_duplicate_json_keys",
+      "status": "PASS",
+      "evidence": []
+    },
+    {
+      "group": "source",
+      "name": "json_roundtrip",
+      "status": "PASS",
+      "evidence": "UTF-8 canonical JSON roundtrip preserves the decoded value"
+    },
+    {
+      "group": "schema",
+      "name": "card_shape_and_nonempty_text",
+      "status": "PASS",
+      "evidence": []
+    },
+    {
+      "group": "schema",
+      "name": "index_targets_and_normalized_collisions",
+      "status": "PASS",
+      "evidence": {
+        "invalid_targets": {},
+        "collisions": []
+      }
+    },
+    {
+      "group": "schema",
+      "name": "all_card_aliases_and_keys_resolve",
+      "status": "PASS",
+      "evidence": []
+    },
+    {
+      "group": "schema",
+      "name": "edge_targets_and_duplicates",
+      "status": "PASS",
+      "evidence": []
+    },
+    {
+      "group": "schema",
+      "name": "every_card_has_valid_local_source_anchor_ids",
+      "status": "PASS",
+      "evidence": {
+        "cards": 32,
+        "errors": []
+      }
+    },
+    {
+      "group": "candidate_aliases",
+      "name": "candidate_shape_target_status_and_anchors",
+      "status": "PASS",
+      "evidence": {
+        "count": 2,
+        "errors": []
+      }
+    },
+    {
+      "group": "candidate_aliases",
+      "name": "candidate_aliases_are_disjoint_after_normalization",
+      "status": "PASS",
+      "evidence": []
+    },
+    {
+      "group": "reachability",
+      "name": "all_cells_reachable_from_quickstart",
+      "status": "PASS",
+      "evidence": {
+        "reachable": 32,
+        "total": 32,
+        "missing": [],
+        "max_shortest_path_depth": 4
+      }
+    },
+    {
+      "group": "historical_reconstruction",
+      "name": "recorded_first_attempt_reachability_reproduced",
+      "status": "PASS",
+      "evidence": {
+        "fixture_location": "historical_progress.tests",
+        "removed_edges": [
+          [
+            "reassembly",
+            "radio"
+          ],
+          [
+            "cognition",
+            "chelo"
+          ],
+          [
+            "recovery",
+            "dvr"
+          ],
+          [
+            "cycle",
+            "orchestra"
+          ],
+          [
+            "evidence",
+            "stars"
+          ]
+        ],
+        "reachable": 24,
+        "missing": [
+          "celebration",
+          "chelo",
+          "dvr",
+          "exchange",
+          "heart",
+          "orchestra",
+          "radio",
+          "stars"
+        ],
+        "scope": "reconstruction from saved correction edges; not a replay of the historical process"
+      }
+    },
+    {
+      "group": "historical_reconstruction",
+      "name": "recorded_correction_edges_are_present",
+      "status": "PASS",
+      "evidence": {
+        "fixture_location": "historical_progress.tests",
+        "edges": [
+          [
+            "reassembly",
+            "radio"
+          ],
+          [
+            "cognition",
+            "chelo"
+          ],
+          [
+            "recovery",
+            "dvr"
+          ],
+          [
+            "cycle",
+            "orchestra"
+          ],
+          [
+            "evidence",
+            "stars"
+          ]
+        ]
+      }
+    },
+    {
+      "group": "reference_runtime",
+      "name": "default_budgets_respected",
+      "status": "PASS",
+      "evidence": {
+        "status": "CARDS",
+        "ids": [
+          "quickstart",
+          "origin",
+          "reassembly",
+          "recovery",
+          "state",
+          "story",
+          "history_gap"
+        ],
+        "payload_bytes": 6311,
+        "visited": 7,
+        "enqueued": 15,
+        "max_depth": 2
+      }
+    },
+    {
+      "group": "reference_runtime",
+      "name": "cycle_deduplication_terminates",
+      "status": "PASS",
+      "evidence": {
+        "status": "CARDS",
+        "ids": [
+          "quickstart",
+          "origin",
+          "reassembly",
+          "recovery",
+          "state",
+          "story",
+          "history_gap",
+          "snowflake",
+          "radio",
+          "organon",
+          "negative_result",
+          "dvr",
+          "cycle",
+          "evidence",
+          "success_boundary",
+          "cognition",
+          "manifestation",
+          "archive",
+          "growth",
+          "multiangle",
+          "error_key",
+          "guardian",
+          "rag",
+          "semantic",
+          "human",
+          "orchestra",
+          "stars",
+          "chelo",
+          "prism",
+          "heart",
+          "exchange",
+          "celebration"
+        ],
+        "payload_bytes": 26254,
+        "visited": 32,
+        "enqueued": 32,
+        "max_depth": 4
+      }
+    },
+    {
+      "group": "reference_runtime",
+      "name": "known_queries_and_unknown_do_not_invent_cards",
+      "status": "PASS",
+      "evidence": {
+        "быстрый старт": {
+          "status": "CARDS",
+          "ids": [
+            "quickstart",
+            "origin",
+            "reassembly",
+            "recovery",
+            "state",
+            "story",
+            "history_gap"
+          ],
+          "payload_bytes": 6311,
+          "visited": 7,
+          "enqueued": 15,
+          "max_depth": 2
+        },
+        "искра": {
+          "status": "CARDS",
+          "ids": [
+            "origin",
+            "story",
+            "reassembly",
+            "history_gap",
+            "snowflake",
+            "cognition",
+            "manifestation"
+          ],
+          "payload_bytes": 5859,
+          "visited": 7,
+          "enqueued": 14,
+          "max_depth": 2
+        },
+        "снежинка": {
+          "status": "CARDS",
+          "ids": [
+            "snowflake",
+            "growth",
+            "cognition",
+            "multiangle",
+            "recovery",
+            "archive",
+            "error_key"
+          ],
+          "payload_bytes": 6594,
+          "visited": 7,
+          "enqueued": 20,
+          "max_depth": 1
+        },
+        "ошибка": {
+          "status": "CARDS",
+          "ids": [
+            "error_key",
+            "multiangle",
+            "guardian",
+            "archive",
+            "success_boundary",
+            "negative_result",
+            "cognition"
+          ],
+          "payload_bytes": 6626,
+          "visited": 7,
+          "enqueued": 14,
+          "max_depth": 2
+        },
+        "органон": {
+          "status": "CARDS",
+          "ids": [
+            "organon",
+            "rag",
+            "semantic",
+            "human",
+            "evidence",
+            "guardian",
+            "negative_result"
+          ],
+          "payload_bytes": 5517,
+          "visited": 7,
+          "enqueued": 15,
+          "max_depth": 2
+        },
+        "пустой поиск": {
+          "status": "CARDS",
+          "ids": [
+            "negative_result",
+            "history_gap",
+            "rag",
+            "error_key",
+            "guardian",
+            "state",
+            "archive"
+          ],
+          "payload_bytes": 5817,
+          "visited": 7,
+          "enqueued": 17,
+          "max_depth": 2
+        },
+        "познание": {
+          "status": "CARDS",
+          "ids": [
+            "cognition",
+            "manifestation",
+            "multiangle",
+            "guardian",
+            "organon",
+            "error_key",
+            "chelo"
+          ],
+          "payload_bytes": 6819,
+          "visited": 7,
+          "enqueued": 16,
+          "max_depth": 1
+        },
+        "состояние": {
+          "status": "CARDS",
+          "ids": [
+            "state",
+            "reassembly",
+            "cycle",
+            "evidence",
+            "negative_result",
+            "success_boundary",
+            "quickstart"
+          ],
+          "payload_bytes": 6973,
+          "visited": 7,
+          "enqueued": 20,
+          "max_depth": 2
+        },
+        "память отсутствует": {
+          "status": "UNKNOWN",
+          "ids": [],
+          "payload_bytes": 0,
+          "visited": 0,
+          "enqueued": 0,
+          "max_depth": null
+        }
+      }
+    },
+    {
+      "group": "reference_runtime",
+      "name": "normalized_query",
+      "status": "PASS",
+      "evidence": {
+        "status": "CARDS",
+        "ids": [
+          "quickstart",
+          "origin",
+          "reassembly",
+          "recovery",
+          "state",
+          "story",
+          "history_gap"
+        ],
+        "payload_bytes": 6311,
+        "visited": 7,
+        "enqueued": 15,
+        "max_depth": 2
+      }
+    },
+    {
+      "group": "candidate_aliases",
+      "name": "candidate_queries_never_return_confirmed_cards",
+      "status": "PASS",
+      "evidence": {
+        "cases": [
+          {
+            "query": "rak",
+            "limits": {},
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "rak",
+            "limits": {
+              "depth": 1000,
+              "cards": 1000,
+              "utf8_bytes": 1000000
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "rak",
+            "limits": {
+              "depth": 0,
+              "cards": 0,
+              "utf8_bytes": 0
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "  RAK\n",
+            "limits": {},
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "  RAK\n",
+            "limits": {
+              "depth": 1000,
+              "cards": 1000,
+              "utf8_bytes": 1000000
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "  RAK\n",
+            "limits": {
+              "depth": 0,
+              "cards": 0,
+              "utf8_bytes": 0
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "rak",
+            "limits": {},
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "rak",
+            "limits": {
+              "depth": 1000,
+              "cards": 1000,
+              "utf8_bytes": 1000000
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "rak",
+            "limits": {
+              "depth": 0,
+              "cards": 0,
+              "utf8_bytes": 0
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "рак",
+            "limits": {},
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "рак",
+            "limits": {
+              "depth": 1000,
+              "cards": 1000,
+              "utf8_bytes": 1000000
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "рак",
+            "limits": {
+              "depth": 0,
+              "cards": 0,
+              "utf8_bytes": 0
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "  РАК\n",
+            "limits": {},
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "  РАК\n",
+            "limits": {
+              "depth": 1000,
+              "cards": 1000,
+              "utf8_bytes": 1000000
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "  РАК\n",
+            "limits": {
+              "depth": 0,
+              "cards": 0,
+              "utf8_bytes": 0
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "рак",
+            "limits": {},
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "рак",
+            "limits": {
+              "depth": 1000,
+              "cards": 1000,
+              "utf8_bytes": 1000000
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "query": "рак",
+            "limits": {
+              "depth": 0,
+              "cards": 0,
+              "utf8_bytes": 0
+            },
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          }
+        ],
+        "failures": []
+      }
+    },
+    {
+      "group": "candidate_aliases",
+      "name": "candidate_match_is_normalized_exact_not_substring",
+      "status": "PASS",
+      "evidence": [
+        {
+          "query": "rak __not_an_exact_alias__",
+          "result": {
+            "status": "UNKNOWN",
+            "ids": [],
+            "payload_bytes": 0,
+            "visited": 0,
+            "enqueued": 0,
+            "max_depth": null
+          }
+        },
+        {
+          "query": "рак __not_an_exact_alias__",
+          "result": {
+            "status": "UNKNOWN",
+            "ids": [],
+            "payload_bytes": 0,
+            "visited": 0,
+            "enqueued": 0,
+            "max_depth": null
+          }
+        }
+      ]
+    },
+    {
+      "group": "candidate_aliases",
+      "name": "candidate_precedence_prevents_silent_collision_resolution",
+      "status": "PASS",
+      "evidence": {
+        "scope": "in-memory fault injection; input file unchanged",
+        "cases": [
+          {
+            "alias": "rak",
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "rak",
+              "candidate_target": "rag"
+            }
+          },
+          {
+            "alias": "рак",
+            "result": {
+              "status": "NEEDS_DISAMBIGUATION",
+              "ids": [],
+              "payload_bytes": 0,
+              "visited": 0,
+              "enqueued": 0,
+              "max_depth": null,
+              "candidate_alias": "рак",
+              "candidate_target": "rag"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "group": "reference_boundaries",
+      "name": "zero_budgets",
+      "status": "PASS",
+      "evidence": {
+        "depth_zero": {
+          "status": "CARDS",
+          "ids": [
+            "quickstart"
+          ],
+          "payload_bytes": 974,
+          "visited": 1,
+          "enqueued": 1,
+          "max_depth": 0
+        },
+        "cards_zero": {
+          "status": "EMPTY_BUDGET",
+          "ids": [],
+          "payload_bytes": 0,
+          "visited": 0,
+          "enqueued": 0,
+          "max_depth": null
+        },
+        "bytes_zero": {
+          "status": "EMPTY_BUDGET",
+          "ids": [],
+          "payload_bytes": 0,
+          "visited": 0,
+          "enqueued": 0,
+          "max_depth": null
+        }
+      }
+    },
+    {
+      "group": "reference_boundaries",
+      "name": "utf8_boundary_exact_and_one_byte_short",
+      "status": "PASS",
+      "evidence": {
+        "root_utf8_bytes": 974,
+        "one_byte_short": {
+          "status": "EMPTY_BUDGET",
+          "ids": [],
+          "payload_bytes": 0,
+          "visited": 1,
+          "enqueued": 1,
+          "max_depth": null
+        },
+        "exact": {
+          "status": "CARDS",
+          "ids": [
+            "quickstart"
+          ],
+          "payload_bytes": 974,
+          "visited": 2,
+          "enqueued": 5,
+          "max_depth": 0
+        }
+      }
+    },
+    {
+      "group": "reference_boundaries",
+      "name": "card_limits_zero_through_graph_size",
+      "status": "PASS",
+      "evidence": {
+        "limits_tested": 33,
+        "failures": []
+      }
+    },
+    {
+      "group": "reference_boundaries",
+      "name": "invalid_budget_rejected",
+      "status": "PASS",
+      "evidence": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}
