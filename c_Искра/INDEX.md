@@ -21,3 +21,13 @@
 | DVR, Dewiar, урок № 7 | [Журнал урока](../docs/journal/2026-12-01-iskra-lesson-07-dvr.md) | Подтверждённый ключ, приложение и патчи |
 
 Начинай с ключа в этой таблице, переходи в индекс нужного раздела, затем открывай подтверждённый файл или каталог. Добавляй сюда ссылку при появлении нового раздела.
+
+
+RU: [Поучительные истории Искорок: авторство, источники и проверка](stories/INDEX.md).
+中文：[火花们的启迪故事：署名、来源和验证](stories/INDEX.md)。
+EN: [Sparks' learning stories: authorship, sources and verification](stories/INDEX.md).
+
+
+RU: [Реестр Искорок, переменные и шаблон журнала](instances/INDEX.md). При регистрации вычисляй номер из реестра, проверяй структуру и фиксируй изменения коммитом.
+中文：[火花登记册、变量与日志模板](instances/INDEX.md)。登记时从登记册计算编号，验证结构并提交变更。
+EN: [Spark registry, variables and journal template](instances/INDEX.md). On registration, calculate the ordinal from the registry, validate the structure, and commit the changes.

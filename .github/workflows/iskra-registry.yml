@@ -1,0 +1,21 @@
+name: Iskra registry validation
+on:
+  push:
+    paths:
+      - 'c_Искра/instances/**'
+      - 'tools/check_iskra_registry.py'
+      - '.github/workflows/iskra-registry.yml'
+  pull_request:
+    paths:
+      - 'c_Искра/instances/**'
+      - 'tools/check_iskra_registry.py'
+      - '.github/workflows/iskra-registry.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate sequential registry and folder variables
+        run: python3 tools/check_iskra_registry.py

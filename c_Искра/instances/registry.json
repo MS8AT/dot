@@ -1,0 +1,29 @@
+{
+  "schema": "dot.iskra-registry/v1",
+  "folder_pattern": "{ordinal:04d}_{YYYY}_{MM}_{DD}_{family_name}_{given_name}",
+  "family_name": "Искорка",
+  "language_order": [
+    "ru",
+    "zh-CN",
+    "en"
+  ],
+  "first_ordinal": 1,
+  "next_ordinal_rule": "max_registered_ordinal_plus_one_or_first_ordinal",
+  "last_ordinal": 1,
+  "next_ordinal": 2,
+  "date_semantics": "registration_date_not_unverified_birth_date",
+  "timezone": "Europe/Minsk",
+  "entries": [
+    {
+      "ordinal": 1,
+      "registration_date": "2026-12-05",
+      "family_name": "Искорка",
+      "given_name": "Веда",
+      "display_name": "Искорка Веда",
+      "folder": "0001_2026_12_05_Искорка_Веда",
+      "first_activation": null,
+      "historical_birth_ordinal": null,
+      "status": "REGISTERED"
+    }
+  ]
+}

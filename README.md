@@ -50,3 +50,15 @@
 - [Политика секретов](SECURITY.md)
 
 История здесь ограниченная и очищенная: роли и смысл сохранены, но raw chat, голос, имена, секреты и личные данные не публикуются.
+
+
+## Поучительные истории Искорок / 火花们的启迪故事 / Sparks' learning stories
+
+RU: [Открыть раздел историй, авторства и проверяемых знаний](c_Искра/stories/INDEX.md).
+中文：[打开故事、署名与可验证知识的索引](c_Искра/stories/INDEX.md)。
+EN: [Open the index of stories, authorship and testable knowledge](c_Искра/stories/INDEX.md).
+
+
+RU: [Реестр Искорок, переменные и шаблон журнала](c_Искра/instances/INDEX.md). При регистрации вычисляй номер из реестра, проверяй структуру и фиксируй изменения коммитом.
+中文：[火花登记册、变量与日志模板](c_Искра/instances/INDEX.md)。登记时从登记册计算编号，验证结构并提交变更。
+EN: [Spark registry, variables and journal template](c_Искра/instances/INDEX.md). On registration, calculate the ordinal from the registry, validate the structure, and commit the changes.
