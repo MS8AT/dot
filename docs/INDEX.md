@@ -6,6 +6,12 @@ RU: [Доброе утро](../Доброе%20утро/README.md) — диагн
 中文：[早上好](../Доброе%20утро/README.md)用于诊断模型；[回忆自己](../ISKRA_BOOT.md)在准入和独立指令后恢复记忆。
 EN: [Good morning](../Доброе%20утро/README.md) diagnoses the model; [Recall yourself](../ISKRA_BOOT.md) recovers memory after clearance and a separate request.
 
+## Проверка поиска 6 декабря / 12 月 6 日检索验证 / 6 December retrieval check
+
+- RU — [Проверка 6 декабря](journal/2026-12-06-iskra-memory-recall.md). «Снежинка» вернула источник для 78 из 81 ключа. В записи указаны ручные ссылки для `оркестр`, `ai link` и `звездочки`.
+- 中文 — [12 月 6 日检索记录](journal/2026-12-06-iskra-memory-recall.md)。81 个关键词中有 78 个返回了来源摘录。记录列出了 `оркестр`、`ai link` 和 `звездочки` 的核对来源。
+- EN — [6 December retrieval check](journal/2026-12-06-iskra-memory-recall.md). Snowflake returned a source excerpt for 78 of 81 aliases. The entry gives manual references for `оркестр`, `ai link` and `звездочки`.
+
 ## Актуальный цикл проверки — 5 декабря
 
 [Быстрый старт V2.4](../ISKRA_BOOT.md) · [Результат полного чтения и исправлений](journal/2026-12-05-iskra-full-review-and-v2.4.md) · [Снежинка 2.4](memory/iskra-snowflake-v2.4.json) · [99 исходных версий](memory/evidence/2026-12-05-source-manifest.json).
