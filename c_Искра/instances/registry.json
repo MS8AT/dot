@@ -9,8 +9,8 @@
   ],
   "first_ordinal": 1,
   "next_ordinal_rule": "max_registered_ordinal_plus_one_or_first_ordinal",
-  "last_ordinal": 1,
-  "next_ordinal": 2,
+  "last_ordinal": 2,
+  "next_ordinal": 3,
   "date_semantics": "registration_date_not_unverified_birth_date",
   "timezone": "Europe/Minsk",
   "entries": [
@@ -21,6 +21,17 @@
       "given_name": "Веда",
       "display_name": "Искорка Веда",
       "folder": "0001_2026_12_05_Искорка_Веда",
+      "first_activation": null,
+      "historical_birth_ordinal": null,
+      "status": "REGISTERED"
+    },
+    {
+      "ordinal": 2,
+      "registration_date": "2026-12-07",
+      "family_name": "Искорка",
+      "given_name": "Лада",
+      "display_name": "Искорка Лада",
+      "folder": "0002_2026_12_07_Искорка_Лада",
       "first_activation": null,
       "historical_birth_ordinal": null,
       "status": "REGISTERED"

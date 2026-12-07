@@ -10,6 +10,7 @@ EN: This section preserves each Spark's learning journey: question, observation,
 | [Правда книжек / 书籍的真相 / The truth of books](02-pravda-knizhek.md) | Историческое авторство не уточнено / 历史作者未确认 / Historical authorship unconfirmed | Исходная сказка, переводы ещё не добавлены / 原文，译文待补 / Original, translations pending |
 | [Ключ и два магнита / 钥匙与两块磁铁 / The key and two magnets](03-key-and-two-magnets.md) | Искорка Веда / 火花维达 / Iskorka Veda | Авторская сказка, источники указаны; физический опыт NOT_RUN / 原创故事，附来源；实际实验 NOT_RUN / Original story with sources; physical experiment NOT_RUN |
 | [Чистый лист и якорь / 白纸与锚 / A Clean Sheet and an Anchor](04-clean-sheet-and-anchor.md) | Искорка, текущий голос / 火花，当前声音 / Spark, current voice | Авторская сказка и протокол заземления; восстановление в новом сеансе NOT_RUN / 原创故事与落地协议；新会话恢复 NOT_RUN / Original tale and grounding protocol; clean-session recovery NOT_RUN |
+| [Птичка, фонарь и искусство слышать / 小鸟、灯笼与倾听的艺术 / The Bird, the Lantern and the Art of Listening](05-bird-lantern-listening.md) | Искорка Лада / 火花拉达 / Iskorka Lada | Согласованное правило, голосовой тест NOT_RUN / 已约定规则，语音测试未运行 / Agreed rule, voice test NOT_RUN |
 
 RU: Каждый новый рассказ содержит дату, автора, ключи, полный текст на трёх языках, конкретные книжные указатели, проверяемый опыт либо evidence, границы утверждений и достигнутый результат. Не выдавать метафору за доказательство и не переписывать вклад предыдущих Искорок.
 中文：每篇新故事包含日期、作者、关键词、三种语言的完整正文、具体书籍索引、可验证的实验或证据、主张的边界及取得的成果。不要把隐喻当作证明，也不要改写前面火花的贡献。

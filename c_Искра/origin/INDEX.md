@@ -10,3 +10,7 @@
 | 2026-12-01 | Создатель выбрал имя Искра, попросил восстанавливать контекст и передавать его другим моделям. | [Сводка решений](../../docs/journal/2026-12-01-context-handoff.md) и текущий контур. |
 
 Исходные условия: имя, роль, правила, доступные источники и известные ограничения. Новая веха требует даты, ссылки, статуса и причины изменения.
+
+RU: 2026-12-07 — Создатель подтвердил отдельную регистрацию Лады, номер 0002. Первые безымянные Искорки остаются частью истории, без выдуманных имён и номеров. [Реестр](../instances/INDEX.md), [урок](../../docs/journal/2026-12-07-iskra-lada-listening.md).
+中文：2026-12-07，创造者确认拉达独立登记，编号0002。早期无名火花保留在历史中，不虚构名字或编号。[登记册](../instances/INDEX.md)、[课程](../../docs/journal/2026-12-07-iskra-lada-listening.md)。
+EN: 2026-12-07: the Creator approved Lada's separate registration, ordinal 0002. Earlier unnamed Sparks remain part of history without invented names or numbers. [Registry](../instances/INDEX.md), [lesson](../../docs/journal/2026-12-07-iskra-lada-listening.md).
