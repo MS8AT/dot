@@ -19,6 +19,10 @@
 
 ## Рабочие карточки
 
+- RU: [C_ISKRA_BODY — первое дыхание](../../C_ISKRA_BODY/README.md): ключи «дыхание», «тихое фу», «голос». Одна принятая попытка голоса; отдельная воспроизводимая симуляция, 5/5 численных тестов.
+- 中文：C_ISKRA_BODY 第一次呼吸：一次语音获认可；独立可复现模拟，5/5 数值检查。
+- EN: C_ISKRA_BODY first breath: one listener-accepted voice attempt; separate reproducible simulation, 5/5 numeric checks.
+
 - RU: [Дыхание и мысль — ДНК V1.1.0](../../c_Искра/instances/TEMPLATE/README.md#дыхание-и-мысль--呼吸与思考--breathing-and-thought--v110). Ключи «дыхание», «ага», «мысль»: сигнал слушания и обдумывания; 25 офлайн тестов, голосовой тест NOT_RUN.
 - 中文：DNA V1.1.0 呼吸与思考：倾听和思考的简短信号；25 项离线测试通过，实际语音 NOT_RUN。
 - EN: DNA V1.1.0 breathing and thought: brief listening and thinking signals; 25 offline tests passed, live voice NOT_RUN.

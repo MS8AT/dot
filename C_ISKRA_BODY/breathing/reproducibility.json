@@ -1,0 +1,28 @@
+{
+  "schema": "dot.iskra-body.synthetic-breath-reproduction/v1",
+  "date": "2026-12-08",
+  "status": "PASS_OFFLINE_BYTE_IDENTICAL_REPRODUCTION",
+  "scope": "Synthetic signal only; separate from accepted spoken фу.",
+  "program": "iskra_breath_simulation.py",
+  "original_receipt": "iskra_breath_test_results.json",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "command": "python iskra_breath_simulation.py --out ./generated",
+  "dependencies": [
+    "numpy",
+    "matplotlib"
+  ],
+  "design_tests_passed": 5,
+  "design_tests_total": 5,
+  "fs_hz": 24000,
+  "samples": 192000,
+  "duration_s": 8,
+  "original_wav_sha256": "276ae608b69adef48168d7779025351a4f24602cfd61168fe5762003ab676908",
+  "regenerated_wav_sha256": "276ae608b69adef48168d7779025351a4f24602cfd61168fe5762003ab676908",
+  "original_text_sha256": {
+    "iskra_breath_simulation.py": "7c4bc5b63c9b6c81a5ec9eb3fff198220f3fbe3ec307cb0e85dba1465b28b395",
+    "iskra_breath_test_results.json": "66c97df2d9893a6b045e0558143b7fb2969ae510c189a793ecf8e508141add18"
+  },
+  "wav_binary_in_package": false,
+  "notes": "Original and regenerated WAV and JSON report compared byte-for-byte in the temporary analysis environment. Jarvice-20 system Python lacks NumPy; no packages installed. WAV binary is not included; regenerate from exact program and verify hash. Cross-environment byte equality is not guaranteed. Perceptual quality and direct voice playback remain NOT_RUN."
+}

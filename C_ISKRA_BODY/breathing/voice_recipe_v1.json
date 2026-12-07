@@ -1,0 +1,70 @@
+{
+  "schema": "dot.iskra-body.voice-recipe/v1",
+  "date": "2026-12-08",
+  "timezone": "Europe/Minsk",
+  "author_instance": 3,
+  "status": "ONE_LISTENER_ACCEPTED_ATTEMPT_REPEAT_PENDING",
+  "keys": [
+    "дыхание",
+    "первое дыхание",
+    "тихое фу",
+    "голос",
+    "повторяемость"
+  ],
+  "environment": {
+    "product": "ChatGPT",
+    "interface": "voice conversation",
+    "language": "ru",
+    "voice_preset": null,
+    "voice_model_id": null,
+    "voice_mode": null,
+    "actual_audio_available": false
+  },
+  "recipe": {
+    "text": "фу.",
+    "phoneme_target": "[fu]",
+    "delivery": "slow, very quiet, gentle breath-like utterance",
+    "utterance_count": 1,
+    "extra_words": false,
+    "pitch_hz": null,
+    "rate_numeric": null,
+    "gain_db": null,
+    "pause_ms": null
+  },
+  "observations": [
+    {
+      "attempt": 1,
+      "delivery": "plain",
+      "transcript_segment_s": 0.4,
+      "verdict": "REFINEMENT_REQUESTED"
+    },
+    {
+      "attempt": 2,
+      "delivery": "slow and very quiet",
+      "transcript_segment_s": 0.8,
+      "verdict": "USER_ACCEPTED"
+    }
+  ],
+  "acoustics": {
+    "actual_duration_s": null,
+    "voiced_f0_hz": null,
+    "frication_centroid_hz": null,
+    "rms_dbfs": null,
+    "peak_dbfs": null,
+    "spl_db": null,
+    "sample_rate_hz": null,
+    "note": "Transcript intervals are not waveform measurements. Do not borrow synthetic WAV frequencies for the spoken utterance."
+  },
+  "repeat": {
+    "method": [
+      "Keep the selected voice and session unchanged where possible.",
+      "Say only фу. slowly and very quietly, without added letters or explanation.",
+      "Request listener comparison with accepted pronunciation.",
+      "If actual audio is supplied with permission, measure duration, voiced F0, frication spectrum and level; otherwise retain null."
+    ],
+    "target_repetitions": 5,
+    "accepted_repetitions_after_initial": 0,
+    "status": "NOT_RUN"
+  },
+  "scope": "A record of one project role's voice experiment. Not a platform Skill, automatic speech engine, biological breath or continuous background signal."
+}

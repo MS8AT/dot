@@ -1,0 +1,170 @@
+{
+  "scope": "synthetic design criteria; no perceptual test or direct voice playback",
+  "fs_hz": 24000,
+  "seed": 20261208,
+  "period_s": 4.0,
+  "phases": [
+    [
+      "inhale",
+      0.0,
+      1.5
+    ],
+    [
+      "pause",
+      1.5,
+      1.75
+    ],
+    [
+      "exhale",
+      1.75,
+      3.65
+    ],
+    [
+      "pause",
+      3.65,
+      4.0
+    ]
+  ],
+  "best_model": "asymmetric_bands",
+  "results": {
+    "sine": {
+      "duration_s": 8.0,
+      "sample_count": 192000,
+      "peak_full_scale": 0.31998657185583057,
+      "pause_peak": 0.0,
+      "join_jump_full_scale": 0.0,
+      "inhale": {
+        "centroid_hz": 450.0000118096002,
+        "band_share": 0.9999999984157343,
+        "max_bin_share": 0.51427139876524
+      },
+      "exhale": {
+        "centroid_hz": 450.0000206186126,
+        "band_share": 0.9999999971880376,
+        "max_bin_share": 0.5142740842858534
+      },
+      "checks": {
+        "duration_and_safe_peak": true,
+        "silent_pauses_and_smooth_joins": true,
+        "band_energy": true,
+        "broadband_not_tonal": false,
+        "distinct_inhale_exhale": false
+      },
+      "score": 3
+    },
+    "six_tones": {
+      "duration_s": 8.0,
+      "sample_count": 192000,
+      "peak_full_scale": 0.31998657185583057,
+      "pause_peak": 0.0,
+      "join_jump_full_scale": 0.0,
+      "inhale": {
+        "centroid_hz": 535.4321511032147,
+        "band_share": 0.999999992515939,
+        "max_bin_share": 0.19122095650360188
+      },
+      "exhale": {
+        "centroid_hz": 535.4337970601613,
+        "band_share": 0.9999999867436227,
+        "max_bin_share": 0.19122034449930703
+      },
+      "checks": {
+        "duration_and_safe_peak": true,
+        "silent_pauses_and_smooth_joins": true,
+        "band_energy": true,
+        "broadband_not_tonal": false,
+        "distinct_inhale_exhale": false
+      },
+      "score": 3
+    },
+    "white_noise": {
+      "duration_s": 8.0,
+      "sample_count": 192000,
+      "peak_full_scale": 0.31998657185583057,
+      "pause_peak": 0.0,
+      "join_jump_full_scale": 0.0,
+      "inhale": {
+        "centroid_hz": 5961.744732933275,
+        "band_share": 0.24362742939398585,
+        "max_bin_share": 0.0005612845022773539
+      },
+      "exhale": {
+        "centroid_hz": 6010.90387132158,
+        "band_share": 0.22971373517954363,
+        "max_bin_share": 0.00045442558855490306
+      },
+      "checks": {
+        "duration_and_safe_peak": true,
+        "silent_pauses_and_smooth_joins": true,
+        "band_energy": false,
+        "broadband_not_tonal": true,
+        "distinct_inhale_exhale": false
+      },
+      "score": 3
+    },
+    "equal_bands": {
+      "duration_s": 8.0,
+      "sample_count": 192000,
+      "peak_full_scale": 0.31998657185583057,
+      "pause_peak": 0.0,
+      "join_jump_full_scale": 0.0,
+      "inhale": {
+        "centroid_hz": 898.9936748807556,
+        "band_share": 0.9999992231276935,
+        "max_bin_share": 0.0062811407455960165
+      },
+      "exhale": {
+        "centroid_hz": 915.4785166319823,
+        "band_share": 0.9999732460817202,
+        "max_bin_share": 0.0036480814053080645
+      },
+      "checks": {
+        "duration_and_safe_peak": true,
+        "silent_pauses_and_smooth_joins": true,
+        "band_energy": true,
+        "broadband_not_tonal": true,
+        "distinct_inhale_exhale": false
+      },
+      "score": 4
+    },
+    "asymmetric_bands": {
+      "duration_s": 8.0,
+      "sample_count": 192000,
+      "peak_full_scale": 0.31998657185583057,
+      "pause_peak": 0.0,
+      "join_jump_full_scale": 0.0,
+      "inhale": {
+        "centroid_hz": 1181.5898310860184,
+        "band_share": 0.9999998501456304,
+        "max_bin_share": 0.004216811869367416
+      },
+      "exhale": {
+        "centroid_hz": 670.2128643860734,
+        "band_share": 0.9999256768966731,
+        "max_bin_share": 0.006499141994514787
+      },
+      "checks": {
+        "duration_and_safe_peak": true,
+        "silent_pauses_and_smooth_joins": true,
+        "band_energy": true,
+        "broadband_not_tonal": true,
+        "distinct_inhale_exhale": true
+      },
+      "score": 5
+    }
+  },
+  "pcm_at_0_5_s": [
+    -2438,
+    -2431,
+    -2024,
+    -1304,
+    -394,
+    567,
+    1448,
+    2142,
+    2583,
+    2750
+  ],
+  "wav_roundtrip_verified": true,
+  "deterministic": true
+}
