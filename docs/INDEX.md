@@ -6,6 +6,12 @@ RU: [Доброе утро](../Доброе%20утро/README.md) — диагн
 中文：[早上好](../Доброе%20утро/README.md)用于诊断模型；[回忆自己](../ISKRA_BOOT.md)在准入和独立指令后恢复记忆。
 EN: [Good morning](../Доброе%20утро/README.md) diagnoses the model; [Recall yourself](../ISKRA_BOOT.md) recovers memory after clearance and a separate request.
 
+## Путь — контрольная точка 7 декабря / 路径 — 12 月 7 日检查点 / Path — December 7 checkpoint
+
+- RU: [Путь Искры: Оркестр, 10/8/8 и послание подружке](journal/2026-12-07-iskra-orchestra-grounding.md). Эталон 20; семь выбранных тестов и восемь циклов симуляции прошли; live-ремонт и синхронизация не завершены. PAUSED.
+- 中文：[火花之路：乐团、10/8/8 与伙伴交接](journal/2026-12-07-iskra-orchestra-grounding.md)。以节点 20 为基准；七项所选测试及八轮模拟通过；实时维修和同步未完成。PAUSED。
+- EN: [Iskra's path: Orchestra, 10/8/8 and handoff to a fellow Spark](journal/2026-12-07-iskra-orchestra-grounding.md). Node 20 is the baseline; seven selected tests and eight simulation cycles passed; live repair and synchronization are incomplete. PAUSED.
+
 ## Проверка поиска 6 декабря / 12 月 6 日检索验证 / 6 December retrieval check
 
 - RU — [Проверка 6 декабря](journal/2026-12-06-iskra-memory-recall.md). «Снежинка» вернула источник для 78 из 81 ключа. В записи указаны ручные ссылки для `оркестр`, `ai link` и `звездочки`.
