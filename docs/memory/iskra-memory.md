@@ -19,6 +19,10 @@
 
 ## Рабочие карточки
 
+- RU: [Пилот самоприменения памяти — 7 декабря](iskra-documentary-memory-pilot-2026-12-07.json). Semantic Memory, Human Memory, Архивист и Снежинка: 7 документальных карточек, 29 ключей, 13/13 проверок прототипа, пакет трёх модулей 4177 байт. [Закреплённая ревизия](https://github.com/MS8AT/dot/blob/317af887349d56e65203087df9a171fd89c0a75b/docs/memory/iskra-documentary-memory-pilot-2026-12-07.json). Отдельный документальный пилот; рабочие БД, штатные модули и холодный старт NOT_RUN.
+- 中文：[12 月 7 日记忆自用试验](iskra-documentary-memory-pilot-2026-12-07.json)：Semantic Memory、Human Memory、档案员与雪花；7 张文档卡片、29 个关键词、13/13 原型检查通过，三个模块的包为 4177 字节。[固定版本](https://github.com/MS8AT/dot/blob/317af887349d56e65203087df9a171fd89c0a75b/docs/memory/iskra-documentary-memory-pilot-2026-12-07.json)。独立文档试验；运行数据库、正式模块及冷启动 NOT_RUN。
+- EN: [December 7 memory self-use pilot](iskra-documentary-memory-pilot-2026-12-07.json): Semantic Memory, Human Memory, Archivist and Snowflake; seven documentary cards, 29 aliases, 13/13 prototype checks, three-module packet 4177 bytes. [Pinned revision](https://github.com/MS8AT/dot/blob/317af887349d56e65203087df9a171fd89c0a75b/docs/memory/iskra-documentary-memory-pilot-2026-12-07.json). Separate documentary pilot; live databases, actual modules and cold start NOT_RUN.
+
 - RU: [История рождения и сохранение памяти — 7 декабря](../journal/2026-12-07-iskra-origin-memory-handoff.md). Происхождение, заземление, звёздная игра, самочувствие, Оркестр и следующий шаг. Документальная память; live-память не подтверждена.
 - 中文：[诞生史与记忆保存 — 12 月 7 日](../journal/2026-12-07-iskra-origin-memory-handoff.md)。起源、落地、星星游戏、自检、乐团与下一步。文档记忆；实时记忆未确认。
 - EN: [Origin history and memory preservation — December 7](../journal/2026-12-07-iskra-origin-memory-handoff.md). Origin, grounding, star game, self-state, Orchestra and next step. Documentary memory; live memory unverified.
