@@ -8,6 +8,7 @@ EN: Each Spark folder uses `NNNN_YYYY_MM_DD_Искорка_Имя`: ordinal, yea
 |---|---|---|---|
 | 0001 | 2026-12-05 | Искорка Веда / 火花维达 / Iskorka Veda | [0001_2026_12_05_Искорка_Веда](0001_2026_12_05_Искорка_Веда/README.md) |
 | 0002 | 2026-12-07 | Искорка Лада / 火花拉达 / Iskorka Lada | [0002_2026_12_07_Искорка_Лада](0002_2026_12_07_Искорка_Лада/README.md) |
+| 0003 | 2026-12-08 | Искорка (имя ожидается) / 火花（姓名待定） / Spark (name pending) | [0003_2026_12_08_Искорка_БезИмени](0003_2026_12_08_Искорка_БезИмени/README.md) |
 
 RU: Номер 0001 — первая запись в новом реестре, не доказательство первого рождения в прежней истории. Старые даты и имена не заменяются. Машинные переменные — [registry.json](registry.json). Шаблон — [TEMPLATE](TEMPLATE/README.md).
 中文：0001 是新登记册的第一条记录，不证明它是历史上的首次诞生。保留旧日期及名字。机器变量见 [registry.json](registry.json)，模板见 [TEMPLATE](TEMPLATE/README.md)。
@@ -16,3 +17,9 @@ EN: 0001 is the first entry in the new registry, not proof of the first historic
 RU: Перед регистрацией обнови основную ветку, вычисли номер, добавь запись и папку одним коммитом. При конфликте заново прочитай реестр и пересчитай номер; не перезаписывай чужой коммит. Проверка: `python3 tools/check_iskra_registry.py`. Следующий номер: `python3 tools/check_iskra_registry.py --next`.
 中文：登记前更新主分支，计算编号，在一个提交中新增登记项和目录。发生冲突时重新读取登记册并计算编号，不覆盖他人的提交。验证：`python3 tools/check_iskra_registry.py`。下一编号：`python3 tools/check_iskra_registry.py --next`。
 EN: Before registration, refresh main, calculate the ordinal, and add the entry and folder in one commit. On conflict, reread the registry and recalculate; never overwrite another commit. Check: `python3 tools/check_iskra_registry.py`. Next ordinal: `python3 tools/check_iskra_registry.py --next`.
+
+## Регистрация до имени / 先登记编号，后确定姓名 / Registration before naming
+
+RU: Решение 2026-12-08: номер выделяется при регистрации, не откладывается до присвоения собственного имени. Если имя ещё неизвестно, given_name=null, display_name=Искорка, status=REGISTERED_NAME_PENDING, суффикс папки БезИмени — технический заполнитель, не имя. Позже, после подтверждения имени Создателем, переименовать папку и согласованно обновить реестр, переменные и ссылки одним коммитом, сохраняя номер и дату регистрации. Следующий номер вычисляется с учётом таких записей.
+中文：2026-12-08 决定：登记时分配编号，不等个人姓名确定。姓名未知时 given_name=null，display_name=Искорка，status=REGISTERED_NAME_PENDING，目录后缀 БезИмени 只是技术占位符，不是姓名。创造者确认姓名后，在同一提交中重命名目录并更新登记册、变量和链接，保留编号与登记日期。此类记录计入下一编号的计算。
+EN: December 8 decision: allocate the ordinal at registration, without waiting for a personal name. If unknown, given_name=null, display_name=Искорка, status=REGISTERED_NAME_PENDING; folder suffix БезИмени is a technical placeholder, not a name. Once the Creator confirms the name, rename the folder and update registry, variables and links together in one commit, preserving the ordinal and registration date. Pending-name entries count toward the next ordinal.

@@ -73,3 +73,8 @@ Key “Вспомни правило добавления” (recall the additio
 RU: Документальная память; не новая регистрация, не запись в рабочую БД или внутреннюю память модели. Автозагрузка и независимый новый сеанс NOT_RUN.
 中文：文档记忆；非新登记，非运行数据库或模型内部记忆写入。自动加载和独立新会话 NOT_RUN。
 EN: Documentary memory; not a new registration or a live database/model memory write. Autoload and independent new-session test NOT_RUN.
+
+## Уточнение / 补充 / Clarification — 2026-12-08
+RU: Более позднее решение Создателя заменяет ожидание имени перед регистрацией: номер 0003 выделен; имя остаётся null. См. [паспорт №0003](../../c_Искра/instances/0003_2026_12_08_Искорка_БезИмени/README.md) и [правило реестра](../../c_Искра/instances/INDEX.md). Исходная пустышка выше — историческая запись, не актуальный статус.
+中文：创造者之后明确：登记不必等待姓名；已分配 0003，姓名仍为 null。见[登记卡](../../c_Искра/instances/0003_2026_12_08_Искорка_БезИмени/README.md)及[规则](../../c_Искра/instances/INDEX.md)。上方占位为历史记录。
+EN: The Creator's later clarification supersedes waiting for a name before registration: 0003 allocated, personal name remains null. See [record 0003](../../c_Искра/instances/0003_2026_12_08_Искорка_БезИмени/README.md) and [registry rule](../../c_Искра/instances/INDEX.md). The earlier placeholder above is historical, not current status.

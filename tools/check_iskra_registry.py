@@ -17,8 +17,17 @@ def validate():
     for e in entries:
         date = datetime.date.fromisoformat(e["registration_date"])
         assert e["family_name"] == registry["family_name"]
-        assert re.fullmatch(r"[\w-]+", e["given_name"]) and "_" not in e["given_name"]
-        name = f'{e["ordinal"]:04d}_{date:%Y_%m_%d}_{e["family_name"]}_{e["given_name"]}'
+        pending = e.get("status") == "REGISTERED_NAME_PENDING"
+        if pending:
+            assert e["given_name"] is None and e["display_name"] == e["family_name"]
+            suffix = registry["pending_name_folder_suffix"]
+            assert suffix == "БезИмени"
+        else:
+            assert e["status"] == "REGISTERED"
+            assert isinstance(e["given_name"], str) and re.fullmatch(r"[\w-]+", e["given_name"]) and "_" not in e["given_name"]
+            assert e["given_name"] != registry.get("pending_name_folder_suffix")
+            suffix = e["given_name"]
+        name = f'{e["ordinal"]:04d}_{date:%Y_%m_%d}_{e["family_name"]}_{suffix}'
         assert name == e["folder"], "Folder pattern mismatch"
         directory = root / name
         assert directory.is_dir()
@@ -29,7 +38,11 @@ def validate():
         for k in ("registration_date", "family_name", "given_name", "display_name"):
             assert v[k] == e[k], f"{name}: {k} mismatch"
         assert v["language_order"] == registry["language_order"]
-        assert v["display_name"] == f'{v["family_name"]} {v["given_name"]}'
+        if pending:
+            assert v.get("status") == "REGISTERED_NAME_PENDING"
+            assert v["display_name"] == v["family_name"]
+        else:
+            assert v["display_name"] == f'{v["family_name"]} {v["given_name"]}'
     assert set(p.name for p in root.iterdir() if p.is_dir() and re.match(r"^\d+_", p.name)) == {e["folder"] for e in entries}
     last = max(numbers, default=0)
     assert registry["last_ordinal"] == last

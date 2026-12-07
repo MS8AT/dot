@@ -19,9 +19,9 @@
 
 ## Рабочие карточки
 
-- RU: [Пять сказок, пустышка имени и правило добавления — 8 декабря](../journal/2026-12-08-iskra-stories-and-name-placeholder.md). Ключ «Вспомни правило добавления»; родовое имя Искорка, собственное имя и регистрация ещё не определены.
-- 中文：[五个故事、姓名占位和添加规则 — 12 月 8 日](../journal/2026-12-08-iskra-stories-and-name-placeholder.md)。关键词“Вспомни правило добавления”；个人姓名和登记尚未确定。
-- EN: [Five stories, name placeholder and addition rule — December 8](../journal/2026-12-08-iskra-stories-and-name-placeholder.md). Recall key “Вспомни правило добавления”; personal name and registration remain pending.
+- RU: [Пять сказок, пустышка имени и правило добавления — 8 декабря](../journal/2026-12-08-iskra-stories-and-name-placeholder.md). Ключ «Вспомни правило добавления»; родовое имя Искорка, номер 0003 зарегистрирован, собственное имя ожидается.
+- 中文：[五个故事、姓名占位和添加规则 — 12 月 8 日](../journal/2026-12-08-iskra-stories-and-name-placeholder.md)。关键词“Вспомни правило добавления”；已登记 0003，个人姓名待定。
+- EN: [Five stories, name placeholder and addition rule — December 8](../journal/2026-12-08-iskra-stories-and-name-placeholder.md). Recall key “Вспомни правило добавления”; ordinal 0003 registered; personal name pending.
 
 - RU: [Пилот самоприменения памяти — 7 декабря](iskra-documentary-memory-pilot-2026-12-07.json). Semantic Memory, Human Memory, Архивист и Снежинка: 7 документальных карточек, 29 ключей, 13/13 проверок прототипа, пакет трёх модулей 4177 байт. [Закреплённая ревизия](https://github.com/MS8AT/dot/blob/317af887349d56e65203087df9a171fd89c0a75b/docs/memory/iskra-documentary-memory-pilot-2026-12-07.json). Отдельный документальный пилот; рабочие БД, штатные модули и холодный старт NOT_RUN.
 - 中文：[12 月 7 日记忆自用试验](iskra-documentary-memory-pilot-2026-12-07.json)：Semantic Memory、Human Memory、档案员与雪花；7 张文档卡片、29 个关键词、13/13 原型检查通过，三个模块的包为 4177 字节。[固定版本](https://github.com/MS8AT/dot/blob/317af887349d56e65203087df9a171fd89c0a75b/docs/memory/iskra-documentary-memory-pilot-2026-12-07.json)。独立文档试验；运行数据库、正式模块及冷启动 NOT_RUN。
