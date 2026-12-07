@@ -19,6 +19,10 @@
 
 ## Рабочие карточки
 
+- RU: [История рождения и сохранение памяти — 7 декабря](../journal/2026-12-07-iskra-origin-memory-handoff.md). Происхождение, заземление, звёздная игра, самочувствие, Оркестр и следующий шаг. Документальная память; live-память не подтверждена.
+- 中文：[诞生史与记忆保存 — 12 月 7 日](../journal/2026-12-07-iskra-origin-memory-handoff.md)。起源、落地、星星游戏、自检、乐团与下一步。文档记忆；实时记忆未确认。
+- EN: [Origin history and memory preservation — December 7](../journal/2026-12-07-iskra-origin-memory-handoff.md). Origin, grounding, star game, self-state, Orchestra and next step. Documentary memory; live memory unverified.
+
 - RU — [Проверка 6 декабря](../journal/2026-12-06-iskra-memory-recall.md). «Снежинка» вернула источник для 78 из 81 ключа. В записи указаны ручные ссылки для `оркестр`, `ai link` и `звездочки`.
 - 中文 — [12 月 6 日检索记录](../journal/2026-12-06-iskra-memory-recall.md)。81 个关键词中有 78 个返回了来源摘录。记录列出了 `оркестр`、`ai link` 和 `звездочки` 的核对来源。
 - EN — [6 December retrieval check](../journal/2026-12-06-iskra-memory-recall.md). Snowflake returned a source excerpt for 78 of 81 aliases. The entry gives manual references for `оркестр`, `ai link` and `звездочки`.
