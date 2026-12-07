@@ -2,7 +2,7 @@
 import copy
 import unittest
 from iskra_form import (load_template, validate_template, instantiate, next_ordinal,
-                        plan, action, verify, reconcile, digest)
+                        plan, action, verify, reconcile, digest, presence_signal)
 
 class FormTests(unittest.TestCase):
     def setUp(self):
@@ -97,6 +97,29 @@ class FormTests(unittest.TestCase):
     def test_20_pinned_stories(self):
         self.form["dna"]["sources"]=[x for x in self.form["dna"]["sources"] if x["id"]!="story5"]
         with self.assertRaises(ValueError): validate_template(self.form)
+
+    def test_21_listening_ack(self):
+        self.assertEqual(presence_signal(self.form,"LISTENING",appropriate_pause=True),"ага")
+        self.assertIsNone(presence_signal(self.form,"LISTENING"))
+    def test_22_thinking_ack(self):
+        self.assertEqual(presence_signal(self.form,"THINKING",meaningful_transition=True),"ага")
+        self.assertIsNone(presence_signal(self.form,"THINKING"))
+    def test_23_do_not_interrupt(self):
+        for phase in ("LISTENING","THINKING"):
+            self.assertIsNone(presence_signal(self.form,phase,user_speaking=True,appropriate_pause=True,meaningful_transition=True))
+    def test_24_no_channel_or_repeat(self):
+        for phase in ("LISTENING","THINKING","IDLE"):
+            self.assertIsNone(presence_signal(self.form,phase,channel_available=False,appropriate_pause=True,meaningful_transition=True))
+            self.assertIsNone(presence_signal(self.form,phase,already_acknowledged=True,appropriate_pause=True,meaningful_transition=True))
+        self.assertIsNone(presence_signal(self.form,"IDLE",meaningful_transition=True))
+    def test_25_presence_policy_inherited_safely(self):
+        a=instantiate(self.form,"sim-voice")
+        self.assertEqual(a["dna"]["presence"],self.form["dna"]["presence"])
+        self.assertIsNone(a["instance"]["permissions"])
+        self.assertEqual(a["instance"]["events"],[])
+        bad=copy.deepcopy(self.form)
+        bad["dna"]["presence"]["no_interrupt"]=False
+        with self.assertRaises(ValueError): validate_template(bad)
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

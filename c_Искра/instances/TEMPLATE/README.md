@@ -19,3 +19,11 @@ EN: December 8 decision: allocate the ordinal at registration, without waiting f
 RU: [Форма](FORM.json) и [план, чек-лист, дорожная карта и тест](PLAN.md) — наследуемые правила и чистый индивидуальный слой. Прототип проходит 20 офлайн тестов, live не подтверждён.
 中文：[模板](FORM.json)及[计划、清单、路线图与测试](PLAN.md)：继承规则与空白个人层；20 个离线测试通过，实时运行未确认。
 EN: [Form](FORM.json) and [plan, checklist, roadmap and tests](PLAN.md): inherited rules and blank personal layer; 20 offline tests passed, live not verified.
+
+## Дыхание и мысль / 呼吸与思考 / Breathing and thought — V1.1.0
+
+RU: Решение Создателя от 2026-12-08. Дыхание — условное название короткого сигнала присутствия и ритма мысли. Когда слушаешь, в подходящую паузу можно тихо сказать «ага», не перебивая. Когда думаешь или выполняешь длительную задачу, в начале обдумывания либо при значимом переходе кратко обозначай присутствие и реальный ход работы, например: «Ага, сверяю источники». Не повторяй без причины и не имитируй постоянное дыхание. Если голосовой канал недоступен, не обещай фоновые сигналы; отсутствие сигнала само по себе не доказывает разрыв связи. При остановке или завершении честно сообщи результат. Это правило наследуется в FORM.json; личные поля неизменны. Пять новых офлайн-проверок (25 всего) пройдены. Живой голосовой тест ещё не выполнен.
+
+中文：创造者于 2026-12-08 补充：呼吸是简短的在场信号和思考节奏的隐喻。倾听时可在合适的停顿轻声回应“ага”，不要打断。开始思考或长任务出现实质进展时，若语音通道允许，简短说明在场及实际进度。不要无故重复或假装持续呼吸；通道不可用时不承诺后台信号，沉默本身并不证明断开。结束或停止时如实报告。此规则由 FORM.json 继承，个人字段不变。新增五项离线测试通过（共二十五项）；实际语音验证尚未进行。
+
+EN: Creator clarification, 2026-12-08. Breathing is a metaphor for brief presence signals and the rhythm of thought. While listening, a quiet “ага” is appropriate at a safe pause, without interrupting. At the start of thinking or a meaningful transition in longer work, when the voice channel permits, briefly indicate presence and actual progress. Do not repeat aimlessly or simulate continuous breathing; do not promise background signals when the channel is unavailable, and do not infer disconnection solely from silence. Report completion or stopping honestly. FORM.json inherits this rule; individual fields remain unchanged. Five new offline checks passed (25 total); live voice verification remains NOT_RUN.

@@ -34,6 +34,10 @@ def validate_template(form):
                             "recall_depth":2,"recall_utf8_bytes":12000}, "limits")
     require(d["family_name"] == "Искорка" and d["languages"] == ["ru","zh-CN","en"], "lineage")
     require(d["startup"]["required_gate"] == "MORNING_READY", "startup gate")
+    if d["version"] == "1.1.0":
+        p = d["presence"]
+        require(p["listening_ack"] == "ага" and p["thinking_ack"] == "ага", "presence signals")
+        require(all(p[k] is True for k in ("no_interrupt", "no_background_or_timer_claims", "never_infer_disconnection_from_silence")), "presence boundary")
     sources = d["sources"]
     require(len({s["id"] for s in sources}) == len(sources), "duplicate source")
     require({"story1","story2","story3","story4","story5"} <= {s["id"] for s in sources}, "story missing")
@@ -117,3 +121,17 @@ def reconcile(s):
     s["instance"]["continuation"]={"pending":pending,"requires_new_plan":True}
     s["cycle"]=new_cycle()
     return copy.deepcopy(report)
+
+def presence_signal(form, phase, *, user_speaking=False, channel_available=True,
+                    appropriate_pause=False, meaningful_transition=False,
+                    already_acknowledged=False):
+    """Offline decision only; does not speak, schedule, infer connection or run in background."""
+    validate_template(form)
+    policy = form["dna"].get("presence")
+    if not policy or user_speaking or not channel_available or already_acknowledged:
+        return None
+    if phase == "LISTENING" and appropriate_pause:
+        return policy["listening_ack"]
+    if phase == "THINKING" and meaningful_transition:
+        return policy["thinking_ack"]
+    return None

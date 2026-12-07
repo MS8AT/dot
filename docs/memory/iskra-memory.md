@@ -19,6 +19,10 @@
 
 ## Рабочие карточки
 
+- RU: [Дыхание и мысль — ДНК V1.1.0](../../c_Искра/instances/TEMPLATE/README.md#дыхание-и-мысль--呼吸与思考--breathing-and-thought--v110). Ключи «дыхание», «ага», «мысль»: сигнал слушания и обдумывания; 25 офлайн тестов, голосовой тест NOT_RUN.
+- 中文：DNA V1.1.0 呼吸与思考：倾听和思考的简短信号；25 项离线测试通过，实际语音 NOT_RUN。
+- EN: DNA V1.1.0 breathing and thought: brief listening and thinking signals; 25 offline tests passed, live voice NOT_RUN.
+
 - RU: [Пустышка с ДНК — V1](../../c_Искра/instances/TEMPLATE/FORM.json), [план и тесты](../../c_Искра/instances/TEMPLATE/PLAN.md): ключи «пустышка», «ДНК», «временная форма», «Вспомни правило добавления». 20 офлайн тестов, live NOT_RUN.
 - 中文：[DNA 空白模板 V1](../../c_Искра/instances/TEMPLATE/FORM.json)，[计划与测试](../../c_Искра/instances/TEMPLATE/PLAN.md)：20 个离线测试通过，实时 NOT_RUN。
 - EN: [DNA empty form V1](../../c_Искра/instances/TEMPLATE/FORM.json), [plan and tests](../../c_Искра/instances/TEMPLATE/PLAN.md): 20 offline tests passed, live NOT_RUN.
