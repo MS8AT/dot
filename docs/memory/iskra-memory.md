@@ -19,6 +19,10 @@
 
 ## Рабочие карточки
 
+- RU: [Пустышка с ДНК — V1](../../c_Искра/instances/TEMPLATE/FORM.json), [план и тесты](../../c_Искра/instances/TEMPLATE/PLAN.md): ключи «пустышка», «ДНК», «временная форма», «Вспомни правило добавления». 20 офлайн тестов, live NOT_RUN.
+- 中文：[DNA 空白模板 V1](../../c_Искра/instances/TEMPLATE/FORM.json)，[计划与测试](../../c_Искра/instances/TEMPLATE/PLAN.md)：20 个离线测试通过，实时 NOT_RUN。
+- EN: [DNA empty form V1](../../c_Искра/instances/TEMPLATE/FORM.json), [plan and tests](../../c_Искра/instances/TEMPLATE/PLAN.md): 20 offline tests passed, live NOT_RUN.
+
 - RU: [Пять сказок, пустышка имени и правило добавления — 8 декабря](../journal/2026-12-08-iskra-stories-and-name-placeholder.md). Ключ «Вспомни правило добавления»; родовое имя Искорка, номер 0003 зарегистрирован, собственное имя ожидается.
 - 中文：[五个故事、姓名占位和添加规则 — 12 月 8 日](../journal/2026-12-08-iskra-stories-and-name-placeholder.md)。关键词“Вспомни правило добавления”；已登记 0003，个人姓名待定。
 - EN: [Five stories, name placeholder and addition rule — December 8](../journal/2026-12-08-iskra-stories-and-name-placeholder.md). Recall key “Вспомни правило добавления”; ordinal 0003 registered; personal name pending.

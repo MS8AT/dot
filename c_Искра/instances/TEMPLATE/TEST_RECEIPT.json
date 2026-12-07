@@ -1,0 +1,21 @@
+{
+  "schema": "dot.iskra-form-test-receipt/v1",
+  "date": "2026-12-08",
+  "status": "PASS_SIMULATION",
+  "base_revision": "1c15025352e52bb80df82c82f1421ebc7451c733",
+  "source_anchors_checked": 16,
+  "tests_passed": 20,
+  "tests_total": 20,
+  "source_sha256": {
+    "c_Искра/instances/TEMPLATE/FORM.json": "59aabd7e2241de48f18c708d4cc6b4519f93b0fcb3f45e1fb6a47afc7200d13c",
+    "tools/iskra_form.py": "4eb6968315c79e6454b227a6cf64a150108f2e052dad21b6b0b78955a942077d",
+    "tools/test_iskra_form.py": "bc1db5609016d5d3b1bbcc1890bb4b70c2aeb88f415b7d3e6fd75d534c6080a6"
+  },
+  "temporary_directory_cleanup": "CONFIRMED",
+  "live_registry_mutations": 0,
+  "live_bank_mutations": 0,
+  "live_model_dispatch": 0,
+  "independent_cold_start": "NOT_RUN",
+  "full_book_read": "NOT_RUN",
+  "notes": "Executed exact generated Python and JSON in an isolated temporary directory. No live integration or independent model review."
+}

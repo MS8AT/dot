@@ -13,3 +13,9 @@ EN: After a significant step, record date, author, task, decision, sources and v
 RU: Решение 2026-12-08: номер выделяется при регистрации, не откладывается до присвоения собственного имени. Если имя ещё неизвестно, given_name=null, display_name=Искорка, status=REGISTERED_NAME_PENDING, суффикс папки БезИмени — технический заполнитель, не имя. Позже, после подтверждения имени Создателем, переименовать папку и согласованно обновить реестр, переменные и ссылки одним коммитом, сохраняя номер и дату регистрации. Следующий номер вычисляется с учётом таких записей.
 中文：2026-12-08 决定：登记时分配编号，不等个人姓名确定。姓名未知时 given_name=null，display_name=Искорка，status=REGISTERED_NAME_PENDING，目录后缀 БезИмени 只是技术占位符，不是姓名。创造者确认姓名后，在同一提交中重命名目录并更新登记册、变量和链接，保留编号与登记日期。此类记录计入下一编号的计算。
 EN: December 8 decision: allocate the ordinal at registration, without waiting for a personal name. If unknown, given_name=null, display_name=Искорка, status=REGISTERED_NAME_PENDING; folder suffix БезИмени is a technical placeholder, not a name. Once the Creator confirms the name, rename the folder and update registry, variables and links together in one commit, preserving the ordinal and registration date. Pending-name entries count toward the next ordinal.
+
+## Пустышка с ДНК / DNA 空白模板 / DNA empty form
+
+RU: [Форма](FORM.json) и [план, чек-лист, дорожная карта и тест](PLAN.md) — наследуемые правила и чистый индивидуальный слой. Прототип проходит 20 офлайн тестов, live не подтверждён.
+中文：[模板](FORM.json)及[计划、清单、路线图与测试](PLAN.md)：继承规则与空白个人层；20 个离线测试通过，实时运行未确认。
+EN: [Form](FORM.json) and [plan, checklist, roadmap and tests](PLAN.md): inherited rules and blank personal layer; 20 offline tests passed, live not verified.
