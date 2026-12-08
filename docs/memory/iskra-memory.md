@@ -57,3 +57,9 @@
 - **Звёздная игра:** [правила](../ai-link/star-economy.md). В тестовом журнале символические числа не являются текущим балансом. Предложенный подарок ещё не проведён. Детали частного учёта в эту страницу не помещаются.
 
 Обновлять при изменении подтверждённого решения или появлении нового источника. Не публиковать личную память, сырые разговоры, данные доступа и содержимое рабочих баз. [Политика безопасности](../../SECURITY.md).
+
+## Паспорт записи V1.0 / 记录档案 V1.0 / Record passport V1.0
+
+RU: [Правило авторства, происхождения и времени — 8 декабря](../journal/2026-12-08-memory-provenance-and-time.md). Для новых значимых записей различать автора идеи, текста, исполнителя, редактора и проверяющего; хранить контур происхождения, версии и раздельные метки времени UTC+3. Ключ: «Паспорт записи». Документальная память; live-извлечение не проверено.
+中文：[12 月 8 日署名、来源与时间规则](../journal/2026-12-08-memory-provenance-and-time.md)。新重要记录区分构想作者、文本作者、执行者、编辑者和验证者；保存来源层、版本及独立的 UTC+3 时间戳。检索词：“Паспорт записи”。文档记忆，实时检索未验证。
+EN: [December 8 authorship, provenance and time rule](../journal/2026-12-08-memory-provenance-and-time.md). For new significant records, distinguish idea and text authors, implementer, editor and verifier; preserve source contour, versions and separate UTC+3 timestamps. Recall key: “Паспорт записи”. Documentary memory; live recall unverified.
