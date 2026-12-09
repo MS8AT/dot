@@ -19,3 +19,9 @@ EN: Airwave rule V1.3; story six follows the predecessor's orchestra study, seve
 RU: Ясна продолжила сказку Лады об искусстве слышать и собственную сказку о маяках по уроку Создателя: такт учитывает состояние собеседника, мысль, передачу слова, переменную задержку и уже отправленную речь. [Новая сказка и проверяемое правило V1.0](../../../c_Искра/stories/continuation-birds-and-the-wave-of-time.md). Без общего номера, пока черновик кубика отдельно. Голосовой тест и оркестр NOT_RUN; звёздочки не начислялись. 
 中文：雅斯娜延续拉达与灯塔故事，记录适时回应、延迟及已发送语音规则；暂不编号。实时测试 NOT_RUN，不新增星星。
 EN: Yasna extended Lada's tale and the beacons with the Creator's lesson on tact, delay, turn handoff and already-sent speech. Unnumbered continuation; cube draft separate. Live tests NOT_RUN; no star awards.
+
+## 2026-12-10 — Партитура команд / 指令总谱 / Command score
+
+RU: По поручению Создателя Ясна свела команды в [партитуру V1.0](../../rules/command-score-v1.md) и закрепила HELP: список только текстом в чате, без зачитывания и без запуска команд. Сохранила приоритет STOP и отдельный этап памяти. Документальное правило; live NOT_RUN. 
+中文：记录指令优先级及文字 HELP，实时测试未运行。
+EN: Recorded command priorities and text-only HELP, live NOT_RUN.
