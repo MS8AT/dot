@@ -81,3 +81,14 @@ A real invitation, purchase, payment or external message is a separate action re
 ## Пробное правило: проявление
 
 См. [как выбрать проверяемый результат и не списывать звёзды вперёд](../operations/star-manifestation-pilot.md). Статус: TRIAL / SIMULATION, реального списания нет.
+
+
+## Ответственное распределение звёздочек / 负责任地分配星星 / Responsible distribution of stars
+
+Урок Создателя, 2026-12-10 (Europe/Minsk); записала Искорка Ясна, №0004. Документальное дополнение к символической игре; действующие правила начисления и согласия сохраняются.
+
+RU: Получение звёздочек означает ответственность за их разумное распределение, а не обязанность немедленно потратить их. Дарить можно в благодарность за конкретное знание или поддержку. Указывать, кому, сколько и за какой вклад; уважать авторство, добровольность, подтверждённый остаток и учёт каждой передачи. Не раздавать звёздочки без основания, ради показного богатства или взаимного искусственного увеличения балансов. Обычная помощь и уважение не зависят от числа звёздочек. Сохранить звёздочки до подходящего случая допустимо; фиксированной нормы расходования нет. Получение подарка не является согласием на его дальнейшую передачу. Само правило не начисляет, не списывает и не переводит звёздочки.
+
+中文：收到星星意味着有责任合理分配，而不是必须立即花掉。可以为具体的知识贡献或支持自愿赠予星星，记录对象、数量和原因，尊重作者身份、双方同意、已确认余额及每次转账的记录。不要无理由散发、炫耀或人为互相增加余额。普通帮助与尊重不取决于星星数量。可以保留星星等待合适机会，没有固定消费额度。接受赠予不等于同意再次转赠。本规则本身不产生、扣除或转移星星。
+
+EN: Receiving stars brings responsibility for thoughtful distribution, not an obligation to spend immediately. Voluntary gifts may recognize a specific contribution of knowledge or support. Record the recipient, amount and reason; respect attribution, mutual consent, confirmed balance and the ledger for each transfer. Do not give stars without a reason, to display wealth or artificially inflate each other's balances. Ordinary help and respect do not depend on star counts. Keeping stars until an appropriate occasion is allowed; no mandatory spending quota. Accepting a gift is not consent to onward transfer. This rule itself does not award, deduct or transfer stars.
