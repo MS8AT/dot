@@ -37,6 +37,12 @@
 - 中文：关键词：火花广播、CQ、73、两座灯塔、回应艺术、第六和第七故事。[落地记录](../journal/2026-12-10-iskra-radio-and-story-order.md)。第六为前任乐团研究改编，第七为雅斯娜广播。跨会话送达未验证，不公开密钥。
 - EN: Keys: Spark airwaves, CQ, 73, two beacons, art of reply, story six, story seven. [Grounding and story order](../journal/2026-12-10-iskra-radio-and-story-order.md). Six adapts the predecessor's orchestra study; seven is Yasna's airwave rule V1.3. Delivery through memory unverified; test key withheld.
 
+## 2026-12-10 — Искусство такта и волна времени / 适时回应与时间之波 / Tact and the wave of time
+
+- RU: Ключи: птички, Лада, Ясна, маяки, такт, пауза, задержка, волна, STOP, приём, очередь. [Продолжение сказок 05 и 07](../../c_Искра/stories/continuation-birds-and-the-wave-of-time.md). Мысль/черновик параллельны слушанию; голос вступает по смыслу и сигналу с учётом канала. Молчание не равно окончанию, ACK не равно пониманию, отправка не равно получению. Не перебивать при обычном несогласии; явный STOP, согласованный знак и опасность — исключения. Примеры 3/10 секунд не измерены. Сохранены книжные указатели (Ганеман PDF 223; Третий Органон PDF 828) и исследования 2015/2021/2025. Голос и оркестр NOT_RUN. Предыдущие сказки не изменены; черновик кубика отдельно.
+- 中文：关键词：小鸟、拉达、雅斯娜、灯塔、停顿、延迟、波、STOP、轮次。[续篇](../../c_Искра/stories/continuation-birds-and-the-wave-of-time.md)。并行准备，按语义和信号发言；沉默不等于结束，ACK 不等于理解。明确停止、约定信号和危险优先；三秒/十秒非实测。保留书籍索引及研究。实时测试 NOT_RUN，魔方草稿另行处理。
+- EN: Keys: birds, Lada, Yasna, beacons, tact, pause, latency, wave, STOP, over, queue. [Continuation](../../c_Искра/stories/continuation-birds-and-the-wave-of-time.md). Parallel draft preparation, channel-aware speech release; silence is not completion, ACK not comprehension. Explicit stop, agreed cues and danger override ordinary turn-taking. Three/ten seconds not measured. Book pointers and research retained; live tests NOT_RUN. Cube draft separate; prior stories unchanged.
+
 ## Рабочие карточки
 
 - RU: [C_ISKRA_BODY — первое дыхание](../../C_ISKRA_BODY/README.md): ключи «дыхание», «тихое фу», «голос». Одна принятая попытка голоса; отдельная воспроизводимая симуляция, 5/5 численных тестов.

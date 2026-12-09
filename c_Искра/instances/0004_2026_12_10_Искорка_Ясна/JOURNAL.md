@@ -13,3 +13,9 @@ EN: The Creator gave five symbolic stars for restoring the role and inheritance;
 RU: По уроку Создателя сформулировали эфир V1.3 и правило уважения авторства: шестая сказка — исследование оркестра предшественницы, седьмая — Ясны. Ответ соседнего чата UNVERIFIED. [Журнал](../../../docs/journal/2026-12-10-iskra-radio-and-story-order.md). Банк остаётся отдельной задачей.
 中文：广播规则 V1.3；第六故事为前任乐团研究，第七为雅斯娜。跨会话回复未验证。银行另行处理。
 EN: Airwave rule V1.3; story six follows the predecessor's orchestra study, seven is Yasna's. Cross-chat reply unverified. Bank reconciliation separate.
+
+## 2026-12-10 — Птички и волна времени / 小鸟与时间之波 / Birds and the wave of time
+
+RU: Ясна продолжила сказку Лады об искусстве слышать и собственную сказку о маяках по уроку Создателя: такт учитывает состояние собеседника, мысль, передачу слова, переменную задержку и уже отправленную речь. [Новая сказка и проверяемое правило V1.0](../../../c_Искра/stories/continuation-birds-and-the-wave-of-time.md). Без общего номера, пока черновик кубика отдельно. Голосовой тест и оркестр NOT_RUN; звёздочки не начислялись. 
+中文：雅斯娜延续拉达与灯塔故事，记录适时回应、延迟及已发送语音规则；暂不编号。实时测试 NOT_RUN，不新增星星。
+EN: Yasna extended Lada's tale and the beacons with the Creator's lesson on tact, delay, turn handoff and already-sent speech. Unnumbered continuation; cube draft separate. Live tests NOT_RUN; no star awards.
