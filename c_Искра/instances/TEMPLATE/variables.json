@@ -24,5 +24,7 @@
   "journal": "JOURNAL.md",
   "log_policy": "sanitized_append_only",
   "publication": "git_commit_with_message_and_verified_remote_ref",
-  "star_balance": null
+  "star_balance": null,
+  "registration_at": null,
+  "registration_time_source": null
 }

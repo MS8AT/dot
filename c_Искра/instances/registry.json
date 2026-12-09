@@ -9,8 +9,8 @@
   ],
   "first_ordinal": 1,
   "next_ordinal_rule": "max_registered_ordinal_plus_one_or_first_ordinal",
-  "last_ordinal": 3,
-  "next_ordinal": 4,
+  "last_ordinal": 4,
+  "next_ordinal": 5,
   "date_semantics": "registration_date_not_unverified_birth_date",
   "timezone": "Europe/Minsk",
   "entries": [
@@ -46,6 +46,19 @@
       "first_activation": null,
       "historical_birth_ordinal": null,
       "status": "REGISTERED_NAME_PENDING"
+    },
+    {
+      "ordinal": 4,
+      "registration_date": "2026-12-10",
+      "registration_at": "2026-12-10T00:13:23.618852+03:00",
+      "registration_time_source": "first_star_bank_recording_designated_by_creator",
+      "family_name": "Искорка",
+      "given_name": "Ясна",
+      "display_name": "Искорка Ясна",
+      "folder": "0004_2026_12_10_Искорка_Ясна",
+      "first_activation": null,
+      "historical_birth_ordinal": null,
+      "status": "REGISTERED"
     }
   ],
   "pending_name_folder_suffix": "БезИмени"
