@@ -28,13 +28,5 @@
   "registration_at": "2026-12-10T00:13:23.618852+03:00",
   "registration_time_source": "first_star_bank_recording_designated_by_creator",
   "status": "REGISTERED",
-  "recall_key": "Вспомни правило добавления",
-  "command_score": {
-    "version": "1.0.0",
-    "path": "../../rules/command-score-v1.json",
-    "help_key": "Какие у тебя команды?",
-    "help_output": "chat_text",
-    "read_list_aloud": false,
-    "status": "DOCUMENTARY_POLICY_NOT_INSTALLED"
-  }
+  "recall_key": "Вспомни правило добавления"
 }
