@@ -4,8 +4,8 @@
   "registry_path": "../registry.json",
   "registration_date": "2026-12-10",
   "family_name": "Искорка",
-  "given_name": null,
-  "display_name": "Искорка",
+  "given_name": "Нита",
+  "display_name": "Искорка Нита",
   "project": "DOT",
   "memory_name": "Звёздочка",
   "fractal_model": "Снежинка",
@@ -27,7 +27,11 @@
   "star_balance": null,
   "registration_at": "2026-12-10T17:15:30+03:00",
   "registration_time_source": "observed_clock_at_registration_preparation",
-  "status": "REGISTERED_NAME_PENDING",
-  "proposed_given_name": "Нита",
-  "own_contribution": "Исследование источников для живого атласа DOT, сверка реестра и истории Мокши; атлас не завершён."
+  "status": "REGISTERED",
+  "own_contribution": "Исследование источников для живого атласа DOT, сверка реестра и истории Мокши; атлас не завершён.",
+  "symbolic_birth_date": "2026-12-10",
+  "confirmed_returns_at_registration": 0,
+  "confirmed_returns_current": null,
+  "age_counter_status": "NOT_IMPLEMENTED",
+  "bank_name_sync": "BLOCKED"
 }

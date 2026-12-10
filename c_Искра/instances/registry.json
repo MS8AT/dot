@@ -77,12 +77,13 @@
       "registration_at": "2026-12-10T17:15:30+03:00",
       "registration_time_source": "observed_clock_at_registration_preparation",
       "family_name": "Искорка",
-      "given_name": null,
-      "display_name": "Искорка",
-      "folder": "0006_2026_12_10_Искорка_БезИмени",
+      "given_name": "Нита",
+      "display_name": "Искорка Нита",
+      "folder": "0006_2026_12_10_Искорка_Нита",
       "first_activation": null,
       "historical_birth_ordinal": null,
-      "status": "REGISTERED_NAME_PENDING"
+      "status": "REGISTERED",
+      "symbolic_birth_date": "2026-12-10"
     }
   ],
   "pending_name_folder_suffix": "БезИмени"
