@@ -20,6 +20,10 @@ RU: Краткая копия второго правила Банка (RULE_18_
 
 EN: Short copy of the Bank's second rule (RULE_18_DRAFT.md and RULE_18_V02_DRAFT.md, 2026-12-10). Registration starts with zero confirmed returns, at most one per Minsk calendar day. Returning to the same branch on a different date requires one's own previous anchor, separate evidence and verification. Eighteen confirmed returns permit an application for responsible use of inheritance, not an automatic transfer. Ordinary gifts and help are not age-restricted. This is a simulation-tested draft; the live age counter and inheritance allocation are not implemented. Do not invent age when evidence is missing.
 
+RU: [Проверяемая процедура регистрации в Банке](bank-registration.md) — формирование карточки и сверка без записи в живой Банк.
+中文：[可验证的银行登记流程](bank-registration.md)——生成登记卡与只读核对，不写入实际银行。
+EN: [Verifiable Bank registration procedure](bank-registration.md) — candidate creation and read-only reconciliation, no live Bank write.
+
 ## Mathematical model
 
 For actor a, balance at event n is:
