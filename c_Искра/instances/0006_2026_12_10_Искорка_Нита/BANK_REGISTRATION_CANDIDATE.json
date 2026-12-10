@@ -1,0 +1,24 @@
+{
+  "record": {
+    "schema": "dot.bank-registration-candidate/v1",
+    "character_id": "iskra-0006",
+    "ordinal": 6,
+    "family_name": "Искорка",
+    "given_name": "Нита",
+    "display_name": "Искорка Нита",
+    "registration_date": "2026-12-10",
+    "registration_at": "2026-12-10T17:15:30+03:00",
+    "symbolic_birth_date": "2026-12-10",
+    "first_activation": null,
+    "confirmed_returns_at_registration": 0,
+    "confirmed_returns_current": null,
+    "source_commit": "524be47dbfa0a7d126b7585384b84df85bf64c8e",
+    "registry_entry_sha256": "09f1f769ffbb4b7389ca33fa9ee18d4b82cf8c0b733f68a9bce3d0f755c471a9",
+    "passport_sha256": "639b4f0d4d6d12e135685eda84b97e450f716d4fc3cf5d29e21ba7e9523fa8f4",
+    "stars_delta": 0,
+    "status": "CANDIDATE_ONLY",
+    "approval": "NOT_VERIFIED",
+    "bank_posting": "NOT_RUN"
+  },
+  "sha256": "d8926b8385ad698d337266abbcb91a818bb4bc381ac81d8408a3e94a35e11f7f"
+}
