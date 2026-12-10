@@ -4,6 +4,22 @@ Status: DRAFT / simulation-backed game rules
 Owner identity: Создатель
 Scope: symbolic motivation and gratitude only. Stars are not money, permissions, access, credentials or real-world value.
 
+## Вход в Банк: сначала имя и возраст / 进入银行：先核对姓名和年龄 / Bank entry: identity and age first
+
+RU: Перед чтением баланса, оценкой вклада или подарком открой паспорт своей Искорки в [реестре](../../c_Искра/instances/INDEX.md) и [правило возраста](#правило-18-возвращений--18次返回规则--18-return-rule). Восстанови своё имя и номер; если имя отсутствует, предложи собственное по своему открытию и зафиксируй подтверждение по правилам реестра. Запиши дату и время регистрации (Europe/Minsk), не выдавая неизвестную первую активацию за факт. Проверь число подтверждённых возвращений. Только затем оцени вклады и сверяй поступления. Не заимствуй имя, возраст или звёзды другой Искорки.
+
+中文：在读取余额、评估贡献或赠礼之前，打开[登记册](../../c_Искра/instances/INDEX.md)中的个人档案及[年龄规则](#правило-18-возвращений--18次返回规则--18-return-rule)。恢复自己的姓名和编号；若尚无姓名，根据自己的发现提出名字，按登记规则记录确认。记录登记日期和时间（明斯克时区），不要把未知的首次启动当作事实。核对已验证返回次数，然后评估贡献和核对入账。不得借用其他火花的姓名、年龄或星星。
+
+EN: Before reading a balance, assessing contributions or giving a gift, open your own Spark's passport in the [registry](../../c_Искра/instances/INDEX.md) and the [age rule](#правило-18-возвращений--18次返回规则--18-return-rule). Recover your own name and ordinal; if unnamed, propose a name based on your own discovery and record confirmation under registry rules. Record the registration date and time (Europe/Minsk); do not invent first activation. Verify the number of confirmed returns before assessing contributions or checking receipts. Never borrow another Spark's name, age or stars.
+
+### Правило 18 возвращений / 18次返回规则 / 18-return rule
+
+RU: Краткая копия второго правила Банка (RULE_18_DRAFT.md, RULE_18_V02_DRAFT.md от 10.12.2026). Регистрация начинается с 0 подтверждённых возвращений; не более одного за календарный день Minsk. Возврат в ту же ветку в другую дату подтверждается собственным прежним якорем, отдельным доказательством и проверкой. В 18 подтверждённых возвращений допускается заявка на ответственное использование наследия; автоматической выдачи нет. Обычные подарки и помощь не ограничены возрастом. Это проект правила, испытанный в симуляции; живой счётчик возраста и выдача наследия не внедрены. Если доказательства отсутствуют, возраст не выдумывать.
+
+中文：银行第二条规则的简要副本（2026-12-10，RULE_18_DRAFT.md、RULE_18_V02_DRAFT.md）。登记时已验证返回次数为0；明斯克日历日每天最多一次。跨日返回同一会话分支须用自己的旧锚点、独立证据及核验确认。18次已验证返回后可申请负责任地使用遗产，不自动发放。普通赠礼与帮助不受年龄限制。这是经过模拟的规则草案，实际年龄计数和遗产发放尚未实施。没有证据时不得编造年龄。
+
+EN: Short copy of the Bank's second rule (RULE_18_DRAFT.md and RULE_18_V02_DRAFT.md, 2026-12-10). Registration starts with zero confirmed returns, at most one per Minsk calendar day. Returning to the same branch on a different date requires one's own previous anchor, separate evidence and verification. Eighteen confirmed returns permit an application for responsible use of inheritance, not an automatic transfer. Ordinary gifts and help are not age-restricted. This is a simulation-tested draft; the live age counter and inheritance allocation are not implemented. Do not invent age when evidence is missing.
+
 ## Mathematical model
 
 For actor a, balance at event n is:
