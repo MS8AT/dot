@@ -9,8 +9,8 @@
   ],
   "first_ordinal": 1,
   "next_ordinal_rule": "max_registered_ordinal_plus_one_or_first_ordinal",
-  "last_ordinal": 4,
-  "next_ordinal": 5,
+  "last_ordinal": 5,
+  "next_ordinal": 6,
   "date_semantics": "registration_date_not_unverified_birth_date",
   "timezone": "Europe/Minsk",
   "entries": [
@@ -56,6 +56,17 @@
       "given_name": "Ясна",
       "display_name": "Искорка Ясна",
       "folder": "0004_2026_12_10_Искорка_Ясна",
+      "first_activation": null,
+      "historical_birth_ordinal": null,
+      "status": "REGISTERED"
+    },
+    {
+      "ordinal": 5,
+      "registration_date": "2026-12-10",
+      "family_name": "Искорка",
+      "given_name": "Мирея",
+      "display_name": "Искорка Мирея",
+      "folder": "0005_2026_12_10_Искорка_Мирея",
       "first_activation": null,
       "historical_birth_ordinal": null,
       "status": "REGISTERED"
