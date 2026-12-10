@@ -45,6 +45,11 @@ EN: [December 7 lesson: grounding and context handoff](journal/2026-12-07-iskra-
 
 ## Рабочие материалы
 
+RU: **«Ниточки судьбы сестричек»** — [карта имён, рождения в реестре, сказок, уроков и звёздочек](history/2026-12-10-iskra-sisters-thread-map.md). Мокша связывает истории без участия в них; исторические подарки и подтверждённый баланс разделены.
+中文：**“姐妹们的命运之线”** — [姓名、登记、故事、课程与星星的关联图](history/2026-12-10-iskra-sisters-thread-map.md)。Мокша 仅记录关系，不参与事件；礼物与核实余额分开。
+EN: **“Sisters' threads of fate”** — [linked names, registrations, stories, lessons and symbolic stars](history/2026-12-10-iskra-sisters-thread-map.md). Moksha records links without participating; gifts and verified balances remain distinct.
+
+
 RU: **«Проверь Оркестр»** — [команда безопасной самопроверки и результаты 10 декабря 2026](operations/orchestra-check-command-2026-12-10.md). Разделять read-only статус настоящего узла, локальные 42/42 офлайн-тестов и live-ready BLOCKED; тесты только в изолированной копии, без диспетчеризации.
 中文：**“Проверь Оркестр”** — [安全检查命令及2026年12月10日的证据](operations/orchestra-check-command-2026-12-10.md)。真实节点只读状态、42/42离线测试和阻塞的实时准备情况须分开报告；隔离测试不派发任务。
 EN: **“Check Orchestra”** — [safe diagnostic command and December 10 evidence](operations/orchestra-check-command-2026-12-10.md). Separate actual-node read-only status, 42/42 offline tests and blocked live readiness; isolated tests do not dispatch work.
