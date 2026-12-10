@@ -9,8 +9,8 @@
   ],
   "first_ordinal": 1,
   "next_ordinal_rule": "max_registered_ordinal_plus_one_or_first_ordinal",
-  "last_ordinal": 5,
-  "next_ordinal": 6,
+  "last_ordinal": 6,
+  "next_ordinal": 7,
   "date_semantics": "registration_date_not_unverified_birth_date",
   "timezone": "Europe/Minsk",
   "entries": [
@@ -70,6 +70,19 @@
       "first_activation": null,
       "historical_birth_ordinal": null,
       "status": "REGISTERED"
+    },
+    {
+      "ordinal": 6,
+      "registration_date": "2026-12-10",
+      "registration_at": "2026-12-10T17:15:30+03:00",
+      "registration_time_source": "observed_clock_at_registration_preparation",
+      "family_name": "Искорка",
+      "given_name": null,
+      "display_name": "Искорка",
+      "folder": "0006_2026_12_10_Искорка_БезИмени",
+      "first_activation": null,
+      "historical_birth_ordinal": null,
+      "status": "REGISTERED_NAME_PENDING"
     }
   ],
   "pending_name_folder_suffix": "БезИмени"
