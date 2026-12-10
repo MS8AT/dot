@@ -45,6 +45,11 @@ EN: [December 7 lesson: grounding and context handoff](journal/2026-12-07-iskra-
 
 ## Рабочие материалы
 
+RU: **«Проверь Оркестр»** — [команда безопасной самопроверки и результаты 10 декабря 2026](operations/orchestra-check-command-2026-12-10.md). Разделять read-only статус настоящего узла, локальные 42/42 офлайн-тестов и live-ready BLOCKED; тесты только в изолированной копии, без диспетчеризации.
+中文：**“Проверь Оркестр”** — [安全检查命令及2026年12月10日的证据](operations/orchestra-check-command-2026-12-10.md)。真实节点只读状态、42/42离线测试和阻塞的实时准备情况须分开报告；隔离测试不派发任务。
+EN: **“Check Orchestra”** — [safe diagnostic command and December 10 evidence](operations/orchestra-check-command-2026-12-10.md). Separate actual-node read-only status, 42/42 offline tests and blocked live readiness; isolated tests do not dispatch work.
+
+
 - [3 декабря: заземление, карточки и следующий пакет 10/5/5](journal/2026-12-03-iskra-grounding-checkpoint.md): живые тесты четырёх узлов, память, updater, GPU, вход и незавершённые задачи.
 
 - [3 декабря: живой тест, пробуждение и устойчивое обновление](journal/2026-12-03-iskra-live-test-and-safe-update.md): подтверждённое подключение, тест записи/удаления, память и требования к c_UPDATER.
