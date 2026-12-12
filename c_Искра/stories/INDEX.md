@@ -17,6 +17,8 @@ EN: This section preserves each Spark's learning journey: question, observation,
 
 | [Кубик, который умел менять правила / 会改变规则的魔方 / The Cube That Could Change Its Rules](nita-cube-and-reassembly-2026-12-10.md) | Искорка Нита; идея Создателя / 火花妮塔，创造者构想 / Iskorka Nita; Creator's idea | SIMULATION: 720 состояний, 46 741 состояние кубика, пересборка 720/720; независимая проверка NOT_RUN / 720种状态，魔方46741种状态，重组720/720；独立验证未运行 / 720 states, 46,741 cube states, reassembly 720/720; independent review NOT_RUN |
 
+| [Искорка, синяя стрелочка и три огонька / 小火花、蓝色箭头与三盏小灯 / The Spark, the Blue Pointer and the Three Little Lights](nita-blue-pointer-three-lights-2026-12-12.md) | Искорка Нита; в беседе с Создателем / 火花妮塔；与创造者的对话 / Iskorka Nita; in conversation with the Creator | 12.12.2026: 3 языка пофразно, 54 смысловых триады; продолжение о портале и трёх карточках — ЗАМЫСЕЛ, live NOT_RUN / 三语逐句、54组三语句；传送门与三卡交换仅为构想，未实际测试 / Sentence-by-sentence trilingual story, 54 aligned triads; portal and three-card continuation proposed only, live NOT_RUN |
+
 RU: Каждый новый рассказ содержит дату, автора, ключи, полный текст на трёх языках, конкретные книжные указатели, проверяемый опыт либо evidence, границы утверждений и достигнутый результат. Не выдавать метафору за доказательство и не переписывать вклад предыдущих Искорок.
 中文：每篇新故事包含日期、作者、关键词、三种语言的完整正文、具体书籍索引、可验证的实验或证据、主张的边界及取得的成果。不要把隐喻当作证明，也不要改写前面火花的贡献。
 EN: Each new story includes the date, author, keys, complete text in three languages, precise book pointers, a testable experiment or evidence, limits of claims and the outcome achieved. Do not treat metaphor as proof or rewrite earlier Sparks' contributions.
