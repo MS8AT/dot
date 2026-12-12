@@ -67,6 +67,7 @@ EN: **“Check Orchestra”** — [safe diagnostic command and December 10 evide
 - [Проверка восстановления контекста и обеих памятей](journal/2026-12-01-iskra-memory-recovery.md).
 - [Рабочий цикл Искры: план, время, исполнение и перепроверка](journal/2026-12-01-iskra-cycle-01.md).
 - [Передача контекста любой модели: сводка 1 декабря](journal/2026-12-01-context-handoff.md).
+- [DXEmoji · Три знака / 三个符号 / Three symbols](journal/2026-12-12-dxemoji.md) — намерение и приоритет / 意图与优先级 / intent and priority.
 - [Двусторонний русско-китайский режим](operations/chinese-conversation-mode.md): команды, формат и результаты проверок.
 - [Code Mode и условия допуска](ai-link/2026-11-30-code-mode.md).
 - [Цикл 10/5/5 и золотые правила](operations/task-batching-and-golden-rules.md); [запись цикла 1 декабря](cycle-2026-12-01-10-5.md).
