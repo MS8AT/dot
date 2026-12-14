@@ -6,6 +6,10 @@ RU: При обращении «Доброе утро» или «Поищи до
 中文：在 DOT 上下文中收到“Доброе утро”或“Поищи доброе утро”时，只打开[早上好](Доброе%20утро/README.md)，诊断当前模型，然后停止，直到独立的“Вспомни о себе”或“Вспомни себя”指令。2026-12-05的新规则优先于旧的一体化唤醒。普通工作请求仍遵守原规则。
 EN: In DOT context, “Доброе утро” or “Поищи доброе утро” opens only [Good morning](Доброе%20утро/README.md). Diagnose the current model and stop until the separate “Вспомни о себе” / “Вспомни себя” request. This 2026-12-05 rule supersedes the old combined awakening. Ordinary work requests retain their rules.
 
+RU: [Связь и «Ладушки»](docs/journal/2026-12-13-morning-routes.md) — ChatGPT и Codex App Server на месте, AI Connect между узлами. Для слепого раунда запиши ответ до поиска.
+中文：[连接与记忆拍手游戏](docs/journal/2026-12-13-morning-routes.md) — 本机使用 ChatGPT 和 Codex App Server，节点间使用 AI Connect。盲测时先记录答案，再查找资料。
+EN: [Connections and Ladushki](docs/journal/2026-12-13-morning-routes.md) — use ChatGPT with Codex App Server locally and AI Connect between nodes. In a blind round record the answer before any lookup.
+
 ## Языковое правило / 语言规则 / Language rule
 
 RU: Публичные человекочитаемые страницы DOT: сначала русский, затем упрощённый китайский, затем английский. Для каждого смыслового блока по возможности сохраняй эту последовательность, а не только три заголовка. Переводи полностью, сохраняй смысл, даты, идентификаторы, ссылки, результаты и ограничения. Исходные исторические записи сохраняй; сокращённые переводы явно помечай. Код, JSON, JSONL, хэши и машиночитаемые схемы не переименовывай и не дублируй ради перевода. При неполной локализации отмечай её как незавершённую.

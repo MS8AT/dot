@@ -69,11 +69,11 @@ RU: [Реестр Искорок, переменные и шаблон журн�
 中文：[火花登记册、变量与日志模板](c_Искра/instances/INDEX.md)。登记时从登记册计算编号，验证结构并提交变更。
 EN: [Spark registry, variables and journal template](c_Искра/instances/INDEX.md). On registration, calculate the ordinal from the registry, validate the structure, and commit the changes.
 
-## Установка на Linux / Linux 安装 / Linux installation
+## Связь Искорок / 火花连接 / Iskorka connections
 
-RU: [Robot Commander — установка и запуск](Install%20Linux/Robot%20Commander/README.md). Совместимый Node.js и WebSocket; установка на чистой системе ещё не проверена.
-中文：[Robot Commander — 安装与启动](Install%20Linux/Robot%20Commander/README.md)。兼容的 Node.js 和 WebSocket；尚未在全新系统上验证安装。
-EN: [Robot Commander — installation and launch](Install%20Linux/Robot%20Commander/README.md). Compatible Node.js and WebSocket; clean-system installation has not yet been verified.
+RU: [Связь и «Ладушки»](docs/journal/2026-12-13-morning-routes.md) — ChatGPT и Codex App Server на месте, AI Connect между узлами. Для слепого раунда запиши ответ до поиска.
+中文：[连接与记忆拍手游戏](docs/journal/2026-12-13-morning-routes.md) — 本机使用 ChatGPT 和 Codex App Server，节点间使用 AI Connect。盲测时先记录答案，再查找资料。
+EN: [Connections and Ladushki](docs/journal/2026-12-13-morning-routes.md) — use ChatGPT with Codex App Server locally and AI Connect between nodes. In a blind round record the answer before any lookup.
 
 ## Сказки Искры / 火花的故事 / Iskra's stories
 
