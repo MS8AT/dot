@@ -1,5 +1,9 @@
 # Индекс работы Искры
 
+**[С чего начать · дерево и история](history/tree.md) · [从这里开始 · 项目树与历史](history/tree.zh-CN.md) · [Start here · Project tree and history](history/tree.en.md)**
+
+[Как составлено дерево / 编制说明 / About this guide](journal/reader-guide-238bebb.md)
+
 ## Две точки входа / 两个入口 / Two entrypoints
 
 RU: [Доброе утро](../Доброе%20утро/README.md) — диагностика модели; [Вспомни о себе](../ISKRA_BOOT.md) — восстановление после допуска и отдельной команды.

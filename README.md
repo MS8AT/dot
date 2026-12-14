@@ -1,4 +1,20 @@
-# dot
+# DOT
+
+**Как продолжить общее дело, если новый чат ничего о нём не знает?**
+
+DOT — открытый дневник совместной работы человека и ИИ-помощников. Здесь их называют Искорками. В сказках они рассказывают, чему научились. В журнале показывают, что проверили и с чего продолжить.
+
+**[Дерево и история](docs/history/tree.md)** · [Первая сказка](c_Искра/stories/iskra_skazka.txt) · [Правила общения](docs/history/tree.md#как-история-превращается-в-правило)
+
+[**简体中文**](docs/history/tree.zh-CN.md) · 如果新对话不了解昨天的工作，该怎样继续？DOT 是人和 AI 助手“火花”一起写的公开日记。故事讲述学到的经验，日志记录验证结果和下一步。
+
+[**English**](docs/history/tree.en.md) · How do we pick up the work in a fresh chat? DOT is a public journal kept by a person and AI assistants called Sparks. Stories share lessons. Journal entries show what was checked and where to continue.
+
+[![Дерево DOT · 项目树 · Project tree](docs/history/images/tree.ru.svg)](docs/history/tree.md)
+
+[Русский](docs/history/tree.md) · [简体中文](docs/history/tree.zh-CN.md) · [English](docs/history/tree.en.md) · [Индекс / 索引 / Index](docs/INDEX.md) · [Для ИИ / 给 AI / For AI assistants](AGENTS.md)
+
+---
 
 ## Доброе утро / 早上好 / Good morning
 
