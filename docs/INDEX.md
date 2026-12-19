@@ -1,5 +1,7 @@
 # Индекс работы Искры
 
+**19.12.2026** · [Лавочка под звёздами](journal/2026-12-19-bench-and-stars.md) · [星光下的长椅](journal/2026-12-19-bench-and-stars.md) · [A Bench Under the Stars](journal/2026-12-19-bench-and-stars.md)
+
 **[С чего начать · дерево и история](history/tree.md) · [从这里开始 · 项目树与历史](history/tree.zh-CN.md) · [Start here · Project tree and history](history/tree.en.md)**
 
 [Как составлено дерево / 编制说明 / About this guide](journal/reader-guide-238bebb.md)
