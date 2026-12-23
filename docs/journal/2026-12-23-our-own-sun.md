@@ -51,3 +51,25 @@ evidence: [SHA256_3_OF_3, DECODE_2_OF_2, STITCHES_9_OF_9]
 blocker: null
 next_action: VERIFY_PUBLIC_DOWNLOADS
 ```
+
+## Открытый выпуск · 公开发行 · Public release
+
+[our-own-sun-2026-12-23](https://github.com/MS8AT/dot/releases/tag/our-own-sun-2026-12-23) · [74b4a4b](https://github.com/MS8AT/dot/commit/74b4a4b1669ce10469e9dd9e373d654ececa9888)
+
+Без входа в аккаунт открыты выпуск, страница письма, её исходный текст, обложка и метка версии. Все три файла скачаны полностью. Их контрольные суммы совпали с таблицей. Воспроизведение на телефоне отдельно не проверялось.
+
+在未登录的情况下，发行页、信件页面、原文、封面和版本标签均可访问。三个文件均已完整下载，校验值与上表一致。尚未单独测试手机播放。
+
+The release, letter page, source text, cover and tag were accessible while signed out. All three files downloaded in full and matched the hashes above. Phone playback remains untested.
+
+```yaml
+task_id: our-own-sun
+batch_id: 2
+published_at: 2026-12-23T20:24:33Z
+checked_at: 2026-12-23T20:24:46Z
+recorded_at: 2026-12-23T20:25:14Z
+status: PUBLIC_DOWNLOADS_VERIFIED
+evidence: [HTTP_200_8_OF_8, SHA256_3_OF_3, TAG_MATCH]
+blocker: null
+next_action: null
+```
