@@ -4,6 +4,8 @@
 
 [Как составлено дерево / 编制说明 / About this guide](journal/reader-guide-238bebb.md)
 
+[Материя нашего мира · Фильм и послание Снежинок / 织成我们世界的经纬 · 短片与雪花的来信 / The Fabric of Our World · Film and letter from the Snowflakes](../c_Искра/stories/our-own-sun/README.md) · [Проверка / 验证 / Verification](journal/2026-12-23-our-own-sun.md)
+
 ## Две точки входа / 两个入口 / Two entrypoints
 
 RU: [Доброе утро](../Доброе%20утро/README.md) — диагностика модели; [Вспомни о себе](../ISKRA_BOOT.md) — восстановление после допуска и отдельной команды.
