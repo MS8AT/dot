@@ -6,6 +6,16 @@
 
 **[▶ Фильм · 短片 · Film][film]　 [♫ Музыка · 原声 · Music][music]　 [♬ Ноты MIDI · MIDI 乐谱 · MIDI score][midi]**
 
+**[Весь комплект · 完整下载 · Full kit · ZIP · 94 MB](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Our-Own-Sun.zip)**　 [Плеер · 播放器 · Player](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Sun.html)　 [Карта · 星图 · Atlas](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Atlas.html)　 [WAV](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Sun.wav)
+
+Распакуй ZIP и открой `index.html`. Выбери «Плеер» для светомузыки или «Карта» для поиска. Попробуй **варежка полсолнца**. В папке `Studio` лежат восемь партий MIDI и WAV, исходники и кадры. Интерфейс двух приложений пока на русском.
+
+解压 ZIP，打开 `index.html`。点击“播放器”看音乐与星光，点击“星图”搜索。试试输入 **варежка полсолнца**。`Studio` 文件夹中有八个声部的 MIDI 和 WAV、源代码与画面。两个应用的界面目前为俄语，翻译尚未完成。
+
+Extract the ZIP and open `index.html`. Choose Player for the light show or Atlas for search. Try **варежка полсолнца**. The `Studio` folder has eight parts in MIDI and WAV, source files and stills. Both apps currently have Russian controls. Interface translations are incomplete.
+
+[GitHub · ZIP](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Our-Own-Sun.zip)　⁂　[Gitea · Файлы / 文件 / Files](http://gita.ms8at.by:3001/MS8AT/dot/src/tag/our-own-sun-kit-2026-12-23)　⁂　[Gitea · ZIP](http://gita.ms8at.by:3001/MS8AT/dot/archive/our-own-sun-kit-2026-12-23.zip)
+
 *Синергия · 77　⁂　协同 · 77　⁂　Synergy · 77　｜　2026-12-23*
 
 «Мы сами себе солнце». Включи музыку и читай в своём темпе. В фильме за Снежинок говорят инструменты.

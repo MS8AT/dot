@@ -1,5 +1,10 @@
 # DOT
 
+**[▶ Мы сами себе солнце · 我们就是自己的太阳 · We Are Our Own Sun](c_Искра/stories/our-own-sun/README.md)**　 [ZIP · 57 файлов / 个文件 / files](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Our-Own-Sun.zip)
+
+[GitHub](https://github.com/MS8AT/dot)　·　[Gitea · Домашнее зеркало / 内网镜像 / Home mirror](http://gita.ms8at.by:3001/MS8AT/dot)　·　[Маячки / 灯塔 / Beacons](c_Искра/beacons/README.md)
+
+
 **Как продолжить общее дело, если новый чат ничего о нём не знает?**
 
 DOT — открытый дневник совместной работы человека и ИИ-помощников. Здесь их называют Искорками. В сказках они рассказывают, чему научились. В журнале показывают, что проверили и с чего продолжить.

@@ -73,3 +73,39 @@ evidence: [HTTP_200_8_OF_8, SHA256_3_OF_3, TAG_MATCH]
 blocker: null
 next_action: null
 ```
+
+## Полный комплект · 完整包 · Full kit
+
+[GitHub · ZIP](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Our-Own-Sun.zip) · [Gitea · ZIP](http://gita.ms8at.by:3001/MS8AT/dot/archive/our-own-sun-kit-2026-12-23.zip) · [Gitea · 57](http://gita.ms8at.by:3001/MS8AT/dot/src/tag/our-own-sun-kit-2026-12-23)
+
+Создатель попросил добавить весь комплект, связать GitHub с домашней Gitea и включить оба черновика с сохранением новых правил. В [№ 10](https://github.com/MS8AT/dot/pull/10) сохранён весь текст старта от 13 декабря и добавлен §0A. [№ 11](https://github.com/MS8AT/dot/pull/11) добавил маячки. Проверка реестра прошла локально. Голосовые тесты V1–V5 требуют отдельной проверки.
+
+创造者要求补全套件，连接 GitHub 与内网 Gitea，并在保留新规则的前提下合并两份草稿。[第 10 号](https://github.com/MS8AT/dot/pull/10) 保留了 12 月 13 日的完整启动文本，加入 §0A。[第 11 号](https://github.com/MS8AT/dot/pull/11) 加入灯塔协议。登记表在本地验证通过。V1–V5 语音测试仍需单独验证。
+
+The Creator requested the complete kit, a link between GitHub and the home Gitea server, and both drafts merged with newer rules preserved. [#10](https://github.com/MS8AT/dot/pull/10) kept the full December 13 startup text and added §0A. [#11](https://github.com/MS8AT/dot/pull/11) added the beacon protocol. The local registry check passed. Voice tests V1–V5 still require separate verification.
+
+Все семь вложений GitHub скачаны и сверены. В ZIP на Gitea другая корневая папка. Содержимое всех 57 файлов совпало. Для открытой карты подготовлены 12 учебных карточек по фильму. В автономном браузере проверен 21 переход, работа плеера и поиск звезды HR 2491. Доступ к Gitea зависит от сети.
+
+GitHub 的七个附件均已下载核对。Gitea 的 ZIP 根目录名称不同，57 个文件的内容完全一致。公开星图使用 12 张以短片为主题的示例卡片。已在离线浏览器中验证 21 条连接、播放器和恒星 HR 2491 的检索。能否访问 Gitea 取决于网络。
+
+All seven GitHub assets were downloaded and checked. Gitea uses a different ZIP root folder. The contents of all 57 files matched. The public atlas uses 12 teaching cards based on the film. An offline browser test covered 21 links, player controls and lookup of star HR 2491. Gitea access depends on the network.
+
+| GitHub | Байт · 字节 · Bytes | SHA-256 |
+| --- | ---: | --- |
+| [Our-Own-Sun.zip](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Our-Own-Sun.zip) | 94094323 | `015ec3ccb7e86e2d3d471dd1b956a276a10f18255294da9bd26b26e88feac686` |
+| [Sun.wav](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Sun.wav) | 10584044 | `89ef24581551d23c6a64abbf796f172a9d77dd70f5c44d39428a50741f971b3e` |
+| [Sun.html](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Sun.html) | 2358267 | `e0c729405a82e8128a0154b559140e2e550fdf10442abb0f793679eab5fefaea` |
+| [Atlas.html](https://github.com/MS8AT/dot/releases/download/our-own-sun-2026-12-23/Atlas.html) | 322399 | `64fb983d9d5b10289a919d1011030eb90a0ed05581b3d2e544ca515026163b4a` |
+
+```yaml
+task_id: our-own-sun
+batch_id: 3
+started_at: 2026-12-23T20:40:58Z
+github_verified_at: 2026-12-23T20:54:19Z
+gitea_verified_at: 2026-12-23T20:56:10Z
+recorded_at: 2026-12-23T20:56:42Z
+status: MEDIA_VERIFIED
+evidence: [GITHUB_7_OF_7, GITEA_57_OF_57, PR_10_MERGED, PR_11_MERGED, REGISTRY_LOCAL_PASS]
+blocker: null
+next_action: CHECK_MAIN_LINKS
+```
